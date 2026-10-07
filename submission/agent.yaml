@@ -1,0 +1,39 @@
+# Root agent for the Gemma 4 Developer Agent competition.
+# Declarative-only submission: no Python entrypoints, YAML + prompts only.
+#
+# Contract (see gemma-4-developer-agent/HARNESS_README.md):
+#   - exactly ONE base model across ALL agents, must be the competition model
+#   - tools are the 9 built-in swegemma tools, referenced by name, plus
+#     AgentTool references (agent_tool: {config_path, skip_summarization})
+#   - instruction / generation params loaded via !include (relative to the
+#     including file; never resolves outside the submission root)
+#
+# Architecture: one main SWE agent + one read-only analyzer sub-agent.
+# The analyzer is wrapped as an agent_tool with skip_summarization: true so
+# its exploration traffic stays out of the main agent's context window.
+
+name: gemma4_swe
+
+description: >
+  Autonomous SWE agent: produces the smallest correct patch that resolves the
+  issue and passes hidden tests in the Python repository at /workspace.
+
+model: gemma-4-31b-it-qat-w4a16-ct
+
+instruction: !include prompts/system.md
+
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - search_similar_code
+  - get_code_neighbors
+  - get_code_subgraph
+  - agent_tool:
+      config_path: sub_agents/analyzer.yaml
+      skip_summarization: true
+
+generate_content_config: !include configs/sampling.yaml

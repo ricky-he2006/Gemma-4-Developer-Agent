@@ -1,0 +1,24 @@
+# LoRA SFT configuration (train/train_lora.py) — spec §8
+# Rank: start at 16; the competition serves max_lora_rank=128 so 32 is also
+# safe. Alpha ~= 2x rank. Dropout 0-0.05. LR 5e-5..2e-4, 1-2 epochs.
+
+# --- adapter ---
+rank: 16
+alpha: 32
+dropout: 0.05
+# empty list = auto-detect q/k/v/o/gate/up/down proj against the real model
+# (trainer fails loudly if fewer than 4 match)
+target_modules: []
+
+# --- optimization ---
+lr: 1.0e-4
+epochs: 1.5
+batch: 1            # 31B bf16 + LoRA on 128GB unified: batch 1, accumulate
+grad_accum: 8
+warmup_ratio: 0.05
+scheduler: cosine
+weight_decay: 0.0
+seed: 1337
+bf16: true
+grad_checkpointing: true
+attn: sdpa          # or flash_attention_2 if available on the Spark

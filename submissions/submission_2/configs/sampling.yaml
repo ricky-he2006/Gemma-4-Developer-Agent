@@ -1,0 +1,16 @@
+# Generation parameters — submission_2 aggressive policy.
+#
+# NOTE: deliberately NO `thinking_level` key — under vLLM's OpenAI-compatible
+# endpoint it maps to `reasoning_effort` and breaks (esp. with LoRA).
+#
+# thinking_budget 1024: kept extremely small — long thinking burns the 4.5 min
+# wall-clock budget and public runs report context trouble after long
+# trajectories with big tool outputs.
+# max_output_tokens 8192: shorter turns decode faster; one large edit still
+# fits comfortably.
+temperature: 0.1
+top_p: 0.95
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 1024
+  include_thoughts: true

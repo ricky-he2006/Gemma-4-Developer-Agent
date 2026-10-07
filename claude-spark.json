@@ -1,0 +1,19 @@
+{
+  "env": {
+    "ANTHROPIC_BASE_URL": "http://spark-fc94:8000",
+    "ANTHROPIC_AUTH_TOKEN": "local-vllm",
+    "CLAUDE_CODE_EFFORT_LEVEL": "xhigh",
+    "CLAUDE_CODE_MAX_CONTEXT_TOKENS": "262144"
+  },
+  "model": "spark",
+  "modelPicker": {
+    "options": [
+      {
+        "model": "spark",
+        "label": "DGX Spark",
+        "description": "Qwen3.8-27B-NVFP4 running locally on DGX Spark via vLLM",
+        "behavesAs": "claude-sonnet-4-6"
+      }
+    ]
+  }
+}

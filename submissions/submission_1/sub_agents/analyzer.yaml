@@ -1,0 +1,22 @@
+# Read-only investigation sub-agent, wrapped as an AgentTool by the root
+# agent (see agent.yaml). Deliberately CANNOT run commands or edit files:
+# it only locates root causes and recommends minimal fixes, so it cannot
+# waste budget or corrupt the workspace.
+
+name: analyzer
+
+model: gemma-4-31b-it-qat-w4a16-ct
+
+description: >
+  Read-only repository specialist for locating root causes, tracing code
+  relationships, and recommending minimal fixes.
+
+instruction: !include ../prompts/analyzer.md
+
+tools:
+  - read_file
+  - search_similar_code
+  - get_code_neighbors
+  - get_code_subgraph
+
+generate_content_config: !include ../configs/sampling.yaml

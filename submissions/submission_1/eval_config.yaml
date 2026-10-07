@@ -1,0 +1,14 @@
+# Per-task evaluation budgets (loaded by scripts/inference.py via
+# load_submission_eval_config).
+#
+# The competition gives the agent a GLOBAL 12-hour budget to submit patches
+# for ALL hidden tasks (inclusive of sandbox setup). The hidden task count is
+# unknown, so per-task time is capped at 30 min: generous for typical tasks,
+# and keeps the global worst case inside the 12-hour cap even at modest task
+# concurrency. A task that times out still has its partial patch extracted by
+# the harness, so this cap is a risk ceiling, not a cliff.
+evaluation:
+  max_time_minutes: 30.0
+  max_tool_calls: 100
+  max_turns: 500
+  timeout_seconds: 300

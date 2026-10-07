@@ -1,0 +1,16 @@
+# Generation parameters, shared by the root agent and the analyzer.
+#
+# NOTE: deliberately NO `thinking_level` key — under vLLM's OpenAI-compatible
+# endpoint it maps to `reasoning_effort` and breaks (esp. with LoRA). We use
+# include_thoughts + thinking_budget instead.
+#
+# temperature 0.15: deterministic code changes without rigid behavior.
+# max_output_tokens 12288 + thinking_budget 4096 stays comfortably under the
+# 32768 model ceiling while leaving room for one large edit or long test read
+# before <|tool_call|> truncation.
+temperature: 0.15
+top_p: 0.95
+max_output_tokens: 12288
+thinking_config:
+  thinking_budget: 4096
+  include_thoughts: true
