@@ -58,8 +58,10 @@ def static_check(adapter_path):
         for k in f.keys():
             if "lora" not in k.lower():
                 continue
-            t = f.get_slice(k)
-            total += float(t.get_flattened_data().abs().sum().item())
+            # get_tensor (not get_slice): newer safetensors PySafeSlice
+            # has no get_flattened_data().
+            t = f.get_tensor(k)
+            total += float(t.detach().abs().sum().item())
             n_tensors += 1
     if n_tensors == 0:
         sys.exit("FATAL: no LoRA tensors found in adapter "

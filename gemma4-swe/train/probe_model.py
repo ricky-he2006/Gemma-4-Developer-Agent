@@ -26,8 +26,8 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
-from train_lora import (STOP_PROJ, load_base, load_cfg,  # noqa: E402
-                        render_messages)
+from train_lora import (RENDER_TOOLCALLS, STOP_PROJ, load_base,  # noqa: E402
+                        load_cfg, render_messages)
 
 
 def main():
@@ -50,10 +50,16 @@ def main():
                  "Check the path, that the file set is complete, and qat flag.")
 
     # 1. what we loaded
+    # Gemma 4 multimodal configs nest text dims under text_config.
     cfg_m = model.config
+    text_cfg = getattr(cfg_m, "text_config", None) or cfg_m
+    layers = getattr(text_cfg, "num_hidden_layers", None) or getattr(
+        cfg_m, "num_hidden_layers", None)
+    hidden = getattr(text_cfg, "hidden_size", None) or getattr(
+        cfg_m, "hidden_size", None)
     print(f"\n[1] model: {cfg_m.model_type if hasattr(cfg_m, 'model_type') else '?'}"
-          f" layers={getattr(cfg_m, 'num_hidden_layers', '?')} "
-          f"hidden={getattr(cfg_m, 'hidden_size', '?')}")
+          f" layers={layers if layers is not None else '?'} "
+          f"hidden={hidden if hidden is not None else '?'}")
     p = next(model.parameters())
     print(f"    dtype={p.dtype}  (qat={cfg.get('qat', False)})")
 
@@ -78,8 +84,10 @@ def main():
                                                          torch.float16)
                                         else 4))
     base_gb = n_params * bytes_per / 1e9
-    rank, layers = cfg.get("rank", 16), cfg_m.num_hidden_layers
-    hidden = cfg_m.hidden_size
+    rank = cfg.get("rank", 16)
+    if layers is None or hidden is None:
+        sys.exit(f"FATAL: cannot read layers/hidden from config "
+                 f"(layers={layers}, hidden={hidden})")
     lora_params = len(found) * 2 * rank * hidden * layers
     lora_gb = lora_params * 2 / 1e9  # bf16 adapters + their grads/optim
     print(f"[3] base ~{base_gb:.1f} GB ({n_params/1e9:.1f}B params) | "
@@ -98,8 +106,9 @@ def main():
         with open(args.sample, encoding="utf-8") as f:
             rec = json.load(f)
         rows = [(rec["task_id"], rec["messages"])]
-        ids, mask = render_messages(tokenizer, rows[0][1],
-                                    inline_toolcalls=False)
+        ids, mask = render_messages(
+            tokenizer, rows[0][1],
+            inline_toolcalls=RENDER_TOOLCALLS == "inline")
         n_asst = sum(1 for m in mask if m)
         print(f"[4] template check on {rec['task_id']}: "
               f"{len(ids)} tokens, {n_asst} loss-bearing "
