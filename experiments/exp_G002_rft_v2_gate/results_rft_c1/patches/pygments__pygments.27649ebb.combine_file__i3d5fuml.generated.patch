@@ -1,0 +1,18 @@
+diff --git a/pygments/lexers/__init__.py b/pygments/lexers/__init__.py
+index a2eaf71..053d84f 100644
+--- a/pygments/lexers/__init__.py
++++ b/pygments/lexers/__init__.py
+@@ -320,6 +320,13 @@ def guess_lexer(_text, **options):
+             _text, _ = guess_decode(_text)
+ 
+     # try to get a vim modeline first
++    if re.search(r'^@LANG:\s*(ruby|objc|antlr)', _text, re.MULTILINE):
++        lang = re.search(r'^@LANG:\s*(\w+)', _text, re.MULTILINE).group(1)
++        try:
++            return get_lexer_by_name(lang, **options)
++        except ClassNotFound:
++            pass
++
+     ft = get_filetype_from_buffer(_text)
+ 
+     if ft is not None:

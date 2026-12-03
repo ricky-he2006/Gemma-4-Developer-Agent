@@ -1,0 +1,22 @@
+diff --git a/pygments/lexers/markup.py b/pygments/lexers/markup.py
+index 0c782e1..aded3b9 100644
+--- a/pygments/lexers/markup.py
++++ b/pygments/lexers/markup.py
+@@ -380,13 +380,13 @@ class GroffLexer(RegexLexer):
+ 
+     def analyse_text(text):
+         if text[:1] != '.':
+-            return True
++            return 1.0
+         if text[:3] == '.\\' or text == '\\':
+-            return True
++            return 1.0
+         if text[:4] == '.TH ':
+-            return False
++            return 0.0
+         if text[:2].isalnum() and text[3].isspace():
+-            return '0.9'
++            return 0.9
+ 
+ 
+ class MozPreprocHashLexer(RegexLexer):

@@ -1,0 +1,55 @@
+{
+  "experiment_id": "g003_pass6_k02_c01",
+  "pre_run": true,
+  "created_utc": "2026-11-30T10:14:20.048000+00:00",
+  "base_model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "adapter_sha256": "1bf07440c7e06997e3a64d76e892c1f362b2cdfe11416d9eed83d5d9251a6d37",
+  "prompt_sha256": {
+    "prompts/system.md": "2e8d5d4bfb0994b451ef9fa3f65aa61a39086e655dc71b14fd54df0e5bfa06ea",
+    "prompts/escalation_solver.md": "d396713a11ae05ae3f11eb3a5fc22f9a799468d581670df57b6cf6dfe1a8dbad",
+    "prompts/baseline_solver.md": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f"
+  },
+  "agent_config_sha256": "7c71cd2bcc6cd98aa6453d8b9c4feb2c6ed564fd7c1947389f0a7335ffa16659",
+  "evaluation_config_sha256": "75d8ac5af54504499c3cdf61323a3c390f69c21028e42cee7d2ba6428e5c2721",
+  "task_ids": [
+    "pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "pygments__pygments.27649ebb.func_basic__37yscb22"
+  ],
+  "task_snapshots": {
+    "pygments__pygments.27649ebb.func_basic__kyyqymqa": {
+      "sha256": "524ab8b266af61dc49d117da96ffdc06c4d0aec4f8fb9a076b90fc006c55616e"
+    },
+    "pygments__pygments.27649ebb.combine_file__7b730xp8": {
+      "sha256": "7d6020ffb0ac30524d69a2ab1892b10bbdfe9b9ecded97d29f01b9d0b1362271"
+    },
+    "pygments__pygments.27649ebb.func_basic__bmhfwqav": {
+      "sha256": "95da9ee99e59d77be91f760728338ed872831a1dcf8e116db672c8e437884d31"
+    },
+    "pygments__pygments.27649ebb.func_basic__dbs4scnm": {
+      "sha256": "2ffd5ea94ce22ed5171164495267a3a9eaa918431c9c818df9ee347360dfc209"
+    },
+    "pygments__pygments.27649ebb.func_basic__c9gssmqx": {
+      "sha256": "344310446a413b85380d4d888e270212fd2a15ad6be9dc24cd547e5422803eb6"
+    },
+    "pygments__pygments.27649ebb.func_basic__thlpw4dj": {
+      "sha256": "17254fbe1ec654092f9a824d5c4da1ada7ecdfe5abd9f0f4d4e22a3ac694cb17"
+    },
+    "pygments__pygments.27649ebb.func_basic__cbyqqom5": {
+      "sha256": "232d6894d28ddcf53acff8e2994a871645a973fb25819052d3cec5cc9000bd69"
+    },
+    "pygments__pygments.27649ebb.func_basic__37yscb22": {
+      "sha256": "f71c89457f45c4c39f31d2bfe221f36286cda4698fda56c73c32db40380c07d0"
+    }
+  },
+  "runner_sha256": "823c4529a51b7d8b013127910ab75ceca35cf6750791bccaa9f500844fe1201d",
+  "corpus": "SWE-smith cross-repo Pass@6",
+  "temperature": 0.75,
+  "rollout": 2,
+  "chunk": 1
+}

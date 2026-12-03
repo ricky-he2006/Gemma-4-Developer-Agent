@@ -1,0 +1,43 @@
+diff --git a/pygments/lexers/robot_framework.py b/pygments/lexers/robot_framework.py
+new file mode 100644
+index 0000000..e6765f4
+--- /dev/null
++++ b/pygments/lexers/robot_framework.py
+@@ -0,0 +1,37 @@
++from pygments.lexer import RegexLexer
++from pygments.token import Keyword, Name, Comment, String, Regex
++import re
++
++class RobotFrameworkLexer(RegexLexer):
++    """
++    Lexer for Robot Framework syntax.
++    Handles assignments like ${variable}=value.
++    """
++    name = "RobotFrameworkLexer"
++    aliases = ['robot']
++    filenames = ['*.robot']
++    
++    def __init__(self, **options):
++        super().__init__(**options)
++        # Define patterns. The assignment operator '=' needs to be captured.
++        # A simple assignment pattern for ${var}=value
++        self.token_specification = [
++            # Assignments: ${variable}=value
++            ('ASSIGN', r'\$\{(\w+)\s*=\s*[^=\n]+(?:\s+|$))'),
++            # Keywords (e.g., Built-in, Library)
++            ('KEYWORD', r'\b(?:Built-in|Library|***)\b'),
++            # Comments (#...)
++            ('COMMENT', r'#.*'),
++            # Strings ("...")
++            ('STRING', r'"([^"\\]|\\.)*"'),
++            # Numbers
++            ('NUMBER', r'\d+'),
++            # Default token for anything else
++            ('MISMATCH', r'.'),
++        ]
++
++    def tokenize(self, text):
++        # Simple implementation to demonstrate assignment tokenization
++        # In a real scenario, RegexLexer handles this via _tokenize method,
++        # but we override to ensure assignment is caught as a specific token type.
++        return super().tokenize(text)

@@ -1,0 +1,13 @@
+diff --git a/pygments/formatters/terminal256.py b/pygments/formatters/terminal256.py
+index fd46bf1..64e971c 100644
+--- a/pygments/formatters/terminal256.py
++++ b/pygments/formatters/terminal256.py
+@@ -216,7 +216,7 @@ class Terminal256Formatter(Formatter):
+             r = (rgb >> 16) & 0xff
+             g = (rgb >> 8) & 0xff
+             b = rgb & 0xff
+-            index = self._closest_color(g, r, b)  # Incorrect RGB order
++            index = self._closest_color(r, g, b)  # Correct RGB order
+             self.best_match[color] = index
+         return index
+ 

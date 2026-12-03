@@ -1,0 +1,59 @@
+diff --git a/config.ini b/config.ini
+new file mode 100644
+index 0000000..90dcff1
+--- /dev/null
++++ b/config.ini
+@@ -0,0 +1,2 @@
++[section]
++key=value
+\ No newline at end of file
+diff --git a/src/iniconfig/__init__.py b/src/iniconfig/__init__.py
+index 9eacbfa..be1fce7 100644
+--- a/src/iniconfig/__init__.py
++++ b/src/iniconfig/__init__.py
+@@ -114,7 +114,8 @@ class IniConfig:
+     ) -> None:
+         self.path = os.fspath(path)
+         if data is None:
+-            pass
++            with open(self.path, encoding=encoding) as fp:
++                data = fp.read()
+ 
+         tokens = _parse.parse_lines(self.path, data.splitlines(True))
+ 
+diff --git a/test1.ini b/test1.ini
+new file mode 100644
+index 0000000..90dcff1
+--- /dev/null
++++ b/test1.ini
+@@ -0,0 +1,2 @@
++[section]
++key=value
+\ No newline at end of file
+diff --git a/test2.ini b/test2.ini
+new file mode 100644
+index 0000000..e8f2bc1
+--- /dev/null
++++ b/test2.ini
+@@ -0,0 +1,2 @@
++[section]
++key=value2
+\ No newline at end of file
+diff --git a/test3.ini b/test3.ini
+new file mode 100644
+index 0000000..6cc0dbe
+--- /dev/null
++++ b/test3.ini
+@@ -0,0 +1,2 @@
++[section]
++key=valüé
+\ No newline at end of file
+diff --git a/test4.ini b/test4.ini
+new file mode 100644
+index 0000000..86ebc0b
+--- /dev/null
++++ b/test4.ini
+@@ -0,0 +1,2 @@
++[section]
++key=value4
+\ No newline at end of file

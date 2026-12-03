@@ -1,0 +1,344 @@
+{
+  "candidates": {
+    "g001_challenger": {
+      "val32": {
+        "panel": "val32",
+        "n": 32,
+        "resolved": 3,
+        "resolved_ids": [
+          "rich_4077",
+          "fastapi_14077",
+          "rich_3067"
+        ],
+        "right_file_pct": 59.375,
+        "nonempty_pct": 81.25,
+        "file_edit_error": 6,
+        "timeout_or_bad_exit": 19,
+        "avg_tools": 15.65625,
+        "mean_sec_task": 128.47884856909513,
+        "mean_sec_n": 32,
+        "proj_120_hours": 4.2826282856365046,
+        "proj_flag": "SAFE"
+      },
+      "ext16": {
+        "panel": "ext16",
+        "n": 16,
+        "resolved": 4,
+        "resolved_ids": [
+          "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+          "pallets__click.fde47b4b.pr_2555",
+          "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+          "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+        ],
+        "right_file_pct": null,
+        "nonempty_pct": 75.0,
+        "file_edit_error": 5,
+        "timeout_or_bad_exit": 8,
+        "avg_tools": 15.0625,
+        "mean_sec_task": 123.48220984637737,
+        "mean_sec_n": 16,
+        "proj_120_hours": 4.116073661545912,
+        "proj_flag": "SAFE"
+      },
+      "combined": {
+        "panel": "combined48",
+        "n": 48,
+        "resolved": 7,
+        "resolved_ids_val32": [
+          "rich_4077",
+          "fastapi_14077",
+          "rich_3067"
+        ],
+        "resolved_ids_ext16": [
+          "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+          "pallets__click.fde47b4b.pr_2555",
+          "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+          "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+        ],
+        "right_file_pct": 59.375,
+        "nonempty_pct": 79.16666666666667,
+        "file_edit_error": 11,
+        "timeout_or_bad_exit": 27,
+        "avg_tools": 15.458333333333334,
+        "mean_sec_task": 126.81330232818921,
+        "proj_120_hours": 4.227110077606307,
+        "proj_flag": "SAFE"
+      },
+      "meta": {
+        "name": "G001 sft82 (submitted challenger)",
+        "card_file": "g001_challenger.md",
+        "kaggle_public": "PENDING (ref 59165460)",
+        "expected_kaggle": "~0.05\u20130.08 (guess vs onpolicy 0.01 / clean59 0.08)",
+        "status": "submitted",
+        "package": "Bounded G001 `exp_G001_e4b_sft82`, 24/24/3min/30s at submit. Current on-disk challenger zip may be budget_28 \u2014 see budget_28 card.",
+        "notes": "Phase0 locked bar 7/48 under Kaggle budgets."
+      }
+    },
+    "g001_budget_28": {
+      "val32": {
+        "panel": "val32",
+        "n": 32,
+        "resolved": 4,
+        "resolved_ids": [
+          "fastapi_14463",
+          "fastapi_14360",
+          "rich_4077",
+          "fastapi_14077"
+        ],
+        "right_file_pct": 56.25,
+        "nonempty_pct": 75.0,
+        "file_edit_error": 11,
+        "timeout_or_bad_exit": 19,
+        "avg_tools": 18.1875,
+        "mean_sec_task": 153.641395509243,
+        "mean_sec_n": 32,
+        "proj_120_hours": 5.1213798503081005,
+        "proj_flag": "SAFE"
+      },
+      "ext16": {
+        "panel": "ext16",
+        "n": 16,
+        "resolved": 4,
+        "resolved_ids": [
+          "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+          "pallets__click.fde47b4b.pr_2555",
+          "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+          "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+        ],
+        "right_file_pct": null,
+        "nonempty_pct": 81.25,
+        "file_edit_error": 2,
+        "timeout_or_bad_exit": 7,
+        "avg_tools": 18.0625,
+        "mean_sec_task": 150.4628254622221,
+        "mean_sec_n": 16,
+        "proj_120_hours": 5.015427515407404,
+        "proj_flag": "SAFE"
+      },
+      "combined": {
+        "panel": "combined48",
+        "n": 48,
+        "resolved": 8,
+        "resolved_ids_val32": [
+          "fastapi_14463",
+          "fastapi_14360",
+          "rich_4077",
+          "fastapi_14077"
+        ],
+        "resolved_ids_ext16": [
+          "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+          "pallets__click.fde47b4b.pr_2555",
+          "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+          "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+        ],
+        "right_file_pct": 56.25,
+        "nonempty_pct": 77.08333333333333,
+        "file_edit_error": 13,
+        "timeout_or_bad_exit": 26,
+        "avg_tools": 18.145833333333332,
+        "mean_sec_task": 152.58187216023603,
+        "proj_120_hours": 5.086062405341202,
+        "proj_flag": "SAFE"
+      },
+      "meta": {
+        "name": "G001 budget_28 (local promote)",
+        "card_file": "g001_budget_28.md",
+        "kaggle_public": "not submitted",
+        "expected_kaggle": "\u2265 G001 PENDING (~0.05\u20130.08+)",
+        "status": "local promote only",
+        "package": "`submissions/exp_G001_budget_28` \u2014 28/28/3.5min/30s + frozen G001 LoRA.",
+        "notes": "Beat 7/48 \u2192 8/48; promoted local challenger zip only."
+      }
+    },
+    "onpolicy_v2": {
+      "val32": {
+        "panel": "val32",
+        "n": 32,
+        "resolved": 2,
+        "resolved_ids": [
+          "fastapi_14616",
+          "rich_3067"
+        ],
+        "right_file_pct": 50.0,
+        "nonempty_pct": 71.875,
+        "file_edit_error": 4,
+        "timeout_or_bad_exit": 17,
+        "avg_tools": 18.0625,
+        "mean_sec_task": 121.92589370161295,
+        "mean_sec_n": 32,
+        "proj_120_hours": 4.064196456720432,
+        "proj_flag": "SAFE"
+      },
+      "ext16": {
+        "panel": "ext16",
+        "n": 16,
+        "resolved": 3,
+        "resolved_ids": [
+          "pallets__click.fde47b4b.pr_2555",
+          "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+          "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+        ],
+        "right_file_pct": null,
+        "nonempty_pct": 62.5,
+        "file_edit_error": 3,
+        "timeout_or_bad_exit": 10,
+        "avg_tools": 18.5,
+        "mean_sec_task": 126.6594765484333,
+        "mean_sec_n": 16,
+        "proj_120_hours": 4.221982551614444,
+        "proj_flag": "SAFE"
+      },
+      "combined": {
+        "panel": "combined48",
+        "n": 48,
+        "resolved": 5,
+        "resolved_ids_val32": [
+          "fastapi_14616",
+          "rich_3067"
+        ],
+        "resolved_ids_ext16": [
+          "pallets__click.fde47b4b.pr_2555",
+          "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+          "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+        ],
+        "right_file_pct": 50.0,
+        "nonempty_pct": 68.75,
+        "file_edit_error": 7,
+        "timeout_or_bad_exit": 27,
+        "avg_tools": 18.208333333333332,
+        "mean_sec_task": 123.50375465055306,
+        "proj_120_hours": 4.116791821685102,
+        "proj_flag": "SAFE"
+      },
+      "meta": {
+        "name": "e4b_ttc_arm4_3_onpolicy_v2",
+        "card_file": "e4b_ttc_arm4_3_onpolicy_v2.md",
+        "kaggle_public": 0.01,
+        "expected_kaggle": "0.01 (matches bounded 5/48)",
+        "status": "scored",
+        "package": "Protected `submissions/e4b_ttc_arm4_3_onpolicy_v2` + `adapters/e4b_onpolicy_v2`. Loose bar 5/32 was budget-inflated.",
+        "notes": "Optimize under 24/24/3/30; do not chase loose 5/32."
+      }
+    },
+    "clean59": {
+      "val32": {
+        "panel": "val32",
+        "n": 12,
+        "resolved": 0,
+        "resolved_ids": [],
+        "right_file_pct": 66.66666666666667,
+        "nonempty_pct": 100.0,
+        "file_edit_error": 2,
+        "timeout_or_bad_exit": 5,
+        "avg_tools": 11.666666666666666,
+        "mean_sec_task": 109.46679373582204,
+        "mean_sec_n": 12,
+        "proj_120_hours": 3.6488931245274014,
+        "proj_flag": "SAFE"
+      },
+      "ext16": {
+        "panel": "ext16",
+        "n": 0,
+        "resolved": 0,
+        "resolved_ids": [],
+        "right_file_pct": null,
+        "nonempty_pct": null,
+        "file_edit_error": 0,
+        "timeout_or_bad_exit": 0,
+        "avg_tools": null,
+        "mean_sec_task": null,
+        "proj_120_hours": null,
+        "proj_flag": "NO_DATA"
+      },
+      "combined": {
+        "panel": "combined48",
+        "n": 12,
+        "resolved": 0,
+        "resolved_ids_val32": [],
+        "resolved_ids_ext16": [],
+        "right_file_pct": 66.66666666666667,
+        "nonempty_pct": 100.0,
+        "file_edit_error": 2,
+        "timeout_or_bad_exit": 5,
+        "avg_tools": 11.666666666666666,
+        "mean_sec_task": 109.46679373582204,
+        "proj_120_hours": 3.6488931245274014,
+        "proj_flag": "SAFE"
+      },
+      "meta": {
+        "name": "e4b_ttc_arm4_2_clean59",
+        "card_file": "e4b_ttc_arm4_2_clean59.md",
+        "kaggle_public": 0.08,
+        "expected_kaggle": "0.08 (observed); refresh after /48",
+        "status": "partial val32 12/32",
+        "package": "`submissions/e4b_ttc_arm4_2_clean59` + `adapters/e4b_clean59_v1`; local clone `exp_clean59_kaggle08_local48`.",
+        "notes": "Highest known public score; local /48 in flight."
+      }
+    },
+    "arm4_2": {
+      "val32": {
+        "panel": "val32",
+        "n": 0,
+        "resolved": 0,
+        "resolved_ids": [],
+        "right_file_pct": null,
+        "nonempty_pct": null,
+        "file_edit_error": 0,
+        "timeout_or_bad_exit": 0,
+        "avg_tools": null,
+        "mean_sec_task": null,
+        "proj_120_hours": null,
+        "proj_flag": "NO_DATA"
+      },
+      "ext16": {
+        "panel": "ext16",
+        "n": 0,
+        "resolved": 0,
+        "resolved_ids": [],
+        "right_file_pct": null,
+        "nonempty_pct": null,
+        "file_edit_error": 0,
+        "timeout_or_bad_exit": 0,
+        "avg_tools": null,
+        "mean_sec_task": null,
+        "proj_120_hours": null,
+        "proj_flag": "NO_DATA"
+      },
+      "combined": {
+        "panel": "combined48",
+        "n": 0,
+        "resolved": 0,
+        "resolved_ids_val32": [],
+        "resolved_ids_ext16": [],
+        "right_file_pct": null,
+        "nonempty_pct": null,
+        "file_edit_error": 0,
+        "timeout_or_bad_exit": 0,
+        "avg_tools": null,
+        "mean_sec_task": null,
+        "proj_120_hours": null,
+        "proj_flag": "NO_DATA"
+      },
+      "meta": {
+        "name": "e4b_ttc_arm4_2",
+        "card_file": "e4b_ttc_arm4_2.md",
+        "kaggle_public": 0.05,
+        "expected_kaggle": "0.05 (observed); refresh after /48",
+        "status": "queued behind clean59 (no local rows yet)",
+        "package": "No-LoRA SequentialAgent; local clone `exp_arm4_2_kaggle05_local48`; budgets 24/24/3/30, sampling 0.1/0.4.",
+        "notes": "dev91 12/91=13.2% is a different panel."
+      }
+    }
+  },
+  "schema_fields": [
+    "Resolved",
+    "Right File %",
+    "Non-Empty %",
+    "FileEditError count",
+    "Timeout/Exit!=0 count",
+    "Avg Tools",
+    "Mean Sec/Task",
+    "Projected 120-Task Serial Hours",
+    "proj_flag SAFE|BORDERLINE|CUTOFF_RISK"
+  ]
+}

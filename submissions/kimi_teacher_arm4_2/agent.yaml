@@ -1,0 +1,14 @@
+name: kimi_teacher_arm4_2
+agent_class: LlmAgent
+model: moonshotai/kimi-k3.1-pro
+description: >
+  On-policy teacher rollout using e4b_ttc_arm4_2 Stage 1 baseline_solver
+  prompt and 4-tool schema (run_command, read_file, edit_file, submit_patch)
+  via NVIDIA NIM moonshotai/kimi-k3.1-pro.
+instruction: !include prompts/baseline_solver.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

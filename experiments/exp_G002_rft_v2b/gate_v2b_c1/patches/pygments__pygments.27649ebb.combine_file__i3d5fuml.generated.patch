@@ -1,0 +1,23 @@
+diff --git a/pygments/lexers/__init__.py b/pygments/lexers/__init__.py
+index a2eaf71..b7862c6 100644
+--- a/pygments/lexers/__init__.py
++++ b/pygments/lexers/__init__.py
+@@ -322,6 +322,18 @@ def guess_lexer(_text, **options):
+     # try to get a vim modeline first
+     ft = get_filetype_from_buffer(_text)
+ 
++    # Check for specific Ragel/ANTLR directives
++    if "@LANG: ruby" in _text:
++        try:
++            return get_lexer_by_name('RagelRubyLexer', **options)
++        except ClassNotFound:
++            pass
++    if "@LANG: objc" in _text:
++        try:
++            return get_lexer_by_name('RagelObjectiveCLexer', **options)
++        except ClassNotFound:
++            pass
++
+     if ft is not None:
+         try:
+             return get_lexer_by_name(ft, **options)

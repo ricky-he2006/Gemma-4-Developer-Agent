@@ -1,0 +1,16 @@
+diff --git a/pygments/lexers/_mapping.py b/pygments/lexers/_mapping.py
+index 69a1cb1..b38f67f 100644
+--- a/pygments/lexers/_mapping.py
++++ b/pygments/lexers/_mapping.py
+@@ -2,6 +2,11 @@
+ # DO NOT EDIT BY HAND; run `tox -e mapfiles` instead.
+ 
+ LEXERS = {
++    'DtdLexer': ('pygments.lexers', 'DTD', ('dtd',), ('*.dtd',), ('text/x-dtd',)),
++    'XsltLexer': ('pygments.lexers', 'XSLT', ('xslt', 'xsl'), ('*.xsl', '*.xslt'), ('text/xml', 'application/xml', 'text/xsl', 'application/xslt', 'application/xml-stylesheet')),\n    'DtdLexer': ('pygments.lexers', 'DTD', ('dtd',), ('*.dtd',), ('text/x-dtd',)),
++    'XsltLexer': ('pygments.lexers', 'XSLT', ('xslt', 'xsl'), ('*.xsl', '*.xslt'), ('text/xml', 'application/xml', 'text/xsl', 'application/xslt', 'application/xml-stylesheet')),
++    'DtdLexer': ('pygments.lexers', 'DTD', ('dtd',), ('*.dtd',), ('text/x-dtd',)),
++    'XsltLexer': ('pygments.lexers', 'XSLT', ('xslt', 'xsl'), ('*.xsl', '*.xslt'), ('text/xml', 'application/xml', 'text/xsl', 'application/xslt', 'application/xml-stylesheet')),
+     'ABAPLexer': ('pygments.lexers.business', 'ABAP', ('abap',), ('*.abap', '*.ABAP'), ('text/x-abap',)),
+     'AMDGPULexer': ('pygments.lexers.amdgpu', 'AMDGPU', ('amdgpu',), ('*.isa',), ()),
+     'APLLexer': ('pygments.lexers.apl', 'APL', ('apl',), ('*.apl', '*.aplf', '*.aplo', '*.apln', '*.aplc', '*.apli', '*.dyalog'), ()),

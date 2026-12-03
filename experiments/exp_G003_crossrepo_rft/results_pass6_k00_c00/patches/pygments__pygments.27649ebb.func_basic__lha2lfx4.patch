@@ -1,0 +1,19 @@
+diff --git a/pygments/formatters/rtf.py b/pygments/formatters/rtf.py
+index 9c3ab9d..0a87e82 100644
+--- a/pygments/formatters/rtf.py
++++ b/pygments/formatters/rtf.py
+@@ -238,11 +238,11 @@ class RtfFormatter(Formatter):
+     def _lineno_template(self):
+         if self.lineno_fontsize != self.fontsize:
+             return '{{\\cf{} \\fs{} %s{}}}'.format(self.color_mapping[self.lineno_color],
+-                          self.fontsize,
+-                          " " * (self.lineno_padding + 1))
++                                              self.fontsize,
++                                              " " * self.lineno_padding)
+ 
+         return '{{\\cf{} %s{}}}'.format(self.color_mapping[self.lineno_color],
+-                      " " * (self.lineno_padding - 1))
++                                    " " * self.lineno_padding)
+ 
+     @property
+     def _hl_open_str(self):

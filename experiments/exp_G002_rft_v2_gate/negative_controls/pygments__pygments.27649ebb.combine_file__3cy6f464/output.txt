@@ -1,0 +1,312 @@
+STDOUT:
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+........................................................................ [ 11%]
+........................................................................ [ 14%]
+........................................................................ [ 17%]
+........................................................................ [ 20%]
+........................................................................ [ 23%]
+........................................................................ [ 26%]
+........................................................................ [ 29%]
+........................................................................ [ 32%]
+........................................................................ [ 35%]
+........................................................................ [ 38%]
+........................................................................ [ 41%]
+........................................................................ [ 44%]
+........................................................................ [ 47%]
+........................................................................ [ 50%]
+........................................................................ [ 53%]
+........................................................................ [ 56%]
+........................................................................ [ 59%]
+........................................................................ [ 62%]
+........................................................................ [ 65%]
+........................................................................ [ 68%]
+........................................................................ [ 70%]
+........................................................................ [ 73%]
+........................................................................ [ 76%]
+........................................................................ [ 79%]
+........................................................................ [ 82%]
+........................................................................ [ 85%]
+........................................................................ [ 88%]
+........................................................................ [ 91%]
+........................................................................ [ 94%]
+.......................................................ss...ss.......... [ 97%]
+..ss...ss.............FFFFFFF.........F....................              [100%]
+=================================== FAILURES ===================================
+____________________________ TestFilters.test_basic ____________________________
+
+self = <tests.test_basic_api.TestFilters object at 0xeb4d8859afd0>
+
+    def test_basic(self):
+        filters_args = [
+            ('whitespace', {'spaces': True, 'tabs': True, 'newlines': True}),
+            ('whitespace', {'wstokentype': False, 'spaces': True}),
+            ('highlight', {'names': ['isinstance', 'lexers', 'x']}),
+            ('codetagify', {'codetags': 'API'}),
+            ('keywordcase', {'case': 'capitalize'}),
+            ('raiseonerror', {}),
+            ('gobble', {'n': 4}),
+            ('tokenmerge', {}),
+            ('symbols', {'lang': 'isabelle'}),
+        ]
+        for x, args in filters_args:
+            lx = lexers.PythonLexer()
+>           lx.add_filter(x, **args)
+
+tests/test_basic_api.py:347: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pygments/lexer.py:186: in add_filter
+    filter_ = get_filter_by_name(filter_, **options)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+filtername = 'whitespace'
+options = {'spaces': True, 'tabs': True, 'newlines': True}
+
+    def get_filter_by_name(filtername, **options):
+        """Return an instantiated filter.
+    
+        Options are passed to the filter initializer if wanted.
+        Raise a ClassNotFound if not found.
+        """
+        cls = find_filter_class(filtername)
+        if cls:
+            return cls()
+        else:
+            if 'default' in options:
+                return options['default']
+>           raise ClassNotFound(f'filter {filtername!r} not found')
+E           pygments.util.ClassNotFound: filter 'whitespace' not found
+
+pygments/filters/__init__.py:44: ClassNotFound
+________________________ TestFilters.test_raiseonerror _________________________
+
+self = <tests.test_basic_api.TestFilters object at 0xeb4d8859b390>
+
+    def test_raiseonerror(self):
+        lx = lexers.PythonLexer()
+>       lx.add_filter('raiseonerror', excclass=RuntimeError)
+
+tests/test_basic_api.py:364: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pygments/lexer.py:186: in add_filter
+    filter_ = get_filter_by_name(filter_, **options)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+filtername = 'raiseonerror', options = {'excclass': <class 'RuntimeError'>}
+
+    def get_filter_by_name(filtername, **options):
+        """Return an instantiated filter.
+    
+        Options are passed to the filter initializer if wanted.
+        Raise a ClassNotFound if not found.
+        """
+        cls = find_filter_class(filtername)
+        if cls:
+            return cls()
+        else:
+            if 'default' in options:
+                return options['default']
+>           raise ClassNotFound(f'filter {filtername!r} not found')
+E           pygments.util.ClassNotFound: filter 'raiseonerror' not found
+
+pygments/filters/__init__.py:44: ClassNotFound
+_________________________ TestFilters.test_whitespace __________________________
+
+self = <tests.test_basic_api.TestFilters object at 0xeb4d882556e0>
+
+    def test_whitespace(self):
+        lx = lexers.PythonLexer()
+>       lx.add_filter('whitespace', spaces='%')
+
+tests/test_basic_api.py:369: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pygments/lexer.py:186: in add_filter
+    filter_ = get_filter_by_name(filter_, **options)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+filtername = 'whitespace', options = {'spaces': '%'}
+
+    def get_filter_by_name(filtername, **options):
+        """Return an instantiated filter.
+    
+        Options are passed to the filter initializer if wanted.
+        Raise a ClassNotFound if not found.
+        """
+        cls = find_filter_class(filtername)
+        if cls:
+            return cls()
+        else:
+            if 'default' in options:
+                return options['default']
+>           raise ClassNotFound(f'filter {filtername!r} not found')
+E           pygments.util.ClassNotFound: filter 'whitespace' not found
+
+pygments/filters/__init__.py:44: ClassNotFound
+_________________________ TestFilters.test_keywordcase _________________________
+
+self = <tests.test_basic_api.TestFilters object at 0xeb4d88255810>
+
+    def test_keywordcase(self):
+        lx = lexers.PythonLexer()
+>       lx.add_filter('keywordcase', case='capitalize')
+
+tests/test_basic_api.py:377: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pygments/lexer.py:186: in add_filter
+    filter_ = get_filter_by_name(filter_, **options)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+filtername = 'keywordcase', options = {'case': 'capitalize'}
+
+    def get_filter_by_name(filtername, **options):
+        """Return an instantiated filter.
+    
+        Options are passed to the filter initializer if wanted.
+        Raise a ClassNotFound if not found.
+        """
+        cls = find_filter_class(filtername)
+        if cls:
+            return cls()
+        else:
+            if 'default' in options:
+                return options['default']
+>           raise ClassNotFound(f'filter {filtername!r} not found')
+E           pygments.util.ClassNotFound: filter 'keywordcase' not found
+
+pygments/filters/__init__.py:44: ClassNotFound
+___________________________ TestFilters.test_codetag ___________________________
+
+self = <tests.test_basic_api.TestFilters object at 0xeb4d87ba9fd0>
+
+    def test_codetag(self):
+        lx = lexers.PythonLexer()
+>       lx.add_filter('codetagify')
+
+tests/test_basic_api.py:385: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pygments/lexer.py:186: in add_filter
+    filter_ = get_filter_by_name(filter_, **options)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+filtername = 'codetagify', options = {}
+
+    def get_filter_by_name(filtername, **options):
+        """Return an instantiated filter.
+    
+        Options are passed to the filter initializer if wanted.
+        Raise a ClassNotFound if not found.
+        """
+        cls = find_filter_class(filtername)
+        if cls:
+            return cls()
+        else:
+            if 'default' in options:
+                return options['default']
+>           raise ClassNotFound(f'filter {filtername!r} not found')
+E           pygments.util.ClassNotFound: filter 'codetagify' not found
+
+pygments/filters/__init__.py:44: ClassNotFound
+______________________ TestFilters.test_codetag_boundary _______________________
+
+self = <tests.test_basic_api.TestFilters object at 0xeb4d884468b0>
+
+    def test_codetag_boundary(self):
+        # ticket #368
+        lx = lexers.PythonLexer()
+>       lx.add_filter('codetagify')
+
+tests/test_basic_api.py:394: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pygments/lexer.py:186: in add_filter
+    filter_ = get_filter_by_name(filter_, **options)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+filtername = 'codetagify', options = {}
+
+    def get_filter_by_name(filtername, **options):
+        """Return an instantiated filter.
+    
+        Options are passed to the filter initializer if wanted.
+        Raise a ClassNotFound if not found.
+        """
+        cls = find_filter_class(filtername)
+        if cls:
+            return cls()
+        else:
+            if 'default' in options:
+                return options['default']
+>           raise ClassNotFound(f'filter {filtername!r} not found')
+E           pygments.util.ClassNotFound: filter 'codetagify' not found
+
+pygments/filters/__init__.py:44: ClassNotFound
+___________________________ TestFilters.test_symbols ___________________________
+
+self = <tests.test_basic_api.TestFilters object at 0xeb4d88446690>
+
+    def test_symbols(self):
+        lx = lexers.IsabelleLexer()
+>       lx.add_filter('symbols')
+
+tests/test_basic_api.py:401: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+pygments/lexer.py:186: in add_filter
+    filter_ = get_filter_by_name(filter_, **options)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+filtername = 'symbols', options = {}
+
+    def get_filter_by_name(filtername, **options):
+        """Return an instantiated filter.
+    
+        Options are passed to the filter initializer if wanted.
+        Raise a ClassNotFound if not found.
+        """
+        cls = find_filter_class(filtername)
+        if cls:
+            return cls()
+        else:
+            if 'default' in options:
+                return options['default']
+>           raise ClassNotFound(f'filter {filtername!r} not found')
+E           pygments.util.ClassNotFound: filter 'symbols' not found
+
+pygments/filters/__init__.py:44: ClassNotFound
+__________________________________ test_F_opt __________________________________
+
+    def test_F_opt():
+        filename = TESTFILE
+>       o = check_success('-Fhighlight:tokentype=Name.Blubb,'
+                          'names=TESTFILE filename', '-fhtml', filename)
+
+tests/test_cmdline.py:188: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+cmdline = ('-Fhighlight:tokentype=Name.Blubb,names=TESTFILE filename', '-fhtml', '/workspace/tests/test_cmdline.py')
+kwds = {}
+
+    def check_success(*cmdline, **kwds):
+        code, out, err = run_cmdline(*cmdline, **kwds)
+>       assert code == 0
+E       assert 1 == 0
+
+tests/test_cmdline.py:65: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_basic_api.py::TestFilters::test_basic - pygments.util.Class...
+FAILED tests/test_basic_api.py::TestFilters::test_raiseonerror - pygments.uti...
+FAILED tests/test_basic_api.py::TestFilters::test_whitespace - pygments.util....
+FAILED tests/test_basic_api.py::TestFilters::test_keywordcase - pygments.util...
+FAILED tests/test_basic_api.py::TestFilters::test_codetag - pygments.util.Cla...
+FAILED tests/test_basic_api.py::TestFilters::test_codetag_boundary - pygments...
+FAILED tests/test_basic_api.py::TestFilters::test_symbols - pygments.util.Cla...
+FAILED tests/test_cmdline.py::test_F_opt - assert 1 == 0
+8 failed, 2419 passed, 8 skipped in 2.98s
+
+STDERR:

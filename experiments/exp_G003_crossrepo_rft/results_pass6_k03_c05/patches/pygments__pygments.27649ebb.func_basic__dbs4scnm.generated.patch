@@ -1,0 +1,16 @@
+diff --git a/pygments/lexers/ml.py b/pygments/lexers/ml.py
+index fbd2ffd..724e6a9 100644
+--- a/pygments/lexers/ml.py
++++ b/pygments/lexers/ml.py
+@@ -82,9 +82,9 @@ class SMLLexer(RegexLexer):
+ 
+     def end_id_callback(self, match):
+         if match.group(1) in self.alphanumid_reserved:
+-            token = Error
++            token = Keyword.Reserved
+         elif match.group(1) in self.symbolicid_reserved:
+-            token = Error
++            token = Punctuation
+         else:
+             token = Name
+         yield match.start(1), token, match.group(1)

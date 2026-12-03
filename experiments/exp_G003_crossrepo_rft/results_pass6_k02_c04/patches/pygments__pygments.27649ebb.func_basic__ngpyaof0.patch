@@ -1,0 +1,15 @@
+diff --git a/pygments/lexers/perl.py b/pygments/lexers/perl.py
+index 20c049d..5238e43 100644
+--- a/pygments/lexers/perl.py
++++ b/pygments/lexers/perl.py
+@@ -69,8 +69,8 @@ class PerlLexer(RegexLexer):
+             (r's%(\\\\|\\[^\\]|[^\\%])*%(\\\\|\\[^\\]|[^\\%])*%[egimosx]*',
+                 String.Regex),
+             # balanced delimiters
+-            (r's\{(\\\\|\\[^\\]|[^\\}])*\}\s*', String.Regex, 'balanced-regex'),
+-            (r's<(\\\\|\\[^\\]|[^\\>])*>\s*', String.Regex, 'balanced-regex'),
++            (r's\{(.*?)\}\s*', String.Regex, 'balanced-regex'),
++            (r's<.*?>\s*', String.Regex, 'balanced-regex'),
+             (r's\[(\\\\|\\[^\\]|[^\\\]])*\]\s*', String.Regex,
+                 'balanced-regex'),
+             (r's\((\\\\|\\[^\\]|[^\\)])*\)\s*', String.Regex,

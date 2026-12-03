@@ -1,0 +1,20 @@
+diff --git a/pygments/formatters/html.py b/pygments/formatters/html.py
+index 38c10fa..513f60c 100644
+--- a/pygments/formatters/html.py
++++ b/pygments/formatters/html.py
+@@ -579,6 +579,15 @@ class HtmlFormatter(Formatter):
+             args = list(arg)
+ 
+         def prefix(cls):
++            if isinstance(arg, list):
++                # Case for multiple selectors passed in arg, e.g., ['.foo', '.bar']
++                # Expected format: '.foo .hll, .bar .hll'
++                selectors = []
++                for selector in arg:
++                    selectors.append(f'{selector} {cls}')
++                return ', '.join(selectors)
++            
++            # Existing logic for single string argument
+             if cls:
+                 cls = cls + '.'
+             tmp = []

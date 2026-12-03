@@ -1,0 +1,13 @@
+diff --git a/pygments/filters/__init__.py b/pygments/filters/__init__.py
+index 86e8dac..fb66400 100644
+--- a/pygments/filters/__init__.py
++++ b/pygments/filters/__init__.py
+@@ -746,7 +746,7 @@ class NameHighlightFilter(Filter):
+             self.tokentype = Name.Function
+ 
+     def filter(self, lexer, stream):
+-        for ttype, value in stream:
++        for ttype, value in reversed(stream):
+             if ttype in Name and value in self.names:
+                 yield self.tokentype, value
+             else:

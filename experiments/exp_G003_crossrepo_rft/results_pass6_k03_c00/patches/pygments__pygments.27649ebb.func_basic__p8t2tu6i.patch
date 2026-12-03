@@ -1,0 +1,15 @@
+diff --git a/pygments/lexers/robotframework.py b/pygments/lexers/robotframework.py
+index a96ae3c..c5af7f2 100644
+--- a/pygments/lexers/robotframework.py
++++ b/pygments/lexers/robotframework.py
+@@ -147,7 +147,9 @@ class RowTokenizer:
+             yield value, COMMENT
+         elif separator:
+             yield value, SEPARATOR
+-        elif heading:
++        elif value:
++            # Default token for content, including test case names
++            yield value, TC_KW_NAME
+             yield value, HEADING
+         else:
+             yield from self._table.tokenize(value, index)

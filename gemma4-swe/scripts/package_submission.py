@@ -48,20 +48,41 @@ def main():
         shutil.rmtree(SUB3)
     shutil.copytree(SUB2, SUB3)
 
-    # 2. adapter in
+    # 2. adapter in — rewrite base_model_name_or_path so Kaggle does not see
+    # a Spark-absolute path (that can make LoRA load fail → ~0.00 public).
     dst = os.path.join(SUB3, "adapters", "swe_lora")
-    os.makedirs(os.path.dirname(dst), exist_ok=True)
-    for f in ("adapter_config.json", "adapter_model.safetensors"):
-        shutil.copy2(os.path.join(adapter, f), os.path.join(dst, f))
+    os.makedirs(dst, exist_ok=True)
+    shutil.copy2(
+        os.path.join(adapter, "adapter_model.safetensors"),
+        os.path.join(dst, "adapter_model.safetensors"),
+    )
+    cfg_src = os.path.join(adapter, "adapter_config.json")
+    with open(cfg_src, encoding="utf-8") as f:
+        cfg = json.load(f)
+    cfg["base_model_name_or_path"] = "gemma-4-31b-it-qat-w4a16-ct"
+    with open(os.path.join(dst, "adapter_config.json"), "w", encoding="utf-8") as f:
+        json.dump(cfg, f, indent=2)
+        f.write("\n")
 
-    # 3. agent.yaml
-    import yaml
+    # 3. agent.yaml — insert adapter ONLY on the real top-level model line.
+    # A naive substring replace matched the comment
+    #   "#   - single base model: gemma-4-31b-it-qat-w4a16-ct"
+    # and put `adapter:` in the wrong place.
     ypath = os.path.join(SUB3, "agent.yaml")
     with open(ypath, encoding="utf-8") as f:
-        cfg = yaml.safe_load(f)
-    cfg["adapter"] = "swe_lora"
-    with open(ypath, "w", encoding="utf-8") as f:
-        yaml.safe_dump(cfg, f, sort_keys=False, allow_unicode=True)
+        lines = f.read().splitlines(keepends=True)
+    if not any(l.startswith("adapter:") for l in lines):
+        out_lines = []
+        inserted = False
+        for line in lines:
+            out_lines.append(line)
+            if (not inserted) and line.strip() == "model: gemma-4-31b-it-qat-w4a16-ct":
+                out_lines.append("adapter: swe_lora\n")
+                inserted = True
+        if not inserted:
+            sys.exit("FATAL: could not find top-level model line to attach adapter")
+        with open(ypath, "w", encoding="utf-8") as f:
+            f.writelines(out_lines)
 
     # 4. zip
     out = os.path.join(PROJ, "submissions", "submission_3.zip")
@@ -92,8 +113,7 @@ def main():
         with safe_open(tmp, framework="pt") as sf:
             for k in sf.keys():
                 if "lora" in k.lower():
-                    s += float(sf.get_slice(k).get_flattened_data()
-                               .abs().sum().item())
+                    s += float(sf.get_tensor(k).abs().sum().item())
                     n += 1
         if n == 0 or s < 1e-6:
             sys.exit(f"FATAL: LoRA tensors zero/missing ({n} tensors, "

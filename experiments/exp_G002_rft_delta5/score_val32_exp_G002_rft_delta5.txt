@@ -1,0 +1,2 @@
+exp_G002_rft_delta5: n=32 | resolved=2/32 (6.2%) | rf_all=20/32 (62.5%) | rf_fail=18/30 (60.0%) | non_empty=28/32 (87.5%) | avg_tools=15.9 | exit=2:5 | exit=124:1 | FileEditError:10 | timeout_300s:0
+  RESOLVED: ['rich_4077', 'rich_3067']

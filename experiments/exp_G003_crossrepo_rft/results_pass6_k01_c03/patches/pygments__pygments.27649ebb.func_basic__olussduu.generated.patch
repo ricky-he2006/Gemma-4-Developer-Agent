@@ -1,0 +1,14 @@
+diff --git a/pygments/lexers/templates.py b/pygments/lexers/templates.py
+index 5ad2675..6e5fcb8 100644
+--- a/pygments/lexers/templates.py
++++ b/pygments/lexers/templates.py
+@@ -280,8 +280,7 @@ class VelocityLexer(RegexLexer):
+             rv += 0.15
+         if re.search(r'#\{?foreach\}?\(.+?\).*?#\{?end\}?', text, re.DOTALL):
+             rv += 0.15
+-        if re.search(r'\$!?\{?[a-zA-Z_]\w*(\([^)]*\))?'
+-                     r'(\.\w+(\([^)]*\))?)*\}?', text):
++        if re.search(r'(?<=[\s\$\{\!])\$!?\{?[a-zA-Z_]\w*(\([^)]*\))?' r'(\.\w+(\([^)]*\))?)*\}?', text):
+             rv += 0.01
+         return rv
+ 

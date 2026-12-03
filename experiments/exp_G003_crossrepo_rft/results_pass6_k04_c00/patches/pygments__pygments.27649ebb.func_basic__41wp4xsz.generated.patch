@@ -1,0 +1,20 @@
+diff --git a/pygments/token.py b/pygments/token.py
+index f78018a..9122a8f 100644
+--- a/pygments/token.py
++++ b/pygments/token.py
+@@ -112,9 +112,12 @@ def string_to_tokentype(s):
+     if not s:
+         return Token
+     node = Token
+-    for item in s.split('.'):
+-        node = getattr(node, item)
+-    return node
++    try:
++        for item in s.split('.'):
++            node = getattr(node, item)
++        return node
++    except AttributeError:
++        return Token.Error
+ 
+ 
+ # Map standard token types to short names, used in CSS class naming.

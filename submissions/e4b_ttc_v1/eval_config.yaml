@@ -1,0 +1,11 @@
+# Per-task budgets — e4b_ttc_v1.
+# Same 4.5-minute ceiling as the E4B baseline (public evidence: ~4.5 min is
+# the sweet spot; longer budgets blow the global 12-hour cap over ~120
+# hidden tasks). Stage targets: localize <=45s, best-of-4 <=150s,
+# repair <=60s, submit. A timeout still yields the working-tree diff via
+# the harness fallback extraction.
+evaluation:
+  max_time_minutes: 4.5
+  max_tool_calls: 60
+  max_turns: 100
+  timeout_seconds: 120

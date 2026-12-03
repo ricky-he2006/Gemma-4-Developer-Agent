@@ -1,0 +1,13 @@
+diff --git a/pygments/cmdline.py b/pygments/cmdline.py
+index 46047e8..b89c8c0 100644
+--- a/pygments/cmdline.py
++++ b/pygments/cmdline.py
+@@ -45,7 +45,7 @@ def _parse_options(o_strs):
+                 o_key = o_key.strip()
+                 o_val = o_val.strip()
+             except ValueError:
+-                opts[o_arg] = False
++                opts[o_arg] = True
+             else:
+                 opts[o_key] = o_val.lower()
+     return opts

@@ -1,0 +1,11 @@
+# Root orchestrator — deterministic.
+# max_output_tokens raised 768 -> 2048 so a run_command heredoc (script
+# materialization) or a repair edit_file cannot be truncated mid-call.
+# No thinking_level key: under vLLM's OpenAI endpoint it maps to
+# reasoning_effort and breaks (especially with LoRA).
+temperature: 0.1
+top_p: 0.95
+max_output_tokens: 2048
+thinking_config:
+  thinking_budget: 0
+  include_thoughts: false

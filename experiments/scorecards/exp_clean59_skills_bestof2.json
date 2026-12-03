@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "name": "exp_clean59_skills_bestof2",
+    "card_file": "exp_clean59_skills_bestof2.md",
+    "kaggle_public": "\u2014 (local overnight; no upload)",
+    "expected_kaggle": "\u2014",
+    "status": "no-LoRA overnight; ADK_OK; 120h=SAFE",
+    "package": "/home/rickyhe2006/Documents/Gemma-4-Developer-Agent/submissions/exp_clean59_skills_bestof2",
+    "notes": "additive on Step4 skills control; E4B base only"
+  },
+  "val32": {
+    "panel": "val32",
+    "n": 32,
+    "resolved": 2,
+    "resolved_ids": [
+      "fastapi_14463",
+      "fastapi_14077"
+    ],
+    "right_file_pct": 46.875,
+    "nonempty_pct": 84.375,
+    "file_edit_error": 17,
+    "timeout_or_bad_exit": 12,
+    "avg_tools": 23.71875,
+    "mean_sec_task": 245.57277628034353,
+    "mean_sec_n": 32,
+    "proj_120_hours": 8.185759209344784,
+    "proj_flag": "SAFE"
+  },
+  "ext16": {
+    "panel": "ext16",
+    "n": 16,
+    "resolved": 2,
+    "resolved_ids": [
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": null,
+    "nonempty_pct": 75.0,
+    "file_edit_error": 7,
+    "timeout_or_bad_exit": 8,
+    "avg_tools": 28.8125,
+    "mean_sec_task": 291.78873528540134,
+    "mean_sec_n": 16,
+    "proj_120_hours": 9.726291176180045,
+    "proj_flag": "BORDERLINE"
+  },
+  "combined": {
+    "panel": "combined48",
+    "n": 48,
+    "resolved": 4,
+    "resolved_ids_val32": [
+      "fastapi_14463",
+      "fastapi_14077"
+    ],
+    "resolved_ids_ext16": [
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": 46.875,
+    "nonempty_pct": 81.25,
+    "file_edit_error": 24,
+    "timeout_or_bad_exit": 20,
+    "avg_tools": 25.416666666666668,
+    "mean_sec_task": 260.97809594869614,
+    "proj_120_hours": 8.699269864956538,
+    "proj_flag": "SAFE"
+  }
+}

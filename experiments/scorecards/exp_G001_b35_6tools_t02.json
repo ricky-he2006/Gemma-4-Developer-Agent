@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "name": "exp_G001_b35_6tools_t02",
+    "card_file": "exp_G001_b35_6tools_t02.md",
+    "kaggle_public": "\u2014 (local portable ladder)",
+    "expected_kaggle": "\u2014",
+    "status": "portable; ADK_OK; 120h=SAFE",
+    "package": "/home/rickyhe2006/Documents/Gemma-4-Developer-Agent/submissions/exp_G001_b35_6tools_t02",
+    "notes": "submission.zip-portable; no host harness patches"
+  },
+  "val32": {
+    "panel": "val32",
+    "n": 32,
+    "resolved": 0,
+    "resolved_ids": [],
+    "right_file_pct": 56.25,
+    "nonempty_pct": 87.5,
+    "file_edit_error": 12,
+    "timeout_or_bad_exit": 10,
+    "avg_tools": 13.03125,
+    "mean_sec_task": 175.04670361429453,
+    "mean_sec_n": 32,
+    "proj_120_hours": 5.8348901204764845,
+    "proj_flag": "SAFE"
+  },
+  "ext16": {
+    "panel": "ext16",
+    "n": 16,
+    "resolved": 4,
+    "resolved_ids": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": null,
+    "nonempty_pct": 87.5,
+    "file_edit_error": 5,
+    "timeout_or_bad_exit": 8,
+    "avg_tools": 13.5,
+    "mean_sec_task": 221.92608550190926,
+    "mean_sec_n": 16,
+    "proj_120_hours": 7.3975361833969755,
+    "proj_flag": "SAFE"
+  },
+  "combined": {
+    "panel": "combined48",
+    "n": 48,
+    "resolved": 4,
+    "resolved_ids_val32": [],
+    "resolved_ids_ext16": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": 56.25,
+    "nonempty_pct": 87.5,
+    "file_edit_error": 17,
+    "timeout_or_bad_exit": 18,
+    "avg_tools": 13.1875,
+    "mean_sec_task": 190.67316424349943,
+    "proj_120_hours": 6.3557721414499815,
+    "proj_flag": "SAFE"
+  }
+}

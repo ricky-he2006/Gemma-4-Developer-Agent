@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/data.py b/pygments/lexers/data.py
+index ff3663d..db3cc45 100644
+--- a/pygments/lexers/data.py
++++ b/pygments/lexers/data.py
+@@ -59,7 +59,7 @@ class YamlLexer(ExtendedRegexLexer):
+             context.next_indent = -1
+             context.block_scalar_indent = 1
+             yield match.start(), token_class, text
+-            context.pos = match.start()
++            context.pos = match.end()
+         return callback
+ 
+     def save_indent(token_class, start=False):

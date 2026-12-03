@@ -1,0 +1,13 @@
+diff --git a/pygments/util.py b/pygments/util.py
+index 848f751..1882d3b 100644
+--- a/pygments/util.py
++++ b/pygments/util.py
+@@ -258,7 +258,7 @@ def duplicates_removed(it, already_seen=()):
+         if i in seen:
+             continue
+         lst.append(i)
+-        # Intentionally omit adding to the seen set here
++        seen.add(i)
+     return lst
+ 
+ 

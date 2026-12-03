@@ -1,0 +1,21 @@
+diff --git a/pygments/lexers/data.py b/pygments/lexers/data.py
+index ff3663d..e66bab7 100644
+--- a/pygments/lexers/data.py
++++ b/pygments/lexers/data.py
+@@ -44,10 +44,13 @@ class YamlLexer(ExtendedRegexLexer):
+         """Do not produce empty tokens."""
+         def callback(lexer, match, context):
+             text = match.group()
+-            if not text:
++            if text == '---':
++                yield match.start(), token_class.Comment, text
++            elif not text:
+                 return
+-            yield match.start(), token_class, text
+-            context.pos = match.end()
++            else:
++                yield match.start(), token_class, text
++                context.pos = match.end()
+         return callback
+ 
+     def reset_indent(token_class):

@@ -1,0 +1,351 @@
+{
+  "rft": {
+    "n": 16,
+    "resolved": 2,
+    "right_file": 6,
+    "non_empty": 9,
+    "mean_seconds": 132.99,
+    "avg_tools": 20.56,
+    "solved_task_ids": [
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3"
+    ],
+    "rows": [
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__d07lvn63",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 83.5,
+        "tools": 23,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__i3d5fuml",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": true,
+        "seconds": 178.4,
+        "tools": 22,
+        "error": null
+      },
+      {
+        "task_id": "pallets__click.fde47b4b.pr_2555",
+        "repo": "pallets/click",
+        "resolved": true,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 86.7,
+        "tools": 9,
+        "error": null
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 104.9,
+        "tools": 22,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__hsvifuvs",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 172.7,
+        "tools": 22,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__qjbbq1no",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 158.5,
+        "tools": 22,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+        "repo": "pygments/pygments",
+        "resolved": true,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 150.4,
+        "tools": 22,
+        "error": null
+      },
+      {
+        "task_id": "jawah__charset_normalizer.1fdd6463.pr_378",
+        "repo": "jawah/charset_normalizer",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 59.0,
+        "tools": 23,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__bvcaqo4u",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 82.4,
+        "tools": 23,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__gmjqtq8y",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 109.8,
+        "tools": 12,
+        "error": null
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__l0w8mf0u",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 96.7,
+        "tools": 22,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__3cy6f464",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 192.5,
+        "tools": 23,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__av4fggvx",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": true,
+        "seconds": 213.8,
+        "tools": 16,
+        "error": "Agent exceeded session timeout (3.0 min)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__5xyqjwea",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 141.6,
+        "tools": 22,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__7z1dwaqp",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": true,
+        "seconds": 169.0,
+        "tools": 23,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__uv24jeqg",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 128.0,
+        "tools": 23,
+        "error": "Agent exceeded turns budget (24 turns)"
+      }
+    ]
+  },
+  "onpolicy": {
+    "n": 16,
+    "resolved": 3,
+    "right_file": 8,
+    "non_empty": 10,
+    "mean_seconds": 143.2,
+    "avg_tools": 17.62,
+    "solved_task_ids": [
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk"
+    ],
+    "rows": [
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__3cy6f464",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 216.9,
+        "tools": 21,
+        "error": "Agent exceeded session timeout (3.0 min)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__av4fggvx",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 108.4,
+        "tools": 22,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__5xyqjwea",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 167.4,
+        "tools": 23,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__7z1dwaqp",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 145.1,
+        "tools": 23,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__uv24jeqg",
+        "repo": "pygments/pygments",
+        "resolved": true,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 147.6,
+        "tools": 18,
+        "error": null
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__qjbbq1no",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 192.3,
+        "tools": 13,
+        "error": "Agent exceeded session timeout (3.0 min)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 159.7,
+        "tools": 23,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "jawah__charset_normalizer.1fdd6463.pr_378",
+        "repo": "jawah/charset_normalizer",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": true,
+        "seconds": 55.4,
+        "tools": 13,
+        "error": null
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__bvcaqo4u",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 142.8,
+        "tools": 8,
+        "error": null
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__gmjqtq8y",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 117.6,
+        "tools": 9,
+        "error": null
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__l0w8mf0u",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 139.7,
+        "tools": 20,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__d07lvn63",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": false,
+        "seconds": 80.6,
+        "tools": 23,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__i3d5fuml",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": false,
+        "non_empty": true,
+        "seconds": 171.0,
+        "tools": 23,
+        "error": "Agent exceeded turns budget (24 turns)"
+      },
+      {
+        "task_id": "pallets__click.fde47b4b.pr_2555",
+        "repo": "pallets/click",
+        "resolved": true,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 87.3,
+        "tools": 10,
+        "error": null
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+        "repo": "pygments/pygments",
+        "resolved": true,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 145.3,
+        "tools": 13,
+        "error": null
+      },
+      {
+        "task_id": "pygments__pygments.27649ebb.combine_file__hsvifuvs",
+        "repo": "pygments/pygments",
+        "resolved": false,
+        "right_file": true,
+        "non_empty": true,
+        "seconds": 214.1,
+        "tools": 20,
+        "error": "Agent exceeded session timeout (3.0 min)"
+      }
+    ]
+  }
+}

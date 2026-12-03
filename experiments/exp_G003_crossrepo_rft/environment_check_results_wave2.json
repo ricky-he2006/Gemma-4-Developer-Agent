@@ -1,0 +1,962 @@
+[
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__rwvr19ov",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 2,
+    "error": null,
+    "seconds": 22.02
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.15
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__6erq9cc0",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 2,
+    "error": null,
+    "seconds": 22.55
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_pm_class_rm_base__mw61lmb8",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/freefem/freefem.edp::",
+    "seconds": 25.63
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.88
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__wfsn845e",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/mojo/sample.mojo::",
+    "seconds": 22.37
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_pm_class_rm_base__nfx3bsvw",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/snippets/objectivec/test_literal_number_int.txt::",
+    "seconds": 24.87
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.13
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.25
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.15
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__uo8m9dhk",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/fortranfixed/ahcon.f::",
+    "seconds": 24.62
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.05
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.84
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.5
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__tao3bjaj",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/nodejsrepl/nodejsrepl_test.nodejsrepl::",
+    "seconds": 24.61
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__r7ncesu8",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/snowball/example.sbl::",
+    "seconds": 24.69
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__olussduu",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.46
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.85
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.32
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__2u6152ts",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/lagda/example.lagda::",
+    "seconds": 25.02
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.98
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__37yscb22",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.51
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__9mqvbqoo",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 2,
+    "error": null,
+    "seconds": 22.46
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__z69jkt78",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/erl/erl_session.erl-sh::",
+    "seconds": 25.0
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__0pdwzpjj",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/snowball/example.sbl::",
+    "seconds": 25.25
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.73
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.61
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.95
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__7bouzl9o",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.03
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__y9ilfvpz",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.07
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__gju4a9ta",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 25.53
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zev069k7",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 25.16
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__jrs0gihs",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/snippets/objectivec/test_literal_number_int.txt::",
+    "seconds": 25.17
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__g03vndco",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.0
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__oayc6876",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/lagda/example.lagda::",
+    "seconds": 24.98
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__ja2r5nh5",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_public_api[TerminalFormatter]",
+    "seconds": 24.95
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__5wyzx3ih",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.89
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__1yqjzu72",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.02
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__236mvkxj",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/snippets/robotframework/test_basic.txt::",
+    "seconds": 24.89
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__plsqubx7",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.98
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__x73cdzvg",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/mako/test.mao::",
+    "seconds": 24.67
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__tt7aoh4f",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.07
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__a22hmcmo",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 24.98
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__x56uwc2z",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/snippets/usd/test_metadata.txt::",
+    "seconds": 24.97
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__4m2cujty",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.07
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__4kdt7dkw",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_public_api[HtmlFormatter]",
+    "seconds": 25.08
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__bbk6y4a1",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.48
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__jafjp3wq",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.86
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__p97xugbv",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/perl6/RoleQ.pm6::",
+    "seconds": 24.97
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__l8gmzbr6",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/fan/test.fan::",
+    "seconds": 24.7
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__8jucxqpz",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_guess.py::test_filename_matching[python/unicodedoc.py]",
+    "seconds": 22.22
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ucefsq9m",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/snippets/robotframework/test_basic.txt::",
+    "seconds": 24.88
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__osd8ontp",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.51
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__63deondn",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.36
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_pm_class_rm_base__6hoo3w81",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.02
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__2puahup9",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/snippets/tcl/test_comma_and_at.txt::",
+    "seconds": 24.94
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__3enpuqx0",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 2,
+    "error": null,
+    "seconds": 22.38
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__yh21kmp3",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/nodejsrepl/nodejsrepl_test.nodejsrepl::",
+    "seconds": 24.77
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__x39agflm",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/shen/test.shen::",
+    "seconds": 24.87
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__ne0a838i",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/luau/extraTests.luau::",
+    "seconds": 22.62
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__f2spctk6",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.78
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__6lzep8ez",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.88
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__yvdfeqgm",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/make/Makefile::",
+    "seconds": 24.86
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__o3ptb7it",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/php/ints.php::",
+    "seconds": 24.79
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__fzg3rgr1",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.85
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__aiich627",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/snowball/example.sbl::",
+    "seconds": 25.01
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_pm_class_rm_base__7cxnnikp",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 24.84
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__6g86ll33",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.4
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__19pb8qmo",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_guess.py::test_filename_matching[python/unicodedoc.py]",
+    "seconds": 22.44
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__2wjtctzz",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/matlabsession/matlabsession_sample.txt::",
+    "seconds": 22.83
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__o7ghd8j0",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/delphi/example.pas::",
+    "seconds": 24.88
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__hgttk2w6",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/lagda/example.lagda::",
+    "seconds": 24.86
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__i3hz1kww",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.08
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__yv9dw7az",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.98
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__50x1yqa5",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.46
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__3vnpt2dw",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.0
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__a7injise",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.13
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__bhp623nm",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/shen/test.shen::",
+    "seconds": 24.94
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__wi8p7jw3",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_public_api[RtfFormatter]",
+    "seconds": 25.66
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__kxmchlvg",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/mime/MIME_example.eml::",
+    "seconds": 25.44
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__iextqdne",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/gst/example.gst::",
+    "seconds": 25.4
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__9rm579jv",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/snippets/pycon/unterminated_tb.txt::",
+    "seconds": 22.02
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__2cc4b2ar",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.01
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__mwzitdgr",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 24.96
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__gbl17rjz",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.97
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__i484kazd",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.12
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__mrf5212b",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.22
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__z9qmnwfo",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.99
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__4g8ebihk",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.34
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__janfqaui",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.07
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__55amzzul",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.98
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__nvmhu8km",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/inform6/inform6_example.inf::",
+    "seconds": 24.86
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__nta1zrtf",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_public_api[TerminalFormatter]",
+    "seconds": 24.91
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__wbebp29s",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.7
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__3h9l7tg5",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.06
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__ip9xsgp1",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/inform7/example.ni::",
+    "seconds": 24.7
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__54zb2ej3",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_public_api[LatexFormatter]",
+    "seconds": 24.91
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__5022ikfl",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 24.96
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__fqe26las",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.19
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__0qgh21r6",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.99
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__7e92oxhb",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_public_api[RtfFormatter]",
+    "seconds": 25.4
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__gghb4ukt",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_public_api[RtfFormatter]",
+    "seconds": 25.55
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__lg1mtv30",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/kconfig/Config.in.cache::",
+    "seconds": 25.34
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__fjjyo1cj",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/tads3/tads3_example.t::",
+    "seconds": 24.94
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__sp5jiunu",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.99
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__n9gigln0",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.81
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__7olgvy6o",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.7
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__05ydk7mp",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.91
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__rwbhdg3i",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/lhs/Sudoku.lhs::",
+    "seconds": 24.75
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__1kf9xs84",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_unicode_handling[GroffFormatter]",
+    "seconds": 24.77
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__q7ysui13",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/urbiscript/example.u::",
+    "seconds": 22.47
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__n05z86sn",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 22.59
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ttpl3i08",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.98
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__d1vv5ehx",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/snippets/yaml/test_yaml_colon_in_key_double.txt::",
+    "seconds": 24.98
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__8ii5sq4q",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 21.96
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__10iyw9d8",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.08
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__on0u27qa",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 22.28
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__2yi4gyx5",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/snippets/yaml/test_yaml_colon_in_key_double.txt::",
+    "seconds": 24.69
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_module__ucgcignp",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_unicode_handling[GroffFormatter]",
+    "seconds": 25.41
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__vig7saoj",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/examplefiles/sp/hello.sp::",
+    "seconds": 25.32
+  }
+]

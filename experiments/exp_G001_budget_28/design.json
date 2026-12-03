@@ -1,0 +1,9 @@
+{
+  "syntax_guard": true,
+  "budgets": {
+    "max_time_minutes": 3.5,
+    "max_tool_calls": 28,
+    "max_turns": 28,
+    "timeout_seconds": 30
+  }
+}

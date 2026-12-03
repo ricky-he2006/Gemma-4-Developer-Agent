@@ -1,0 +1,10 @@
+# Patcher — temperature 0.5 for best-of-K candidate diversity. Each call
+# starts from a clean workspace and fresh context (include_contents: none),
+# so sequential calls are independent samples. 2048 output tokens keeps a
+# full edit_file JSON well clear of the truncation cliff.
+temperature: 0.5
+top_p: 0.95
+max_output_tokens: 2048
+thinking_config:
+  thinking_budget: 0
+  include_thoughts: false

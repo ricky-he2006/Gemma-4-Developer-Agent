@@ -1,0 +1,72 @@
+{
+  "meta": {
+    "name": "e4b_ttc_arm4_2",
+    "card_file": "e4b_ttc_arm4_2.md",
+    "kaggle_public": 0.05,
+    "expected_kaggle": "0.05 (observed); refresh after /48",
+    "status": "queued behind clean59",
+    "package": "No-LoRA SequentialAgent; local clone `exp_arm4_2_kaggle05_local48`; budgets 24/24/3/30, sampling 0.1/0.4.",
+    "notes": "dev91 12/91=13.2% is a different panel."
+  },
+  "val32": {
+    "panel": "val32",
+    "n": 32,
+    "resolved": 3,
+    "resolved_ids": [
+      "fastapi_14360",
+      "fastapi_14616",
+      "fastapi_14077"
+    ],
+    "right_file_pct": 65.625,
+    "nonempty_pct": 93.75,
+    "file_edit_error": 13,
+    "timeout_or_bad_exit": 12,
+    "avg_tools": 13.65625,
+    "mean_sec_task": 102.14682321250439,
+    "mean_sec_n": 32,
+    "proj_120_hours": 3.4048941070834795,
+    "proj_flag": "SAFE"
+  },
+  "ext16": {
+    "panel": "ext16",
+    "n": 16,
+    "resolved": 3,
+    "resolved_ids": [
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": null,
+    "nonempty_pct": 81.25,
+    "file_edit_error": 2,
+    "timeout_or_bad_exit": 5,
+    "avg_tools": 12.125,
+    "mean_sec_task": 96.16729812324047,
+    "mean_sec_n": 16,
+    "proj_120_hours": 3.205576604108016,
+    "proj_flag": "SAFE"
+  },
+  "combined": {
+    "panel": "combined48",
+    "n": 48,
+    "resolved": 6,
+    "resolved_ids_val32": [
+      "fastapi_14360",
+      "fastapi_14616",
+      "fastapi_14077"
+    ],
+    "resolved_ids_ext16": [
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": 65.625,
+    "nonempty_pct": 89.58333333333333,
+    "file_edit_error": 15,
+    "timeout_or_bad_exit": 17,
+    "avg_tools": 13.145833333333334,
+    "mean_sec_task": 100.15364818274975,
+    "proj_120_hours": 3.3384549394249916,
+    "proj_flag": "SAFE"
+  }
+}

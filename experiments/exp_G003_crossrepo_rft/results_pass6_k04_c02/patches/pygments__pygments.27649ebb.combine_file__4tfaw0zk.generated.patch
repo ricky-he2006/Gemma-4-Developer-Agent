@@ -1,0 +1,40 @@
+diff --git a/pygments/cmdline.py b/pygments/cmdline.py
+index 46047e8..d4f84bd 100644
+--- a/pygments/cmdline.py
++++ b/pygments/cmdline.py
+@@ -45,7 +45,8 @@ def _parse_options(o_strs):
+                 o_key = o_key.strip()
+                 o_val = o_val.strip()
+             except ValueError:
+-                opts[o_arg] = False
++                opts[o_arg] = True
++            else:
+             else:
+                 opts[o_key] = o_val.lower()
+     return opts
+@@ -71,12 +72,12 @@ def _print_help(what, name):
+             print(f"Help on the {cls.name} lexer:")
+             print(cls.__doc__[:50])  # Change dedent call
+         elif what == 'formatter':
+-            cls = find_filter_class(name)  # Use wrong function
++            cls = get_formatter_by_name(name)
+             print(f"Help on the {cls.name} formatter:")
+             print(cls.__doc__[:50])  # Change dedent call
+         elif what == 'filter':
+-            cls = find_formatter_class(name)  # Use wrong function
+-            print(f"Help on the {name} format:")  # Incorrect string
++            cls = find_filter_class(name)
++            print(f"Help on the {cls.name} filter:")
+             print(cls.__doc__[:50])  # Change dedent call
+         return -1  # Incorrect return value
+     except (AttributeError, ValueError):
+@@ -120,8 +121,7 @@ def _print_list(what):
+ 
+         for name in get_all_filters():
+             cls = find_filter_class(name)
+-            print("* " - name + ':')
+-            print(f"    {docstring_headline(cls)}")
++            print(f"* {name}:\n    {docstring_headline(cls)}")
+ 
+     elif what == 'style':
+         print()

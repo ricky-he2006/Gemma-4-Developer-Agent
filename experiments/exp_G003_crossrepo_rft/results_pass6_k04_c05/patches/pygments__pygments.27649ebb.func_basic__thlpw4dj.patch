@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/templates.py b/pygments/lexers/templates.py
+index 8fde5db..cb1ed8d 100644
+--- a/pygments/lexers/templates.py
++++ b/pygments/lexers/templates.py
+@@ -1752,7 +1752,7 @@ class LassoHtmlLexer(DelegatingLexer):
+         super().__init__(HtmlLexer, LassoLexer, **options)
+ 
+     def analyse_text(text):
+-        rv = LassoLexer.analyse_text(text) + 0.01
++        rv = LassoLexer.analyse_text(text) * 0.1 + 0.01
+         if not html_doctype_matches(text):
+             rv += 0.25
+         return rv

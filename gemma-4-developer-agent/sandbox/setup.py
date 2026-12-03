@@ -120,7 +120,7 @@ def get_available_packages(wheels_dir: Path = WHEELS_DIR) -> dict[str, str]:
 
 
 def clean_requirement_line(line: str) -> str:
-    """Removes comments, markers, extras, and version constraints from a requirement line."""
+    """Strip comments/markers/extras; keep the package name only (no version)."""
     line = line.strip()
     if not line or line.startswith("#") or line.startswith("-"):
         return ""
@@ -130,8 +130,24 @@ def clean_requirement_line(line: str) -> str:
     return line.strip()
 
 
+def requirement_spec(line: str) -> str:
+    """Strip comments/markers/extras but KEEP version constraints for pip."""
+    line = line.strip()
+    if not line or line.startswith("#") or line.startswith("-"):
+        return ""
+    line = re.sub(r";.*$", "", line)
+    # Drop extras: pkg[extra]==1.0 -> pkg==1.0
+    line = re.sub(r"\[[^\]]*\]", "", line)
+    return line.strip()
+
+
 def collect_from_pyproject(pyproject_path: Path) -> list[str]:
-    """Collects dependencies and test/optional-dependencies from pyproject.toml."""
+    """Collect bare dependency names from pyproject.toml (legacy callers)."""
+    return [clean_requirement_line(s) for s in collect_requirement_specs(pyproject_path) if clean_requirement_line(s)]
+
+
+def collect_requirement_specs(pyproject_path: Path) -> list[str]:
+    """Collect pip requirement specs WITH version pins from pyproject.toml."""
     if not pyproject_path.exists() or tomllib is None:
         return []
     try:
@@ -144,19 +160,28 @@ def collect_from_pyproject(pyproject_path: Path) -> list[str]:
     collected: list[str] = []
     project = data.get("project", {})
     for dep in project.get("dependencies", []):
-        cleaned = clean_requirement_line(dep)
-        if cleaned:
-            collected.append(cleaned)
-    for group, deps in project.get("optional-dependencies", {}).items():
+        spec = requirement_spec(dep)
+        if spec:
+            collected.append(spec)
+    for _group, deps in project.get("optional-dependencies", {}).items():
         for dep in deps:
-            cleaned = clean_requirement_line(dep)
-            if cleaned:
-                collected.append(cleaned)
+            spec = requirement_spec(dep)
+            if spec:
+                collected.append(spec)
     return collected
 
 
 def collect_from_requirements_files(workspace: Path) -> list[str]:
-    """Collects dependency names from requirements*.txt and test-requirements*.txt."""
+    """Collect bare names from requirements*.txt (legacy)."""
+    return [
+        clean_requirement_line(s)
+        for s in collect_requirement_specs_from_files(workspace)
+        if clean_requirement_line(s)
+    ]
+
+
+def collect_requirement_specs_from_files(workspace: Path) -> list[str]:
+    """Collect pip requirement specs WITH pins from requirements*.txt."""
     collected: list[str] = []
     req_files = list(workspace.glob("**/requirements*.txt")) + list(workspace.glob("**/test-requirements*.txt"))
     for rf in req_files:
@@ -164,12 +189,30 @@ def collect_from_requirements_files(workspace: Path) -> list[str]:
             continue
         try:
             for line in rf.read_text(encoding="utf-8", errors="replace").splitlines():
-                cleaned = clean_requirement_line(line)
-                if cleaned:
-                    collected.append(cleaned)
+                spec = requirement_spec(line)
+                if spec:
+                    collected.append(spec)
         except Exception:
             pass
     return collected
+
+
+# Test_patch helpers frequently imported by FastAPI hidden tests but not always
+# declared in the base-commit pyproject. Install when the wheel is present.
+EXTRA_TEST_HELPERS = (
+    "dirty-equals",
+    "inline-snapshot",
+    "attrs",  # required by inline-snapshot; must not be shadowed by examples/
+    "syrupy",
+    "sqlalchemy",
+    # requests / fastapi response backends frequently missing after pin fallback
+    "urllib3",
+    "certifi",
+    "charset-normalizer",
+    "idna",
+    "chardet",
+    "ujson",
+)
 
 
 def setup_git_exclude(workspace: Path) -> None:
@@ -223,7 +266,12 @@ def configure_workspace_pytest_ini(workspace: Path) -> None:
         except Exception:
             existing = ""
 
-    default_addopts = "--import-mode=importlib -p no:anyio"
+    # Disable inline-snapshot plugin unless attrs is importable as the real
+    # package; its import-time attrs dependency has crashed rich evals.
+    default_addopts = (
+        "--import-mode=importlib -p no:anyio -p no:inline-snapshot "
+        "-p no:inline_snapshot"
+    )
     norecursedirs_val = ".* build dist venv"
 
     if "[pytest]" in existing:
@@ -304,12 +352,26 @@ def execute_fast_path(
     with contextlib.suppress(Exception):
         sp_dir.mkdir(parents=True, exist_ok=True)
 
-    # Configure workspace_paths.pth in site-packages
+    # Configure workspace_paths.pth in site-packages.
+    # Only inject importable package dirs — never examples/docs/assets/etc.
+    # Blindly adding every subdirectory put rich/examples/ on sys.path, which
+    # shadowed the third-party ``attrs`` package with examples/attrs.py and
+    # crashed pytest via inline-snapshot (INTERNALERROR / exit 3).
+    skip_path_dirs = {
+        "examples", "example", "docs", "doc", "assets", "imgs", "images",
+        "benchmarks", "tools", "questions", "tests", "test", "testing",
+        "build", "dist", "htmlcov", "node_modules", "scripts", "ci",
+        "vendor", "third_party", "demos", "demo", "samples", "sample",
+    }
     target_pth = sp_dir / "workspace_paths.pth"
     paths_to_add = [str(ws_resolved)]
     if ws_resolved.exists() and ws_resolved.is_dir():
         for sub in ws_resolved.iterdir():
-            if sub.is_dir() and not sub.name.startswith("."):
+            if not sub.is_dir() or sub.name.startswith("."):
+                continue
+            if sub.name.lower() in skip_path_dirs:
+                continue
+            if (sub / "__init__.py").is_file() or (sub / "py.typed").is_file():
                 paths_to_add.append(str(sub))
     try:
         target_pth.write_text("\n".join(paths_to_add) + "\n")
@@ -360,34 +422,57 @@ def main(
         print("Fast-path dependency injection complete.")
         return
 
-    # Slow path: resolve available wheels and install
+    # Slow path: resolve available wheels and install, PRESERVING version pins
+    # from pyproject. Bare-name installs used to pull starlette 1.x (which
+    # removed Router on_startup) and broke most FastAPI hidden evals.
     available = get_available_packages()
     print(f"Available wheels: {len(available)} packages")
 
-    all_deps: list[str] = []
+    specs: list[str] = []
     pyproject_path = ws / "pyproject.toml"
     if pyproject_path.exists():
-        all_deps.extend(collect_from_pyproject(pyproject_path))
-    all_deps.extend(collect_from_requirements_files(ws))
+        specs.extend(collect_requirement_specs(pyproject_path))
+    specs.extend(collect_requirement_specs_from_files(ws))
+    for helper in EXTRA_TEST_HELPERS:
+        if normalize_pkg_name(helper) in available:
+            specs.append(helper)
 
-    to_install: list[Path] = []
-    for dep in set(all_deps):
-        norm = normalize_pkg_name(dep)
-        if norm in available:
-            to_install.append(WHEELS_DIR / available[norm])
+    # Keep only specs whose distribution exists in /wheels.
+    installable: list[str] = []
+    seen_norm: set[str] = set()
+    for spec in specs:
+        name = clean_requirement_line(spec)
+        if not name:
+            continue
+        norm = normalize_pkg_name(name)
+        if norm not in available:
+            continue
+        # Prefer the first (usually pinned) spec per package.
+        if norm in seen_norm:
+            continue
+        seen_norm.add(norm)
+        installable.append(spec)
 
-    if to_install:
-        print(f"Installing {len(to_install)} resolved wheels via pip...")
-        cmd = [
-            sys.executable,
-            "-m",
-            "pip",
-            "install",
-            "--no-index",
-            f"--find-links={WHEELS_DIR}",
+    if installable:
+        print(f"Installing {len(installable)} packages from /wheels (with pins)...")
+        base = [
+            sys.executable, "-m", "pip", "install",
+            "--no-index", f"--find-links={WHEELS_DIR}",
             "--no-build-isolation",
-        ] + [str(w) for w in to_install]
-        subprocess.run(cmd, check=False)
+        ]
+        res = subprocess.run(base + installable, check=False)
+        if res.returncode != 0:
+            print("Batch install failed; retrying one package at a time.", file=sys.stderr)
+            for spec in installable:
+                one = subprocess.run(base + [spec], check=False)
+                if one.returncode != 0:
+                    # Pin unsatisfiable from /wheels — fall back to bare name
+                    # so EXTRA helpers / near-version wheels can still install.
+                    bare = clean_requirement_line(spec)
+                    if bare and bare != spec:
+                        print(f"Pin failed for {spec!r}; falling back to {bare!r}",
+                              file=sys.stderr)
+                        subprocess.run(base + [bare], check=False)
 
     execute_fast_path(ws, repo=parsed_repo)
 

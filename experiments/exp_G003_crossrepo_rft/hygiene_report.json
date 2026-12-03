@@ -1,0 +1,12 @@
+{
+  "n_traces": 106,
+  "groups": {
+    "G00182": 82,
+    "Pass8": 14,
+    "SWE": 10
+  },
+  "heldout_overlap": 0,
+  "ext16_overlap": 0,
+  "revocation_matches_new": 0,
+  "status": "OK"
+}

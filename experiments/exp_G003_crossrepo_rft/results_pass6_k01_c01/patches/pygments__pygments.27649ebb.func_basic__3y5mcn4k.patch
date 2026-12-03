@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/python.py b/pygments/lexers/python.py
+index 670d03f..6814fdb 100644
+--- a/pygments/lexers/python.py
++++ b/pygments/lexers/python.py
+@@ -78,7 +78,7 @@ class PythonLexer(RegexLexer):
+             (r'[^\\\'"%{\n]+', ttype),
+             (r'[\'"\\]', ttype),
+             # unhandled string formatting sign
+-            (r'%|(\{{1,2})', ttype)
++            (r'%', ttype)
+             # newlines are an error (use "nl" state)
+         ]
+ 

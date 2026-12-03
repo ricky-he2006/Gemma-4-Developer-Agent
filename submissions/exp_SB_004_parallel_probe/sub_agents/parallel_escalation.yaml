@@ -1,0 +1,6 @@
+name: parallel_escalation
+agent_class: ParallelAgent
+description: Two tool-less patch proposers.
+sub_agents:
+  - config_path: sub_agents/patcher_v2.yaml
+  - config_path: sub_agents/patcher_g001.yaml

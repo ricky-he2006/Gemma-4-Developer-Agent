@@ -1,0 +1,10 @@
+diff --git a/src/iniconfig/exceptions.py b/src/iniconfig/exceptions.py
+index b1a7332..8c4dc9a 100644
+--- a/src/iniconfig/exceptions.py
++++ b/src/iniconfig/exceptions.py
+@@ -17,4 +17,4 @@ class ParseError(Exception):
+         self.msg = msg
+ 
+     def __str__(self) -> str:
+-        return f"{self.path}:{self.lineno - 1}: {self.msg}"
++        return f"{self.path}:{self.lineno + 1}: {self.msg}"

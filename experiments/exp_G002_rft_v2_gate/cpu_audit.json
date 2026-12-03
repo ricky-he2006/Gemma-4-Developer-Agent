@@ -1,0 +1,66 @@
+{
+  "zip_sha256": "e81e499b030b6737d0777d36fa6c7846fba6fba1fe37766ca3d3cac8f775a5e7",
+  "zip_structure_valid": true,
+  "adapter_name": "e4b_onpolicy_v2",
+  "tensor_count": 264,
+  "A_B_pairs": 132,
+  "rank": 16,
+  "qkv_input_hidden_size": 2560,
+  "starter_default_checkpoint": "gemma-4-31b-it-qat-w4a16-ct",
+  "starter_checkpoint_hidden_size": 5376,
+  "starter_unchanged_would_mismatch": true,
+  "actual_Kaggle_checkpoint_confirmed": false,
+  "silent_fallback_in_local_ADK_resolver": false,
+  "fallback_behavior": "missing adapter raises AdapterNotFoundError; unknown endpoint is not silently mapped to base",
+  "local_tool_role_probe": "PASS: sentinel retained for actual adapter alias tool role and gemma4 tool_responses role",
+  "Kaggle_template_parity": "UNVERIFIED",
+  "local_vllm": "0.29.1rc1.dev452+g3df4ae153",
+  "target_vllm": "0.19.1",
+  "local_google_adk": "1.36.1",
+  "target_google_adk": "1.36.1",
+  "rft_agent_declarations": {
+    "agent.yaml": {
+      "agent_class": "SequentialAgent",
+      "model": null,
+      "model_required": false
+    },
+    "sub_agents/baseline_solver.yaml": {
+      "agent_class": "LlmAgent",
+      "model": "gemma-4-e4b-it-qat-w4a16-ct",
+      "model_required": true
+    },
+    "sub_agents/fresh_escalation_solver.yaml": {
+      "agent_class": "LlmAgent",
+      "model": "gemma-4-e4b-it-qat-w4a16-ct",
+      "model_required": true
+    }
+  },
+  "root_SequentialAgent_model_field_forbidden": true,
+  "rft_declared_models": [
+    "gemma-4-e4b-it-qat-w4a16-ct"
+  ],
+  "rft_eval_schema_exact_keys": true,
+  "allowed_eval_keys": [
+    "max_time_minutes",
+    "max_tool_calls",
+    "max_turns",
+    "timeout_seconds"
+  ],
+  "rft_ADK_validation": "OK",
+  "zip_ADK_validation": "OK",
+  "runtime_gate_config": {
+    "max_time_minutes": 3.0,
+    "max_tool_calls": 24,
+    "max_turns": 24,
+    "timeout_seconds": 30
+  },
+  "packaging_authorized": false,
+  "protected_files_checked": 43,
+  "protected_files_unchanged": true,
+  "rft_eval_budgets_after_original_val32": {
+    "max_tool_calls": 24,
+    "max_turns": 24,
+    "max_time_minutes": 3.0,
+    "timeout_seconds": 30
+  }
+}

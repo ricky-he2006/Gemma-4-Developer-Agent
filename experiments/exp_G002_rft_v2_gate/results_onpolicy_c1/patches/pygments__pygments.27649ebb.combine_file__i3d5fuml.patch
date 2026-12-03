@@ -1,0 +1,19 @@
+diff --git a/pygments/modeline.py b/pygments/modeline.py
+index e4d9fe1..1de30ec 100644
+--- a/pygments/modeline.py
++++ b/pygments/modeline.py
+@@ -31,6 +31,14 @@ def get_filetype_from_buffer(buf, max_lines=5):
+     """
+     lines = buf.splitlines()
+     for line in lines[-1:-max_lines-1:-1]:
++        if line.strip().startswith("@LANG:"):
++            lang = line.strip().split()[-1].lower()
++            if lang == "ruby":
++                return "ruby"
++            if lang == "objc":
++                return "objc"
++            if lang == "java":
++                return "java"
+         ret = get_filetype_from_line(line)
+         if ret:
+             return ret

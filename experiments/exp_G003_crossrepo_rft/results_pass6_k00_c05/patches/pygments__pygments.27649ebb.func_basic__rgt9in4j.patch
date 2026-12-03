@@ -1,0 +1,16 @@
+diff --git a/pygments/lexers/mojo.py b/pygments/lexers/mojo.py
+index 8cf578d..7ef9e48 100644
+--- a/pygments/lexers/mojo.py
++++ b/pygments/lexers/mojo.py
+@@ -69,9 +69,9 @@ class MojoLexer(RegexLexer):
+             # the new style '{}'.format(...) string formatting
+             (
+                 r"\{"
+-                r"((\w+)((\.\w+)|(\[[^\]]+\]))*)?"  # field name
++                r"(.+?)?"  # field name
+                 r"(\![sra])?"  # conversion
+-                r"(\:(.?[<>=\^])?[-+ ]?#?0?(\d+)?,?(\.\d+)?[E-GXb-gnosx%]?)?"
++                r"(\:(.?[<>=\^])?[-+ ]?#?0?(\d+)?,?(\.\d+)?[E-GXc-giorsaux%]?)?"
+                 r"\}",
+                 String.Interpol,
+             ),

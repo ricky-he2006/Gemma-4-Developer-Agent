@@ -1,0 +1,2 @@
+exp_hybrid_g001_clean59_reviewer: n=32 | resolved=3/32 (9.4%) | rf_all=20/32 (62.5%) | rf_fail=17/29 (58.6%) | non_empty=29/32 (90.6%) | avg_tools=15.0 | exit=2:3 | exit=124:2 | FileEditError:11 | timeout_300s:0
+  RESOLVED: ['fastapi_14463', 'fastapi_14616', 'fastapi_14077']

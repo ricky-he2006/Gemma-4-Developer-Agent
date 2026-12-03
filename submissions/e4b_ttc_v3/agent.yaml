@@ -1,0 +1,35 @@
+# Root agent — e4b_ttc_v3 (Arm 1: Fast Single-Agent + Native Skills).
+#
+# v3 drops the v2 localizer/patcher sub-agents. Every sub-agent handoff
+# in v2 cost a full re-prefill plus 10-12 protocol tool calls, and the
+# patcher burned its whole 2048-token output budget on single turns
+# (90-128s generation gaps, truncated {"raw": ""} tool calls). ONE agent
+# now: locate once -> read the top verified file -> one minimal edit ->
+# verify -> submit_patch IMMEDIATELY on pytest.passed == true; short
+# repair loop, always submit a non-empty patch.
+#
+# Harness notes (unchanged from v2, still verified by unit test):
+# - ADK skills via `skills:` (SKILL.md + scripts/), executed IN the
+#   sandbox via run_skill_script (AdkSandboxCodeExecutor).
+# - search_similar_code / get_code_neighbors are declared because the
+#   harness registry provides them. get_code_subgraph stays OUT (list
+#   arguments hang vLLM).
+name: gemma4_e4b_ttc_v3
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: >
+  Fast single-agent SWE pipeline: locate once, one minimal edit, verify,
+  submit immediately on pass; at most 2 repair rounds; always submit a
+  non-empty patch.
+instruction: !include prompts/system.md
+skills:
+  - skills/locate
+  - skills/verify
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - get_status
+  - search_similar_code
+  - get_code_neighbors
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

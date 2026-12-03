@@ -1,0 +1,13 @@
+diff --git a/pygments/util.py b/pygments/util.py
+index c195d1d..0416d48 100644
+--- a/pygments/util.py
++++ b/pygments/util.py
+@@ -222,7 +222,7 @@ def surrogatepair(c):
+     """Given a unicode character code with length greater than 16 bits,
+     return the two 16 bit surrogate pair.
+     """
+-    return (0xdc00 + (c >> 10), 0xd7c0 + (c & 0x3ff))
++    return (0xd800 + ((c - 0x10000) >> 10), 0xdc00 + ((c - 0x10000) & 0x3ff))
+ 
+ 
+ def format_lines(var_name, seq, raw=False, indent_level=0):

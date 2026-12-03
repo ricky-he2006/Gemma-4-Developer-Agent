@@ -1,0 +1,17 @@
+{
+  "stage1": "exp_G001_e4b_sft82",
+  "stage2": "e4b_onpolicy_v2",
+  "prompts": "untouched",
+  "budgets": {
+    "max_time_minutes": 3.0,
+    "max_tool_calls": 24,
+    "max_turns": 24,
+    "timeout_seconds": 30
+  },
+  "per_stage_target": {
+    "max_tool_calls": 12,
+    "max_time_seconds": 90
+  },
+  "per_stage_note": "ADK schema is 4-key total only; total 24 tools / 3 min enforced. Evaluator installs clean-tree hook between SequentialAgent stages and targets <=12/90s per stage via early-exit + remaining budget.",
+  "clean_reset": "git checkout -- . && git clean -fd via clean_tree_hook.py between stage1 and stage2 when stage1 does not resolve"
+}

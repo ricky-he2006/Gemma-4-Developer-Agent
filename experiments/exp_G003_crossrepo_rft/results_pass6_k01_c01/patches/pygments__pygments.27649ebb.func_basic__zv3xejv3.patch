@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/graphics.py b/pygments/lexers/graphics.py
+index 284c63f..7d44047 100644
+--- a/pygments/lexers/graphics.py
++++ b/pygments/lexers/graphics.py
+@@ -515,6 +515,8 @@ class AsymptoteLexer(RegexLexer):
+ 
+ def _shortened(word):
+     dpos = word.find('$')
++    if dpos == -1:
++        return word
+     return '|'.join(word[:dpos] + word[dpos+1:i] + r'\b'
+                     for i in range(len(word), dpos, -1))
+ 

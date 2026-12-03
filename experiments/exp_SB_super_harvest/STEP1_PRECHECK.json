@@ -1,0 +1,152 @@
+{
+  "n_lines": 11,
+  "patch_hashes": [
+    {
+      "task_id": "fastapi_14430",
+      "patch_sha256": "5b3f0323bc68af92ecb7623f75f04c34bf355d6456a2a6ded4fdb31dc102d1bf"
+    },
+    {
+      "task_id": "fastapi_14303",
+      "patch_sha256": "4fe06d2f5a4ce7c503f4091332c54206e7b32ab40a142ebea832105d387f1136"
+    },
+    {
+      "task_id": "rich_3777",
+      "patch_sha256": "e280f3766f932017e73d33b9c4826b134985a731baf0d2d0d85d8e11f382f917"
+    },
+    {
+      "task_id": "fastapi_14492",
+      "patch_sha256": "a6486453390ac6e9464582a95bb6e1879b9839066ec2df79a6ee31e368ab866d"
+    },
+    {
+      "task_id": "fastapi_5077",
+      "patch_sha256": "e7e52bb7f64283886fb097df9cfcfeee2a4c0b93cb1be59ed46c80ebb9e37502"
+    },
+    {
+      "task_id": "requests_7205",
+      "patch_sha256": "f4b89587585b3006e785098a52572c3e122714517345c33c587af4160d33b58e"
+    },
+    {
+      "task_id": "fastapi_13537",
+      "patch_sha256": "8b11f9d31c4ba019af5764ca37bce385c2176bed79535bb5fe074c25150945f6"
+    },
+    {
+      "task_id": "rich_3006",
+      "patch_sha256": "f8697ed8c28325faabad1dd2f86b7d08f2f664957bf6b5c5099c38199a367d24"
+    },
+    {
+      "task_id": "requests_7315",
+      "patch_sha256": "7a94ed25d3cd6a8cc81d34e530c8d28806061c57fe4c5ea86b775b52f349278c"
+    },
+    {
+      "task_id": "fastapi_14372",
+      "patch_sha256": "8688e723db94745681fb05afd160948faaefce9993e5868915b407ebcc1558d8"
+    },
+    {
+      "task_id": "rich_3718",
+      "patch_sha256": "628ceb66db85eb60781256c603439b1f1d2143ce79c441ad9e73c0dee97b6866"
+    }
+  ],
+  "revoked": [],
+  "heldout_overlap": [],
+  "missing_patch_hash": [],
+  "format_issues": [],
+  "process_record_issues": [
+    {
+      "task_id": "fastapi_14430",
+      "issues": [
+        {
+          "message_index": 32,
+          "call_index": 0,
+          "tool": "grep",
+          "error": "unknown tool name: 'grep'"
+        }
+      ]
+    },
+    {
+      "task_id": "requests_7205",
+      "issues": [
+        {
+          "message_index": 14,
+          "call_index": 0,
+          "tool": "read_file",
+          "error": "unknown argument fields: ['start_date']"
+        }
+      ]
+    }
+  ],
+  "system_prompt_match_g001": true,
+  "system_prompt_match_arm4_3": true,
+  "reasoning_content_hits": 0,
+  "parallel_stub_tool_msgs": 69,
+  "ok": true,
+  "system_sha_super": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f",
+  "system_sha_g001": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f",
+  "system_sha_arm4_3": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f",
+  "system_len_super": 3534,
+  "system_len_g001": 3534,
+  "role_seq_g001_head": [
+    "system",
+    "user",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool"
+  ],
+  "role_seq_super_head": [
+    "system",
+    "user",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool",
+    "assistant(tc=1)",
+    "tool"
+  ],
+  "g001_single_tc_per_assistant": true,
+  "super_single_tc_per_assistant": true,
+  "tool_names_g001": [
+    "edit_file",
+    "read_file",
+    "run_command",
+    "submit_patch"
+  ],
+  "tool_names_super": [
+    "edit_file",
+    "grep",
+    "read_file",
+    "run_command",
+    "submit_patch"
+  ],
+  "tool_schema_names_match": false,
+  "n_unique_patch_hashes": 11,
+  "heldout_overlap_count": 0,
+  "revoked_count": 0,
+  "requires_g001_system_rewrite_for_sft": false,
+  "precheck_pass_for_blend": true
+}

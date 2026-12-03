@@ -1,0 +1,29 @@
+STDOUT:
+.....F....................                                               [100%]
+=================================== FAILURES ===================================
+____________________________ test_double_characters ____________________________
+
+    def test_double_characters():
+        t = 'က 힣 ↕ ↕︎ 鼖'
+        result = format_rtf(t)
+        expected = (r'{\u4096} {\u55203} {\u8597} '
+                    r'{\u8597}{\u65038} {\u55422}{\u56859}')
+        msg = _build_message(t=t, result=result, expected=expected)
+>       assert result.endswith(expected+foot), msg
+E       AssertionError: The expected output of 'က 힣 ↕ ↕︎ 鼖'
+E         
+E         		Should be '{\u4096} {\u55203} {\u8597} {\u8597}{\u65038} {\u55422}{\u56859}'
+E         
+E         		Actually outputs '{\u4096} {\u55203} {\u8597} {\u8597}{\u65038} {\u56510}{\u55771}'
+E         
+E         	(WARNING: Partial Output of Result!)
+E       assert False
+E        +  where False = <built-in method endswith of str object at 0xbde5e0f06ca0>(('{\\u4096} {\\u55203} {\\u8597} {\\u8597}{\\u65038} {\\u55422}{\\u56859}' + '\\par\n}\n'))
+E        +    where <built-in method endswith of str object at 0xbde5e0f06ca0> = '{\\rtf1\\ansi\\uc0\\deff0{\\fonttbl{\\f0\\fmodern\\fprq1\\fcharset0;}}\n{\\colortbl;\n\\red187\\green187\\blue187;\n\...\blue0;\n}\n\\f0\\sa0\n\\dntblnsbdb\n{\\u4096} {\\u55203} {\\u8597} {\\u8597}{\\u65038} {\\u56510}{\\u55771}\\par\n}\n'.endswith
+
+tests/test_rtf_formatter.py:121: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_rtf_formatter.py::test_double_characters - AssertionError: ...
+1 failed, 25 passed in 0.76s
+
+STDERR:

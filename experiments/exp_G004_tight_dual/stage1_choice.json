@@ -1,0 +1,9 @@
+{
+  "adapter": "exp_G001_e4b_sft82",
+  "scores": {
+    "exp_G001_e4b_sft82": 7,
+    "exp_G003_crossrepo_rft": 5
+  },
+  "g003_val32": 2,
+  "g003_ext16": 3
+}

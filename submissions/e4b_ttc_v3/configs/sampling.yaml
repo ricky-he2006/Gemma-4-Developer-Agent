@@ -1,0 +1,14 @@
+# v3 generation config.
+#
+# v2 root cause: max_output_tokens: 2048 was exhausted inside a single
+# turn (~19 tok/s decode -> 90-128s gaps) and the truncated tool call
+# came back as {"raw": ""}. v3: 4096 budget + thinking explicitly OFF
+# (thinking_budget: 0 is bridged by adk_submission to
+# request-level extra_body.chat_template_kwargs.enable_thinking=false,
+# so no vLLM server-side flag is needed).
+temperature: 0.1
+top_p: 0.95
+max_output_tokens: 4096
+thinking_config:
+  thinking_budget: 0
+  include_thoughts: false

@@ -1,0 +1,7 @@
+name: escalation_loop
+agent_class: LoopAgent
+max_iterations: 2
+description: >
+  Up to 2 G001 repair iterations on a clean or repaired tree.
+sub_agents:
+  - config_path: sub_agents/fresh_escalation_solver.yaml

@@ -1,0 +1,72 @@
+{
+  "kept": 11,
+  "dropped": [],
+  "audits": [
+    {
+      "task_id": "fastapi_14430",
+      "patch_sha256": "5b3f0323bc68af92ecb7623f75f04c34bf355d6456a2a6ded4fdb31dc102d1bf",
+      "n_messages": 60,
+      "accepted": true
+    },
+    {
+      "task_id": "fastapi_14303",
+      "patch_sha256": "4fe06d2f5a4ce7c503f4091332c54206e7b32ab40a142ebea832105d387f1136",
+      "n_messages": 52,
+      "accepted": true
+    },
+    {
+      "task_id": "rich_3777",
+      "patch_sha256": "e280f3766f932017e73d33b9c4826b134985a731baf0d2d0d85d8e11f382f917",
+      "n_messages": 42,
+      "accepted": true
+    },
+    {
+      "task_id": "fastapi_14492",
+      "patch_sha256": "a6486453390ac6e9464582a95bb6e1879b9839066ec2df79a6ee31e368ab866d",
+      "n_messages": 40,
+      "accepted": true
+    },
+    {
+      "task_id": "fastapi_5077",
+      "patch_sha256": "e7e52bb7f64283886fb097df9cfcfeee2a4c0b93cb1be59ed46c80ebb9e37502",
+      "n_messages": 56,
+      "accepted": true
+    },
+    {
+      "task_id": "requests_7205",
+      "patch_sha256": "f4b89587585b3006e785098a52572c3e122714517345c33c587af4160d33b58e",
+      "n_messages": 36,
+      "accepted": true
+    },
+    {
+      "task_id": "fastapi_13537",
+      "patch_sha256": "8b11f9d31c4ba019af5764ca37bce385c2176bed79535bb5fe074c25150945f6",
+      "n_messages": 44,
+      "accepted": true
+    },
+    {
+      "task_id": "rich_3006",
+      "patch_sha256": "f8697ed8c28325faabad1dd2f86b7d08f2f664957bf6b5c5099c38199a367d24",
+      "n_messages": 56,
+      "accepted": true
+    },
+    {
+      "task_id": "requests_7315",
+      "patch_sha256": "7a94ed25d3cd6a8cc81d34e530c8d28806061c57fe4c5ea86b775b52f349278c",
+      "n_messages": 52,
+      "accepted": true
+    },
+    {
+      "task_id": "fastapi_14372",
+      "patch_sha256": "8688e723db94745681fb05afd160948faaefce9993e5868915b407ebcc1558d8",
+      "n_messages": 56,
+      "accepted": true
+    },
+    {
+      "task_id": "rich_3718",
+      "patch_sha256": "628ceb66db85eb60781256c603439b1f1d2143ce79c441ad9e73c0dee97b6866",
+      "n_messages": 36,
+      "accepted": true
+    }
+  ]
+}

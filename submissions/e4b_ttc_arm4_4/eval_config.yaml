@@ -1,0 +1,6 @@
+# Tight per-task budgets — e4b_ttc_arm4_4 (14 Attempt 1 + 12 Attempt 2 = 26 tools).
+evaluation:
+  max_time_minutes: 4.5
+  max_tool_calls: 26
+  max_turns: 40
+  timeout_seconds: 120

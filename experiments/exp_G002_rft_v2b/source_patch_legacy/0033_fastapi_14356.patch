@@ -1,0 +1,28 @@
+diff --git a/fastapi/dependencies/utils.py b/fastapi/dependencies/utils.py
+index 2b2e6c5a..8b487ba6 100644
+--- a/fastapi/dependencies/utils.py
++++ b/fastapi/dependencies/utils.py
+@@ -791,9 +791,20 @@ def request_params_to_args(
+         processed_keys.add(alias or field.alias)
+         processed_keys.add(field.name)
+ 
+-    for key, value in received_params.items():
+-        if key not in processed_keys:
+-            params_to_process[key] = value
++    # For multi-dicts (QueryParams, Headers), use getlist to get all values
++    # for extra parameters. For Cookies (regular dict), use items() as per HTTP spec.
++    if hasattr(received_params, "getlist"):
++        # Collect all values for each key using getlist
++        for key in received_params.keys():
++            if key not in processed_keys:
++                values = received_params.getlist(key)
++                # If only one value, keep as single value; if multiple, pass as list
++                params_to_process[key] = values if len(values) > 1 else values[0]
++    else:
++        # Cookies and other mappings: use items() (last value wins per HTTP spec)
++        for key, value in received_params.items():
++            if key not in processed_keys:
++                params_to_process[key] = value
+ 
+     if single_not_embedded_field:
+         field_info = first_field.field_info

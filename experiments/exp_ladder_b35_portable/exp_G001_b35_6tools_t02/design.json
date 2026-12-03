@@ -1,0 +1,22 @@
+{
+  "label": "exp_G001_b35_6tools_t02",
+  "portable": true,
+  "host_harness_patches": false,
+  "model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "budgets": {
+    "max_time_minutes": 4.5,
+    "max_tool_calls": 35,
+    "max_turns": 35,
+    "timeout_seconds": 30
+  },
+  "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "adapter": "adapters/exp_G001_e4b_sft82",
+  "submission": "/home/rickyhe2006/Documents/Gemma-4-Developer-Agent/submissions/exp_G001_b35_6tools_t02"
+}

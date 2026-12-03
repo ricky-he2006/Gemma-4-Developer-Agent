@@ -1,0 +1,13 @@
+diff --git a/pygments/token.py b/pygments/token.py
+index f78018a..0c2d342 100644
+--- a/pygments/token.py
++++ b/pygments/token.py
+@@ -85,8 +85,6 @@ Token.Number = Number
+ def is_token_subtype(ttype, other):
+     """
+     Return True if ``ttype`` is a subtype of ``other``.
+-
+-    exists for backwards compatibility. use ``ttype in other`` now.
+     """
+     return ttype in other
+ 

@@ -1,0 +1,104 @@
+STDOUT:
+.............F................s..ss............F........................ [ 10%]
+........................................................................ [ 20%]
+........................................................................ [ 30%]
+.............................................................ssss....... [ 40%]
+........................................................................ [ 50%]
+........................................................................ [ 60%]
+........................................................................ [ 70%]
+........................................................................ [ 80%]
+........................................................................ [ 90%]
+.............................................................FFF...      [100%]
+=================================== FAILURES ===================================
+__________________________________ test_C_opt __________________________________
+
+    def test_C_opt():
+        o = check_success('-C', stdin='#!python3\n')
+        assert 'python' == o.strip()
+        o = check_success('-C', stdin='x')
+>       assert 'text' == o.strip()
+E       AssertionError: assert 'text' == 'velocity'
+E         
+E         - velocity
+E         + text
+
+tests/test_cmdline.py:231: AssertionError
+______________________________ test_guess_c_lexer ______________________________
+
+    def test_guess_c_lexer():
+        code = '''
+        #include <stdio.h>
+        #include <stdlib.h>
+    
+        int main(void);
+    
+        int main(void) {
+            uint8_t x = 42;
+            uint8_t y = x + 1;
+    
+            /* exit 1 for success! */
+            return 1;
+        }
+        '''
+        lexer = guess_lexer(code)
+>       assert lexer.__class__.__name__ == 'CLexer'
+E       AssertionError: assert 'VelocityLexer' == 'CLexer'
+E         
+E         - CLexer
+E         + VelocityLexer
+
+tests/test_guess.py:175: AssertionError
+____________________________ test_velocity_foreach _____________________________
+
+lexerVelocity = <pygments.lexers.VelocityLexer>
+
+    def test_velocity_foreach(lexerVelocity):
+        text = """
+                <ul>
+                #foreach( $product in $allProducts )
+                  <li>$product</li>
+                #end
+                </ul>
+                """
+        res = lexerVelocity.analyse_text(text)
+>       assert res == 0.16
+E       assert 0.36 == 0.16
+
+tests/test_templates.py:73: AssertionError
+_______________________________ test_velocity_if _______________________________
+
+lexerVelocity = <pygments.lexers.VelocityLexer>
+
+    def test_velocity_if(lexerVelocity):
+        text = """
+                #if( $display )
+                  <strong>Velocity!</strong>
+                #end
+                """
+        res = lexerVelocity.analyse_text(text)
+>       assert res == 0.16
+E       assert 0.26 == 0.16
+
+tests/test_templates.py:82: AssertionError
+___________________________ test_velocity_reference ____________________________
+
+lexerVelocity = <pygments.lexers.VelocityLexer>
+
+    def test_velocity_reference(lexerVelocity):
+        text = """
+                Hello $name!  Welcome to Velocity!
+                """
+        res = lexerVelocity.analyse_text(text)
+>       assert res == 0.01
+E       assert 0.11 == 0.01
+
+tests/test_templates.py:89: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_cmdline.py::test_C_opt - AssertionError: assert 'text' == '...
+FAILED tests/test_guess.py::test_guess_c_lexer - AssertionError: assert 'Velo...
+FAILED tests/test_templates.py::test_velocity_foreach - assert 0.36 == 0.16
+FAILED tests/test_templates.py::test_velocity_if - assert 0.26 == 0.16
+FAILED tests/test_templates.py::test_velocity_reference - assert 0.11 == 0.01
+5 failed, 703 passed, 7 skipped in 0.75s
+
+STDERR:

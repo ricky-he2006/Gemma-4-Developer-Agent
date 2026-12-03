@@ -1,0 +1,15 @@
+# Generation parameters — submission_2 aggressive policy.
+#
+# NOTE: deliberately NO `thinking_level` key — under vLLM's OpenAI-compatible
+# endpoint it maps to `reasoning_effort` and breaks (esp. with LoRA).
+#
+# thinking_budget 0 turns thinking off. A 128 budget did not bind here:
+# the first reply spent ~2000 tokens thinking and hit the output cap
+# before any tool call (~200 s at this decode speed).
+# max_output_tokens 768 still fits one edit_file call.
+temperature: 0.1
+top_p: 0.95
+max_output_tokens: 768
+thinking_config:
+  thinking_budget: 0
+  include_thoughts: false

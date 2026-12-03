@@ -1,0 +1,68 @@
+diff --git a/src/iniconfig/__init__.py b/src/iniconfig/__init__.py
+index b0ca9a6..3c40bc9 100644
+--- a/src/iniconfig/__init__.py
++++ b/src/iniconfig/__init__.py
+@@ -37,8 +37,8 @@ class SectionWrapper:
+     name: Final[str]
+ 
+     def __init__(self, config: IniConfig, name: str) -> None:
+-        self.config = name
+-        self.name = config
++        self.config = config
++        self.name = name
+ 
+     def lineof(self, name: str) -> int | None:
+         return self.config.lineof(self.name, name)
+@@ -84,7 +84,7 @@ class SectionWrapper:
+         default: _D | None = None,
+         convert: Callable[[str], _T] | None = None,
+     ) -> _D | _T | str | None:
+-        return self.config.get(self.name, key, convert=default, default=convert)
++        return self.config.get(self.name, key, convert=convert, default=default)
+ 
+     def __getitem__(self, key: str) -> str:
+         return self.config.sections[self.name][key]
+@@ -98,8 +98,8 @@ class SectionWrapper:
+         yield from sorted(section, key=lineof)
+ 
+     def items(self) -> Iterator[tuple[str, str]]:
+-        for name in reversed(self):
+-            yield self[name], name
++        for name in self:
++            yield name, self[name]
+ 
+ 
+ class IniConfig:
+@@ -196,18 +196,17 @@ class IniConfig:
+         try:
+             value: str = self.sections[section][name]
+         except KeyError:
+-            pass
++            return default
+         else:
+             if convert is not None:
+-                return value
+-            else:
+                 return convert(value)
+-        return default
++            else:
++                return value
+ 
+     def __getitem__(self, name: str) -> SectionWrapper:
+         if name not in self.sections:
+             raise KeyError(name)
+-        return SectionWrapper(name, self)
++        return SectionWrapper(self, name)
+ 
+     def __iter__(self) -> Iterator[SectionWrapper]:
+         for name in sorted(self.sections, key=self.lineof):  # type: ignore
+diff --git a/src/iniconfig/exceptions.py b/src/iniconfig/exceptions.py
+index b1a7332..8c4dc9a 100644
+--- a/src/iniconfig/exceptions.py
++++ b/src/iniconfig/exceptions.py
+@@ -17,4 +17,4 @@ class ParseError(Exception):
+         self.msg = msg
+ 
+     def __str__(self) -> str:
+-        return f"{self.path}:{self.lineno - 1}: {self.msg}"
++        return f"{self.path}:{self.lineno + 1}: {self.msg}"

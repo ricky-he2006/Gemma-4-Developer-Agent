@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/__init__.py b/pygments/lexers/__init__.py
+index a2eaf71..40cc9be 100644
+--- a/pygments/lexers/__init__.py
++++ b/pygments/lexers/__init__.py
+@@ -331,8 +331,6 @@ def guess_lexer(_text, **options):
+     best_lexer = [0.0, None]
+     for lexer in _iter_lexerclasses():
+         rv = lexer.analyse_text(_text)
+-        if rv == 1.0:
+-            return lexer(**options)
+         if rv > best_lexer[0]:
+             best_lexer[:] = (rv, lexer)
+     if not best_lexer[0] or best_lexer[1] is None:

@@ -1,0 +1,25 @@
+diff --git a/pygments/cmdline.py b/pygments/cmdline.py
+index b6c003f..8410b05 100644
+--- a/pygments/cmdline.py
++++ b/pygments/cmdline.py
+@@ -58,6 +58,20 @@ def _parse_filters(f_strs):
+     for f_str in f_strs:
+         if '-' in f_str:
+             fname, fopts = f_str.split('-', 1)
++        elif ':' in f_str:
++            fname, fopts = f_str.split(':', 1)
++        else:
++            fname, fopts = f_str, {}
++
++        if isinstance(fopts, str):
++            opts = {}
++            for part in fopts.split('='):
++                if '=' in part:
++                    key, value = part.split('=', 1)
++                    opts[key] = value
++                else:
++                    opts[part] = None
++            fopts = opts
+             filters.append((fopts, _parse_options([fname])))
+         else:
+             filters.append((f_str, []))

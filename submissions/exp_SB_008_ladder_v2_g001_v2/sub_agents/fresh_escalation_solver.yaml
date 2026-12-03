@@ -1,0 +1,17 @@
+name: fresh_escalation_solver
+agent_class: LlmAgent
+model: gemma-4-e4b-it-qat-w4a16-ct
+adapter: exp_G001_e4b_sft82
+description: >
+  Stage 2 G001 clean-tree escalation.
+instruction: !include ../prompts/escalation_solver.md
+output_key: stage2_status
+include_contents: none
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - submit_patch
+generate_content_config: !include ../configs/sampling_escalation.yaml

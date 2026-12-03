@@ -1,0 +1,14 @@
+name: locator
+agent_class: LlmAgent
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: >
+  Read-only code locator: searches the repository with run_command (grep/find)
+  and read_file to pinpoint the exact target file, symbol, line range, root
+  cause, and matching test file. Never edits files.
+instruction: !include ../prompts/locator.md
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+tools:
+  - run_command
+  - read_file
+generate_content_config: !include ../configs/sampling.yaml

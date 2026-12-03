@@ -1,0 +1,43 @@
+{
+  "experiment_id": "exp_clean59_skills_bestof2_gate_c2",
+  "pre_run": true,
+  "created_utc": "2026-12-02T02:02:46.251624+00:00",
+  "base_model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "checkpoint_sha256": "19d89d2a4b3e401a3eae75ec08ab112810421a036c91d8c8226b686be7fe0c5d",
+  "prompt_sha256": {
+    "prompts/system.md": "ae39a132d92603ea853935dd8dd48bcb91095feba625a719ca7943ad4b9a83f3",
+    "prompts/selector.md": "1abe9e8c90e49755b01d4f0730ae5d5d9d37356e779e052332ed3a7969d3f5d4",
+    "prompts/fixer_a.md": "fee10359c41550ba7b4ea62636e7a6d1025f38dd6ff41e1899c5e82f873f3e25",
+    "prompts/escalation_solver.md": "f94059a164d087c4d8d86d1057a17454d3c83844ab4562d4d4200520cc3f2e03",
+    "prompts/fixer_b.md": "4b0be26f2ac98b129b41bf38f5036e252f9f9444b2995346ca8b4569e1ef3b16",
+    "prompts/baseline_solver.md": "85e4c3bac36a36fbad13eba664e9fb2dd9092e0faccdb212595d132a5dc9ad69"
+  },
+  "agent_config_sha256": "699f469f175f246e8100e36faee5495496589eec41323904cc4ec68211333b61",
+  "evaluation_config_sha256": "9c77e4d860b9fcf27c5e53bc6731ba187c03f6f966e5c699bf490bc2e829a025",
+  "task_ids": [
+    "pygments__pygments.27649ebb.combine_file__3cy6f464",
+    "pygments__pygments.27649ebb.combine_file__av4fggvx",
+    "pygments__pygments.27649ebb.combine_file__5xyqjwea",
+    "pygments__pygments.27649ebb.combine_file__7z1dwaqp",
+    "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+  ],
+  "task_snapshots": {
+    "pygments__pygments.27649ebb.combine_file__3cy6f464": {
+      "sha256": "7bcfb3db6b76a1731533675135ea3819708611f8b3dbab24eaeef3431eff023f"
+    },
+    "pygments__pygments.27649ebb.combine_file__av4fggvx": {
+      "sha256": "035e6cd6b5a761456aa6c89558ada72ab39673917d58633a373e6865d7934061"
+    },
+    "pygments__pygments.27649ebb.combine_file__5xyqjwea": {
+      "sha256": "9475c2421e6c5d8b5a4c098a8636370e0e6066b91b67cf6fe355871542c3d376"
+    },
+    "pygments__pygments.27649ebb.combine_file__7z1dwaqp": {
+      "sha256": "a5c4c599a54631d5c70cfe276e022bed14d718a4077c20a91475ece5c744b218"
+    },
+    "pygments__pygments.27649ebb.func_basic__uv24jeqg": {
+      "sha256": "ab27f59f97f67322efa9d9ea2da88edb7e8486c6feb5576dec8db65a64aff108"
+    }
+  },
+  "runner_sha256": "b9abf1f33fd77db7bd910484cb906bdebadc83aa39434c782335f462b289871a",
+  "corpus": "SWE-smith ext16"
+}

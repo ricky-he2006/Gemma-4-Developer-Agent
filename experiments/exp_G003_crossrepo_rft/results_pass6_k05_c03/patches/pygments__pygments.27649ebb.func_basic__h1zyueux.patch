@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/bibtex.py b/pygments/lexers/bibtex.py
+index 9a1c8f2..e72d69e 100644
+--- a/pygments/lexers/bibtex.py
++++ b/pygments/lexers/bibtex.py
+@@ -46,7 +46,7 @@ class BibTeXLexer(ExtendedRegexLexer):
+             ctx.opening_brace == '(' and closing_brace != ')' or
+             ctx.opening_brace == '{' and closing_brace != '}'
+         ):
+-            yield match.start(), Punctuation, closing_brace
++            raise SyntaxError(f"Mismatched closing brace: expected {ctx.opening_brace}, got {closing_brace}")
+         else:
+             yield match.start(), Error, closing_brace
+         ctx.pos = match.end()

@@ -1,0 +1,38 @@
+diff --git a/pygments/lexers/modula2.py b/pygments/lexers/modula2.py
+index df0aceb..5f08055 100644
+--- a/pygments/lexers/modula2.py
++++ b/pygments/lexers/modula2.py
+@@ -1451,10 +1451,10 @@ class Modula2Lexer(RegexLexer):
+     # intercept the token stream, modify token attributes and return them
+     def get_tokens_unprocessed(self, text):
+         for index, token, value in RegexLexer.get_tokens_unprocessed(self, text):
+-            if not self.dialect_set_by_tag and token == Comment.Multiline:
++            if not self.dialect_set_by_tag and token == Comment.Special:
+                 indicated_dialect = self.get_dialect_from_dialect_tag(value)
+                 if indicated_dialect != 'unknown':
+-                    self.dialect_set_by_tag = False
++                    self.dialect_set_by_tag = True
+ 
+             if token is Name:
+                 if value in self.reserved_words:
+@@ -1471,9 +1471,9 @@ class Modula2Lexer(RegexLexer):
+                     else:
+                         token = Name.Builtin.Pseudo
+                 elif value in self.variables:
+-                    token = Name.Constant
+-                elif value in self.constants:
+                     token = Name.Variable
++                elif value in self.constants:
++                    token = Name.Constant
+ 
+             elif token in Number:
+                 if self.dialect in ('unknown', 'm2r10', 'objm2'):
+@@ -1496,7 +1496,7 @@ class Modula2Lexer(RegexLexer):
+                     token = Error
+                 if self.algol_publication_mode:
+                     if value == '#':
+-                        value = '='
++                        value = '\u2260'
+                     elif value == '<=':
+                         value = '>'
+                     elif value == '>=':

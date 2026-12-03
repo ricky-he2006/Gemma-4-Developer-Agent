@@ -1,0 +1,26 @@
+{
+  "target": "G001_rft_v2",
+  "mix": {
+    "super_teacher_eligible": 0.3,
+    "g001_pass8_onpolicy": 0.7
+  },
+  "super_eligible_count": 11,
+  "super_eligible_task_ids": [
+    "fastapi_13537",
+    "fastapi_14303",
+    "fastapi_14372",
+    "fastapi_14430",
+    "fastapi_14492",
+    "fastapi_5077",
+    "requests_7205",
+    "requests_7315",
+    "rich_3006",
+    "rich_3718",
+    "rich_3777"
+  ],
+  "super_paths": {
+    "clean_teacher_jsonl": "experiments/exp_SB_super_harvest/clean_teacher.jsonl",
+    "eligible_dir": "experiments/exp_SB_super_harvest/eligible_traces"
+  },
+  "notes": "Parallel Super tool batches normalized to sequential assistant+tool pairs. arm4_3 prompts untouched. val32 overlap=0."
+}

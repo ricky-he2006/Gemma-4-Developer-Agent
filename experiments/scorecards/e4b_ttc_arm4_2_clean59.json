@@ -1,0 +1,66 @@
+{
+  "meta": {
+    "name": "e4b_ttc_arm4_2_clean59",
+    "card_file": "e4b_ttc_arm4_2_clean59.md",
+    "kaggle_public": 0.08,
+    "expected_kaggle": "0.08 (observed); refresh after /48",
+    "status": "running / partial OK",
+    "package": "`submissions/e4b_ttc_arm4_2_clean59` + `adapters/e4b_clean59_v1`; local clone `exp_clean59_kaggle08_local48`.",
+    "notes": "Highest known public score; local /48 in flight."
+  },
+  "val32": {
+    "panel": "val32",
+    "n": 32,
+    "resolved": 0,
+    "resolved_ids": [],
+    "right_file_pct": 68.75,
+    "nonempty_pct": 93.75,
+    "file_edit_error": 10,
+    "timeout_or_bad_exit": 17,
+    "avg_tools": 13.875,
+    "mean_sec_task": 133.18605163693428,
+    "mean_sec_n": 32,
+    "proj_120_hours": 4.439535054564476,
+    "proj_flag": "SAFE"
+  },
+  "ext16": {
+    "panel": "ext16",
+    "n": 16,
+    "resolved": 4,
+    "resolved_ids": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": null,
+    "nonempty_pct": 100.0,
+    "file_edit_error": 4,
+    "timeout_or_bad_exit": 4,
+    "avg_tools": 11.375,
+    "mean_sec_task": 128.41675172746181,
+    "mean_sec_n": 16,
+    "proj_120_hours": 4.2805583909153935,
+    "proj_flag": "SAFE"
+  },
+  "combined": {
+    "panel": "combined48",
+    "n": 48,
+    "resolved": 4,
+    "resolved_ids_val32": [],
+    "resolved_ids_ext16": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": 68.75,
+    "nonempty_pct": 95.83333333333333,
+    "file_edit_error": 14,
+    "timeout_or_bad_exit": 21,
+    "avg_tools": 13.041666666666666,
+    "mean_sec_task": 131.59628500044346,
+    "proj_120_hours": 4.386542833348115,
+    "proj_flag": "SAFE"
+  }
+}

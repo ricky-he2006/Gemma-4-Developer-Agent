@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "name": "exp_clean59_skills_auditor",
+    "card_file": "exp_clean59_skills_auditor.md",
+    "kaggle_public": "\u2014 (local ablation; no auto-upload)",
+    "expected_kaggle": "\u2014",
+    "status": "no-LoRA ablation; ADK_OK; 120h=SAFE; re-run after adapter:none fix",
+    "package": "submissions/exp_clean59_skills_auditor",
+    "notes": "single-variable ablation vs Step4; first pass AdapterNotFoundError on adapter:none; re-ran with key omitted"
+  },
+  "val32": {
+    "panel": "val32",
+    "n": 32,
+    "resolved": 0,
+    "resolved_ids": [],
+    "right_file_pct": 71.875,
+    "nonempty_pct": 93.75,
+    "file_edit_error": 16,
+    "timeout_or_bad_exit": 12,
+    "avg_tools": 17.65625,
+    "mean_sec_task": 197.63013956695795,
+    "mean_sec_n": 32,
+    "proj_120_hours": 6.5876713188985985,
+    "proj_flag": "SAFE"
+  },
+  "ext16": {
+    "panel": "ext16",
+    "n": 16,
+    "resolved": 3,
+    "resolved_ids": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pygments__pygments.27649ebb.func_basic__d07lvn63",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": null,
+    "nonempty_pct": 100.0,
+    "file_edit_error": 5,
+    "timeout_or_bad_exit": 5,
+    "avg_tools": 14.6875,
+    "mean_sec_task": 175.381683036685,
+    "mean_sec_n": 16,
+    "proj_120_hours": 5.846056101222833,
+    "proj_flag": "SAFE"
+  },
+  "combined": {
+    "panel": "combined48",
+    "n": 48,
+    "resolved": 3,
+    "resolved_ids_val32": [],
+    "resolved_ids_ext16": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pygments__pygments.27649ebb.func_basic__d07lvn63",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": 71.875,
+    "nonempty_pct": 95.83333333333333,
+    "file_edit_error": 21,
+    "timeout_or_bad_exit": 17,
+    "avg_tools": 16.666666666666668,
+    "mean_sec_task": 190.2139873902003,
+    "proj_120_hours": 6.34046624634001,
+    "proj_flag": "SAFE"
+  }
+}

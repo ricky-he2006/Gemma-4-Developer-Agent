@@ -1,0 +1,14 @@
+name: patch_auditor
+agent_class: LlmAgent
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: >
+  Single-turn read-only diff auditor (unadapted E4B). Verify the current
+  git diff addresses the issue in the right file(s). No edits.
+instruction: |
+  You are a read-only auditor with get_status and read_file only.
+  Check whether the current workspace changes likely fix the reported issue
+  in the correct file(s). Do NOT edit. Reply: PASS or FAIL, files, one sentence.
+tools:
+  - get_status
+  - read_file
+generate_content_config: !include ../configs/sampling.yaml

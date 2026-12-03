@@ -1,0 +1,342 @@
+STDOUT:
+.EEEEEEEEEEEEEE.EEEEEEEE.EEE.                                            [100%]
+==================================== ERRORS ====================================
+______________________ ERROR at setup of test_func_route _______________________
+file /workspace/tests/test_applications.py, line 148
+  def test_func_route(client: TestClient) -> None:
+file /workspace/tests/test_applications.py, line 138
+  @pytest.fixture
+  def client(test_client_factory: TestClientFactory) -> Generator[TestClient, None, None]:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+______________________ ERROR at setup of test_async_route ______________________
+file /workspace/tests/test_applications.py, line 158
+  def test_async_route(client: TestClient) -> None:
+file /workspace/tests/test_applications.py, line 138
+  @pytest.fixture
+  def client(test_client_factory: TestClientFactory) -> Generator[TestClient, None, None]:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+______________________ ERROR at setup of test_class_route ______________________
+file /workspace/tests/test_applications.py, line 164
+  def test_class_route(client: TestClient) -> None:
+file /workspace/tests/test_applications.py, line 138
+  @pytest.fixture
+  def client(test_client_factory: TestClientFactory) -> Generator[TestClient, None, None]:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_____________________ ERROR at setup of test_mounted_route _____________________
+file /workspace/tests/test_applications.py, line 170
+  def test_mounted_route(client: TestClient) -> None:
+file /workspace/tests/test_applications.py, line 138
+  @pytest.fixture
+  def client(test_client_factory: TestClientFactory) -> Generator[TestClient, None, None]:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_______________ ERROR at setup of test_mounted_route_path_params _______________
+file /workspace/tests/test_applications.py, line 176
+  def test_mounted_route_path_params(client: TestClient) -> None:
+file /workspace/tests/test_applications.py, line 138
+  @pytest.fixture
+  def client(test_client_factory: TestClientFactory) -> Generator[TestClient, None, None]:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+____________________ ERROR at setup of test_subdomain_route ____________________
+file /workspace/tests/test_applications.py, line 182
+  def test_subdomain_route(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+____________________ ERROR at setup of test_websocket_route ____________________
+file /workspace/tests/test_applications.py, line 190
+  def test_websocket_route(client: TestClient) -> None:
+file /workspace/tests/test_applications.py, line 138
+  @pytest.fixture
+  def client(test_client_factory: TestClientFactory) -> Generator[TestClient, None, None]:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+__________________________ ERROR at setup of test_400 __________________________
+file /workspace/tests/test_applications.py, line 196
+  def test_400(client: TestClient) -> None:
+file /workspace/tests/test_applications.py, line 138
+  @pytest.fixture
+  def client(test_client_factory: TestClientFactory) -> Generator[TestClient, None, None]:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+__________________________ ERROR at setup of test_405 __________________________
+file /workspace/tests/test_applications.py, line 202
+  def test_405(client: TestClient) -> None:
+file /workspace/tests/test_applications.py, line 138
+  @pytest.fixture
+  def client(test_client_factory: TestClientFactory) -> Generator[TestClient, None, None]:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+__________________________ ERROR at setup of test_500 __________________________
+file /workspace/tests/test_applications.py, line 212
+  def test_500(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+__________ ERROR at setup of test_websocket_raise_websocket_exception __________
+file /workspace/tests/test_applications.py, line 219
+  def test_websocket_raise_websocket_exception(client: TestClient) -> None:
+file /workspace/tests/test_applications.py, line 138
+  @pytest.fixture
+  def client(test_client_factory: TestClientFactory) -> Generator[TestClient, None, None]:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+____________ ERROR at setup of test_websocket_raise_http_exception _____________
+file /workspace/tests/test_applications.py, line 229
+  def test_websocket_raise_http_exception(client: TestClient) -> None:
+file /workspace/tests/test_applications.py, line 138
+  @pytest.fixture
+  def client(test_client_factory: TestClientFactory) -> Generator[TestClient, None, None]:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+___________ ERROR at setup of test_websocket_raise_custom_exception ____________
+file /workspace/tests/test_applications.py, line 237
+  def test_websocket_raise_custom_exception(client: TestClient) -> None:
+file /workspace/tests/test_applications.py, line 138
+  @pytest.fixture
+  def client(test_client_factory: TestClientFactory) -> Generator[TestClient, None, None]:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+______________________ ERROR at setup of test_middleware _______________________
+file /workspace/tests/test_applications.py, line 247
+  def test_middleware(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_______________________ ERROR at setup of test_app_mount _______________________
+file /workspace/tests/test_applications.py, line 280
+  def test_app_mount(tmpdir: Path, test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_______________________ ERROR at setup of test_app_debug _______________________
+file /workspace/tests/test_applications.py, line 302
+  def test_app_debug(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_____________________ ERROR at setup of test_app_add_route _____________________
+file /workspace/tests/test_applications.py, line 320
+  def test_app_add_route(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+________________ ERROR at setup of test_app_add_websocket_route ________________
+file /workspace/tests/test_applications.py, line 336
+  def test_app_add_websocket_route(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_________________ ERROR at setup of test_app_add_event_handler _________________
+file /workspace/tests/test_applications.py, line 354
+  def test_app_add_event_handler(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_________________ ERROR at setup of test_app_async_cm_lifespan _________________
+file /workspace/tests/test_applications.py, line 381
+  def test_app_async_cm_lifespan(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+________________ ERROR at setup of test_app_async_gen_lifespan _________________
+file /workspace/tests/test_applications.py, line 412
+  @deprecated_lifespan
+  def test_app_async_gen_lifespan(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_________________ ERROR at setup of test_app_sync_gen_lifespan _________________
+file /workspace/tests/test_applications.py, line 434
+  @deprecated_lifespan
+  def test_app_sync_gen_lifespan(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_________________ ERROR at setup of test_middleware_stack_init _________________
+file /workspace/tests/test_applications.py, line 496
+  def test_middleware_stack_init(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+____________________ ERROR at setup of test_middleware_args ____________________
+file /workspace/tests/test_applications.py, line 538
+  def test_middleware_args(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+__________________ ERROR at setup of test_middleware_factory ___________________
+file /workspace/tests/test_applications.py, line 560
+  def test_middleware_factory(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, client, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+=========================== short test summary info ============================
+ERROR tests/test_applications.py::test_func_route
+ERROR tests/test_applications.py::test_async_route
+ERROR tests/test_applications.py::test_class_route
+ERROR tests/test_applications.py::test_mounted_route
+ERROR tests/test_applications.py::test_mounted_route_path_params
+ERROR tests/test_applications.py::test_subdomain_route
+ERROR tests/test_applications.py::test_websocket_route
+ERROR tests/test_applications.py::test_400
+ERROR tests/test_applications.py::test_405
+ERROR tests/test_applications.py::test_500
+ERROR tests/test_applications.py::test_websocket_raise_websocket_exception
+ERROR tests/test_applications.py::test_websocket_raise_http_exception
+ERROR tests/test_applications.py::test_websocket_raise_custom_exception
+ERROR tests/test_applications.py::test_middleware
+ERROR tests/test_applications.py::test_app_mount
+ERROR tests/test_applications.py::test_app_debug
+ERROR tests/test_applications.py::test_app_add_route
+ERROR tests/test_applications.py::test_app_add_websocket_route
+ERROR tests/test_applications.py::test_app_add_event_handler
+ERROR tests/test_applications.py::test_app_async_cm_lifespan
+ERROR tests/test_applications.py::test_app_async_gen_lifespan
+ERROR tests/test_applications.py::test_app_sync_gen_lifespan
+ERROR tests/test_applications.py::test_middleware_stack_init
+ERROR tests/test_applications.py::test_middleware_args
+ERROR tests/test_applications.py::test_middleware_factory
+4 passed, 25 errors in 0.05s
+
+STDERR:

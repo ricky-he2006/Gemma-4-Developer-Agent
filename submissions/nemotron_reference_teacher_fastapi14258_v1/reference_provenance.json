@@ -1,0 +1,8 @@
+{
+  "task_id": "fastapi_14258",
+  "reference_patch_sha256": "220362059c5d67af8dd870e1306ffd6f5f18a3fc4d0d5a8d5989ecfe35652b26",
+  "source_bank": "public_reference_patch_bank_v3",
+  "data_role": "ORACLE_REFERENCE_SUPERVISED_TEACHER",
+  "gold_exposed": true,
+  "private_tests_supplied": false
+}

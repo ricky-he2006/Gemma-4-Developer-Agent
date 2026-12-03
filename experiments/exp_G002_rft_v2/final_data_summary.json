@@ -1,0 +1,51 @@
+{
+  "provenance_complete": true,
+  "K": 8,
+  "attempts": 728,
+  "pass_at_8_tasks": 18,
+  "passing_rollouts": 76,
+  "eligible_rollouts": 67,
+  "selection_order": [
+    "FileEditError",
+    "total_tools",
+    "message_bytes",
+    "attempt_id"
+  ],
+  "selected_new_traces": 25,
+  "selected_new_unique_tasks": 17,
+  "source_G001_traces": 82,
+  "super_teacher_input": 11,
+  "super_teacher_after_dedup": 6,
+  "super_upsample_zero_pass8": 4,
+  "super_upsample_task_ids": [
+    "fastapi_14430",
+    "rich_3777",
+    "fastapi_5077",
+    "rich_3718"
+  ],
+  "retention_revoked_dropped": 2,
+  "retention_revoked_records": [
+    {
+      "source_path": "experiments/exp_G001_sft82/data/0015_fastapi_14482.json",
+      "task_id": "fastapi_14482",
+      "patch_sha256": "9fdde52803e957167ff8e2ea16421ef7ac11b2393c1afd134da6daff18d2e808"
+    },
+    {
+      "source_path": "experiments/exp_G001_sft82/data/0037_fastapi_14482.json",
+      "task_id": "fastapi_14482",
+      "patch_sha256": "9fdde52803e957167ff8e2ea16421ef7ac11b2393c1afd134da6daff18d2e808"
+    }
+  ],
+  "retention_usable_before_dedup": 80,
+  "retention_patch_hash_method": "replayed raw git diff bytes; historical identifiers preserved separately",
+  "exact_patch_duplicates_removed": 39,
+  "retention_traces_after_dedup": 51,
+  "new_traces_after_dedup": 20,
+  "total_training_traces": 81,
+  "unique_training_tasks": 57,
+  "unique_patch_hashes": 77,
+  "heldout_overlap": 0,
+  "system_prompt_sha256": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f",
+  "train_jsonl": "experiments/exp_G002_rft_v2/train.jsonl",
+  "blend": "G00182 + Pass8(max2 shortest/task) + Super(1x) + SuperUpsample(Pass8 0/8 only)"
+}

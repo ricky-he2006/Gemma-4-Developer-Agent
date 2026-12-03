@@ -1,0 +1,30 @@
+{
+  "source": "/home/rickyhe2006/Documents/Gemma-4-Developer-Agent/submissions/e4b_ttc_arm4_2_clean59",
+  "no_lora": true,
+  "no_skills": true,
+  "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "eval": {
+    "max_tool_calls": 28,
+    "max_turns": 28,
+    "max_time_minutes": 3.5,
+    "timeout_seconds": 30
+  },
+  "sampling": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "max_output_tokens": 8192,
+    "thinking_config": {
+      "thinking_budget": 1024,
+      "include_thoughts": true
+    },
+    "top_k": 64
+  },
+  "promote_gate": ">=6/48 with ext16>=4 SAFE"
+}

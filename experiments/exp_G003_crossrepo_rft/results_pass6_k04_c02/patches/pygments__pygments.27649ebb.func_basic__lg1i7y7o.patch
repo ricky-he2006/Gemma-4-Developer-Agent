@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/templates.py b/pygments/lexers/templates.py
+index f14a6b8..e5adf34 100644
+--- a/pygments/lexers/templates.py
++++ b/pygments/lexers/templates.py
+@@ -1657,7 +1657,7 @@ class ColdfusionCFCLexer(DelegatingLexer):
+     version_added = '2.0'
+ 
+     def __init__(self, **options):
+-        super().__init__(ColdfusionLexer, ColdfusionHtmlLexer, **options)
++        super().__init__(ColdfusionHtmlLexer, ColdfusionLexer, **options)
+ 
+ 
+ class SspLexer(DelegatingLexer):

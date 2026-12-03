@@ -1,0 +1,37 @@
+# Root agent — glm_teacher (blind SWE teacher for trajectory mining).
+#
+# Not a competition submission and not part of submission_2. GLM-5.3
+# (nvidia/nemotron-3-ultra-550b-a55b via the NVIDIA NIM OpenAI-compatible API, relayed through
+# the local 127.0.0.1:8900 rate-limiting proxy) generates genuine,
+# evidence-grounded SWE trajectories on development tasks. The teacher
+# never sees gold patches: the sandbox is structurally blind (no volume
+# mounts, network_mode=none) and test_patch is applied only by the
+# private verification container after the session ends.
+
+# Contract (gemma-4-developer-agent/HARNESS_README.md):
+#   - single base model declaration
+#   - 9 built-in tools by name
+#   - !include paths relative to the including file
+
+name: glm_5_3_teacher
+
+model: nvidia/nemotron-3-ultra-550b-a55b
+
+description: >
+  Evidence-grounded SWE teacher agent: inspect, hypothesize, minimal
+  edit, real pytest verification, repair, submit.
+
+instruction: !include prompts/system.md
+
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - search_similar_code
+  - get_code_neighbors
+  - get_code_subgraph
+
+generate_content_config: !include configs/sampling.yaml

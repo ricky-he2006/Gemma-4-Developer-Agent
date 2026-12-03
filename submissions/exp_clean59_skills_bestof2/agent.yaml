@@ -1,0 +1,9 @@
+# Root agent — no-LoRA gemma-4-e4b-it-qat-w4a16-ct best-of-2 overnight
+name: gemma4_e4b_skills_bestof2
+agent_class: SequentialAgent
+description: >
+  Three-stage no-LoRA tournament: fixer_a, fixer_b, deterministic selector.
+sub_agents:
+  - config_path: sub_agents/fixer_a.yaml
+  - config_path: sub_agents/fixer_b.yaml
+  - config_path: sub_agents/selector.yaml

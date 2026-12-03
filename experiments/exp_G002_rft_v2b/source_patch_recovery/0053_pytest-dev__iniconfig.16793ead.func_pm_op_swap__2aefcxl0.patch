@@ -1,0 +1,13 @@
+diff --git a/src/iniconfig/_parse.py b/src/iniconfig/_parse.py
+index 0d4c161..4d8a65d 100644
+--- a/src/iniconfig/_parse.py
++++ b/src/iniconfig/_parse.py
+@@ -70,7 +70,7 @@ def _parseline(path: str, line: str, lineno: int) -> tuple[str | None, str | Non
+             try:
+                 name, value = line.split(":", 1)
+             except ValueError:
+-                raise ParseError(path, lineno, line % "unexpected line: %r")
++                raise ParseError(path, lineno, "unexpected line: %r" % line)
+         return name.strip(), value.strip()
+     # continuation
+     else:

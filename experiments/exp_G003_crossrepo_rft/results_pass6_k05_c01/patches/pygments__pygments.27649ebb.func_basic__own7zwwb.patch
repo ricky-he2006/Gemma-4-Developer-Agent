@@ -1,0 +1,28 @@
+diff --git a/pygments/formatters/html.py b/pygments/formatters/html.py
+index cb2ced3..3045f60 100644
+--- a/pygments/formatters/html.py
++++ b/pygments/formatters/html.py
+@@ -560,15 +560,16 @@ class HtmlFormatter(Formatter):
+         return lines
+ 
+     def get_linenos_style_defs(self):
+-        lines = [
+-            f'pre {{ {self._pre_style} }}',
+-            f'td.linenos .normal {{ {self._linenos_style} }}',
++        lines = []
++        if self.linenos == 1:
++            lines.append(f'td.linenos .normal {{ {self._linenos_style} }}')
++            lines.append(f'td.linenos .special {{ {self._linenos_special_style} }}')
++        
++        lines.extend([
+             f'span.linenos {{ {self._linenos_style} }}',
+-            f'td.linenos .special {{ {self._linenos_special_style} }}',
+             f'span.linenos.special {{ {self._linenos_special_style} }}',
+-        ]
+-
+-        return lines
++        ])
++        return [f'pre {{ {self._pre_style} }}'] + lines
+ 
+     def get_css_prefix(self, arg):
+         if arg is None:

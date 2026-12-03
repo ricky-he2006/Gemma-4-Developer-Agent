@@ -1,0 +1,13 @@
+diff --git a/pygments/token.py b/pygments/token.py
+index f78018a..6ff1120 100644
+--- a/pygments/token.py
++++ b/pygments/token.py
+@@ -22,7 +22,7 @@ class _TokenType(tuple):
+         return buf
+ 
+     def __init__(self, *args):
+-        # no need to call super.__init__
++        # Initialize subtypes set
+         self.subtypes = set()
+ 
+     def __contains__(self, val):

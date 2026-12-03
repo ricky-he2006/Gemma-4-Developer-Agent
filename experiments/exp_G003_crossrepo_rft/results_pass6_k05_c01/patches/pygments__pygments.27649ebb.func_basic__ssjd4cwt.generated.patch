@@ -1,0 +1,13 @@
+diff --git a/pygments/formatters/html.py b/pygments/formatters/html.py
+index 51084af..cc2ee13 100644
+--- a/pygments/formatters/html.py
++++ b/pygments/formatters/html.py
+@@ -411,6 +411,8 @@ class HtmlFormatter(Formatter):
+     def __init__(self, **options):
+         Formatter.__init__(self, **options)
+         self.title = self._decodeifneeded(self.title)
++        if not self.title and self.filename:
++            self.title = self.filename
+         self.nowrap = get_bool_opt(options, 'nowrap', False)
+         self.noclasses = get_bool_opt(options, 'noclasses', False)
+         self.classprefix = options.get('classprefix', '')

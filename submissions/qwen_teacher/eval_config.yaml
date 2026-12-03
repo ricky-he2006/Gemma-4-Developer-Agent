@@ -1,0 +1,15 @@
+# Per-task budgets — Qwen teacher pilot (local experiment, not scored).
+#
+# No effective time limit: the session ends when Qwen itself calls
+# submit_patch (harness terminates early on patch_submitted). The 9-min
+# (run_9min) and 20-min (run_20min) fixed budgets expired mid-
+# investigation on every attempt at ~8 tok/s decode with thinking on.
+# The large values below are safety valves only (a stuck loop is
+# capped at ~400 tool calls / ~400 LLM turns, not a wall clock).
+# A non-submitting session still yields the working-tree diff (harness
+# fallback extraction). These budgets only affect this experiment's runs.
+evaluation:
+  max_time_minutes: 1440
+  max_tool_calls: 400
+  max_turns: 400
+  timeout_seconds: 120

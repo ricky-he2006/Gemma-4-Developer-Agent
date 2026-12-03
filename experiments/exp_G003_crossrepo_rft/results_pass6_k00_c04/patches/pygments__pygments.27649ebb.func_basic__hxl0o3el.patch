@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/business.py b/pygments/lexers/business.py
+index f93e2ae..766a32d 100644
+--- a/pygments/lexers/business.py
++++ b/pygments/lexers/business.py
+@@ -510,7 +510,7 @@ class OpenEdgeLexer(RegexLexer):
+         if 'END PROCEDURE.' not in text:
+             result += 0.05
+ 
+-        if 'ELSE DO:' in text:
++        if 'DO' in text or 'FOR' in text:
+             result -= 0.05
+ 
+         return result + 1

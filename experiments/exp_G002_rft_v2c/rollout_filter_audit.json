@@ -1,0 +1,6206 @@
+[
+  {
+    "task_id": "fastapi_15030",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:fastapi_15030:1"
+  },
+  {
+    "task_id": "rich_4070",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:rich_4070:1"
+  },
+  {
+    "task_id": "rich_4079",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:rich_4079:1"
+  },
+  {
+    "task_id": "fastapi_14786",
+    "rollout": 0,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 6,
+    "patch_sha256": "b014f9881df30a205d9d5c6cab63e7de8c519805e96ea54fc4ded26eb9a9c509",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:fastapi_14786:1"
+  },
+  {
+    "task_id": "fastapi_14512",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:fastapi_14512:1"
+  },
+  {
+    "task_id": "fastapi_14186",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:fastapi_14186:1"
+  },
+  {
+    "task_id": "fastapi_9425",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:fastapi_9425:1"
+  },
+  {
+    "task_id": "rich_3935",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:rich_3935:1"
+  },
+  {
+    "task_id": "fastapi_14791",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:fastapi_14791:1"
+  },
+  {
+    "task_id": "fastapi_15785",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:fastapi_15785:1"
+  },
+  {
+    "task_id": "fastapi_13786",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:fastapi_13786:1"
+  },
+  {
+    "task_id": "fastapi_11194",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:fastapi_11194:1"
+  },
+  {
+    "task_id": "requests_6589",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:requests_6589:1"
+  },
+  {
+    "task_id": "rich_3782",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:rich_3782:1"
+  },
+  {
+    "task_id": "rich_3130",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:rich_3130:1"
+  },
+  {
+    "task_id": "rich_3043",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c00_20261129T163216Z_e9862e44:rich_3043:1"
+  },
+  {
+    "task_id": "fastapi_15280",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:fastapi_15280:1"
+  },
+  {
+    "task_id": "fastapi_14964",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:fastapi_14964:1"
+  },
+  {
+    "task_id": "fastapi_14978",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:fastapi_14978:1"
+  },
+  {
+    "task_id": "fastapi_14258",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:fastapi_14258:1"
+  },
+  {
+    "task_id": "fastapi_14479",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:fastapi_14479:1"
+  },
+  {
+    "task_id": "fastapi_14459",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:fastapi_14459:1"
+  },
+  {
+    "task_id": "fastapi_13207",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:fastapi_13207:1"
+  },
+  {
+    "task_id": "fastapi_14356",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:fastapi_14356:1"
+  },
+  {
+    "task_id": "fastapi_14262",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:fastapi_14262:1"
+  },
+  {
+    "task_id": "fastapi_14266",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:fastapi_14266:1"
+  },
+  {
+    "task_id": "fastapi_14605",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:fastapi_14605:1"
+  },
+  {
+    "task_id": "requests_6644",
+    "rollout": 0,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 16,
+    "patch_sha256": "92912a32f4e5c17cab97cd023ac7195211a8b0e8e630140f54b4de71a360edb5",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:requests_6644:1"
+  },
+  {
+    "task_id": "rich_3486",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:rich_3486:1"
+  },
+  {
+    "task_id": "rich_3454",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:rich_3454:1"
+  },
+  {
+    "task_id": "rich_3052",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c01_20261129T163216Z_8e02fd5b:rich_3052:1"
+  },
+  {
+    "task_id": "fastapi_15589",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:fastapi_15589:1"
+  },
+  {
+    "task_id": "fastapi_15023",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:fastapi_15023:1"
+  },
+  {
+    "task_id": "requests_7205",
+    "rollout": 0,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 9,
+    "patch_sha256": "63c40f04a5e695ad644093904071a80543edfa1a42dac8fa19d0c0b423773748",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:requests_7205:1"
+  },
+  {
+    "task_id": "fastapi_12942",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:fastapi_12942:1"
+  },
+  {
+    "task_id": "fastapi_14609",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:fastapi_14609:1"
+  },
+  {
+    "task_id": "rich_3718",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:rich_3718:1"
+  },
+  {
+    "task_id": "rich_3894",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:rich_3894:1"
+  },
+  {
+    "task_id": "fastapi_15763",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:fastapi_15763:1"
+  },
+  {
+    "task_id": "fastapi_14303",
+    "rollout": 0,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 14,
+    "patch_sha256": "4fe06d2f5a4ce7c503f4091332c54206e7b32ab40a142ebea832105d387f1136",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:fastapi_14303:1"
+  },
+  {
+    "task_id": "rich_3180",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:rich_3180:1"
+  },
+  {
+    "task_id": "rich_3676",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:rich_3676:1"
+  },
+  {
+    "task_id": "rich_3521",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:rich_3521:1"
+  },
+  {
+    "task_id": "rich_3480",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:rich_3480:1"
+  },
+  {
+    "task_id": "rich_3105",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:rich_3105:1"
+  },
+  {
+    "task_id": "rich_3063",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c02_20261129T163216Z_5d5ced19:rich_3063:1"
+  },
+  {
+    "task_id": "requests_7505",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:requests_7505:1"
+  },
+  {
+    "task_id": "requests_7427",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:requests_7427:1"
+  },
+  {
+    "task_id": "rich_4076",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:rich_4076:1"
+  },
+  {
+    "task_id": "rich_4075",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:rich_4075:1"
+  },
+  {
+    "task_id": "fastapi_14873",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:fastapi_14873:1"
+  },
+  {
+    "task_id": "fastapi_14794",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:fastapi_14794:1"
+  },
+  {
+    "task_id": "fastapi_14482",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:fastapi_14482:1"
+  },
+  {
+    "task_id": "fastapi_5077",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:fastapi_5077:1"
+  },
+  {
+    "task_id": "rich_3944",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:rich_3944:1"
+  },
+  {
+    "task_id": "fastapi_13537",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:fastapi_13537:1"
+  },
+  {
+    "task_id": "rich_3518",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:rich_3518:1"
+  },
+  {
+    "task_id": "rich_3472",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:rich_3472:1"
+  },
+  {
+    "task_id": "rich_3470",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:rich_3470:1"
+  },
+  {
+    "task_id": "rich_2725",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:rich_2725:1"
+  },
+  {
+    "task_id": "rich_3064",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c03_20261129T163216Z_f59b817f:rich_3064:1"
+  },
+  {
+    "task_id": "requests_7315",
+    "rollout": 0,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 19,
+    "patch_sha256": "7a94ed25d3cd6a8cc81d34e530c8d28806061c57fe4c5ea86b775b52f349278c",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:requests_7315:1"
+  },
+  {
+    "task_id": "requests_7309",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:requests_7309:1"
+  },
+  {
+    "task_id": "fastapi_14349",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:fastapi_14349:1"
+  },
+  {
+    "task_id": "fastapi_14485",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:fastapi_14485:1"
+  },
+  {
+    "task_id": "fastapi_14458",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:fastapi_14458:1"
+  },
+  {
+    "task_id": "fastapi_14448",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:fastapi_14448:1"
+  },
+  {
+    "task_id": "fastapi_9753",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:fastapi_9753:1"
+  },
+  {
+    "task_id": "fastapi_14430",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:fastapi_14430:1"
+  },
+  {
+    "task_id": "rich_3953",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:rich_3953:1"
+  },
+  {
+    "task_id": "rich_3905",
+    "rollout": 0,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 18,
+    "patch_sha256": "ef4d25c686326fee09d052dc2257072c799ff4113e849823900bfbd39864255f",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:rich_3905:1"
+  },
+  {
+    "task_id": "httpx_3672",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:httpx_3672:1"
+  },
+  {
+    "task_id": "fastapi_14371",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:fastapi_14371:1"
+  },
+  {
+    "task_id": "fastapi_14953",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:fastapi_14953:1"
+  },
+  {
+    "task_id": "rich_3296",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:rich_3296:1"
+  },
+  {
+    "task_id": "rich_3006",
+    "rollout": 0,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 12,
+    "patch_sha256": "f8697ed8c28325faabad1dd2f86b7d08f2f664957bf6b5c5099c38199a367d24",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k00_c04_20261129T163216Z_072d8770:rich_3006:1"
+  },
+  {
+    "task_id": "fastapi_15661",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:fastapi_15661:1"
+  },
+  {
+    "task_id": "requests_7433",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:requests_7433:1"
+  },
+  {
+    "task_id": "fastapi_13920",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:fastapi_13920:1"
+  },
+  {
+    "task_id": "fastapi_14492",
+    "rollout": 0,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 9,
+    "patch_sha256": "a6486453390ac6e9464582a95bb6e1879b9839066ec2df79a6ee31e368ab866d",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:fastapi_14492:1"
+  },
+  {
+    "task_id": "fastapi_14099",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:fastapi_14099:1"
+  },
+  {
+    "task_id": "fastapi_14372",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:fastapi_14372:1"
+  },
+  {
+    "task_id": "fastapi_14361",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:fastapi_14361:1"
+  },
+  {
+    "task_id": "fastapi_5624",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:fastapi_5624:1"
+  },
+  {
+    "task_id": "fastapi_14301",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:fastapi_14301:1"
+  },
+  {
+    "task_id": "rich_3938",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:rich_3938:1"
+  },
+  {
+    "task_id": "rich_3930",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:rich_3930:1"
+  },
+  {
+    "task_id": "requests_6629",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:requests_6629:1"
+  },
+  {
+    "task_id": "rich_3777",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:rich_3777:1"
+  },
+  {
+    "task_id": "rich_3675",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:rich_3675:1"
+  },
+  {
+    "task_id": "rich_3469",
+    "rollout": 0,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k00_c05_20261129T163216Z_bf3cb8f2:rich_3469:1"
+  },
+  {
+    "task_id": "requests_7309",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:requests_7309:1"
+  },
+  {
+    "task_id": "rich_4070",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:rich_4070:1"
+  },
+  {
+    "task_id": "rich_4075",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:rich_4075:1"
+  },
+  {
+    "task_id": "fastapi_14873",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:fastapi_14873:1"
+  },
+  {
+    "task_id": "fastapi_13920",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:fastapi_13920:1"
+  },
+  {
+    "task_id": "fastapi_14479",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:fastapi_14479:1"
+  },
+  {
+    "task_id": "fastapi_14372",
+    "rollout": 1,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 15,
+    "patch_sha256": "76286184711b1dc7a4631c3a6b718e890d2b2302c376ae0c3005484dc92df7d9",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:fastapi_14372:1"
+  },
+  {
+    "task_id": "fastapi_14301",
+    "rollout": 1,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 16,
+    "patch_sha256": "a930c1b2c643a8c763b610ddfcc99a5a5a5ec694fa267ce17d8096f7b2c58ad1",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:fastapi_14301:1"
+  },
+  {
+    "task_id": "rich_3718",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:rich_3718:1"
+  },
+  {
+    "task_id": "rich_3894",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:rich_3894:1"
+  },
+  {
+    "task_id": "rich_3930",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:rich_3930:1"
+  },
+  {
+    "task_id": "fastapi_13786",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:fastapi_13786:1"
+  },
+  {
+    "task_id": "rich_3777",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:rich_3777:1"
+  },
+  {
+    "task_id": "rich_3296",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:rich_3296:1"
+  },
+  {
+    "task_id": "rich_3454",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:rich_3454:1"
+  },
+  {
+    "task_id": "rich_3063",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c00_20261129T171925Z_0780613e:rich_3063:1"
+  },
+  {
+    "task_id": "fastapi_15589",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_15589:1"
+  },
+  {
+    "task_id": "requests_7505",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:requests_7505:1"
+  },
+  {
+    "task_id": "requests_7315",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:requests_7315:1"
+  },
+  {
+    "task_id": "fastapi_14609",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_14609:1"
+  },
+  {
+    "task_id": "fastapi_14512",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_14512:1"
+  },
+  {
+    "task_id": "fastapi_14485",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_14485:1"
+  },
+  {
+    "task_id": "fastapi_14482",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_14482:1"
+  },
+  {
+    "task_id": "fastapi_14361",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_14361:1"
+  },
+  {
+    "task_id": "fastapi_13207",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_13207:1"
+  },
+  {
+    "task_id": "fastapi_14266",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_14266:1"
+  },
+  {
+    "task_id": "fastapi_14186",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_14186:1"
+  },
+  {
+    "task_id": "rich_3938",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:rich_3938:1"
+  },
+  {
+    "task_id": "fastapi_14791",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_14791:1"
+  },
+  {
+    "task_id": "fastapi_15763",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_15763:1"
+  },
+  {
+    "task_id": "fastapi_14953",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c01_20261129T172659Z_66779a03:fastapi_14953:1"
+  },
+  {
+    "task_id": "fastapi_15030",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:fastapi_15030:1"
+  },
+  {
+    "task_id": "fastapi_15023",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:fastapi_15023:1"
+  },
+  {
+    "task_id": "fastapi_14258",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:fastapi_14258:1"
+  },
+  {
+    "task_id": "fastapi_14099",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:fastapi_14099:1"
+  },
+  {
+    "task_id": "fastapi_14349",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:fastapi_14349:1"
+  },
+  {
+    "task_id": "fastapi_14430",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:fastapi_14430:1"
+  },
+  {
+    "task_id": "fastapi_9425",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:fastapi_9425:1"
+  },
+  {
+    "task_id": "fastapi_14371",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:fastapi_14371:1"
+  },
+  {
+    "task_id": "requests_6589",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:requests_6589:1"
+  },
+  {
+    "task_id": "rich_3180",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:rich_3180:1"
+  },
+  {
+    "task_id": "rich_3521",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:rich_3521:1"
+  },
+  {
+    "task_id": "rich_3052",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:rich_3052:1"
+  },
+  {
+    "task_id": "rich_3043",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:rich_3043:1"
+  },
+  {
+    "task_id": "rich_3006",
+    "rollout": 1,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 13,
+    "patch_sha256": "f8697ed8c28325faabad1dd2f86b7d08f2f664957bf6b5c5099c38199a367d24",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:rich_3006:1"
+  },
+  {
+    "task_id": "rich_3064",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c02_20261129T172710Z_ee55ccb0:rich_3064:1"
+  },
+  {
+    "task_id": "fastapi_15661",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:fastapi_15661:1"
+  },
+  {
+    "task_id": "requests_7433",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:requests_7433:1"
+  },
+  {
+    "task_id": "rich_4076",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:rich_4076:1"
+  },
+  {
+    "task_id": "fastapi_14458",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:fastapi_14458:1"
+  },
+  {
+    "task_id": "fastapi_14459",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:fastapi_14459:1"
+  },
+  {
+    "task_id": "fastapi_14448",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:fastapi_14448:1"
+  },
+  {
+    "task_id": "fastapi_9753",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:fastapi_9753:1"
+  },
+  {
+    "task_id": "fastapi_14356",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:fastapi_14356:1"
+  },
+  {
+    "task_id": "rich_3944",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:rich_3944:1"
+  },
+  {
+    "task_id": "requests_6629",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:requests_6629:1"
+  },
+  {
+    "task_id": "rich_3486",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:rich_3486:1"
+  },
+  {
+    "task_id": "rich_3782",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:rich_3782:1"
+  },
+  {
+    "task_id": "rich_3676",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:rich_3676:1"
+  },
+  {
+    "task_id": "rich_3105",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:rich_3105:1"
+  },
+  {
+    "task_id": "rich_3130",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c03_20261129T172826Z_f6d3e9f9:rich_3130:1"
+  },
+  {
+    "task_id": "fastapi_15280",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:fastapi_15280:1"
+  },
+  {
+    "task_id": "fastapi_14964",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:fastapi_14964:1"
+  },
+  {
+    "task_id": "fastapi_14978",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:fastapi_14978:1"
+  },
+  {
+    "task_id": "requests_7427",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:requests_7427:1"
+  },
+  {
+    "task_id": "requests_7205",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:requests_7205:1"
+  },
+  {
+    "task_id": "rich_4079",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:rich_4079:1"
+  },
+  {
+    "task_id": "fastapi_14794",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:fastapi_14794:1"
+  },
+  {
+    "task_id": "fastapi_14786",
+    "rollout": 1,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 9,
+    "patch_sha256": "b014f9881df30a205d9d5c6cab63e7de8c519805e96ea54fc4ded26eb9a9c509",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:fastapi_14786:1"
+  },
+  {
+    "task_id": "fastapi_14492",
+    "rollout": 1,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 13,
+    "patch_sha256": "a6486453390ac6e9464582a95bb6e1879b9839066ec2df79a6ee31e368ab866d",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:fastapi_14492:1"
+  },
+  {
+    "task_id": "rich_3905",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:rich_3905:1"
+  },
+  {
+    "task_id": "httpx_3672",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:httpx_3672:1"
+  },
+  {
+    "task_id": "fastapi_15785",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:fastapi_15785:1"
+  },
+  {
+    "task_id": "fastapi_13537",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:fastapi_13537:1"
+  },
+  {
+    "task_id": "requests_6644",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:requests_6644:1"
+  },
+  {
+    "task_id": "rich_3472",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c04_20261129T173616Z_97d6c14b:rich_3472:1"
+  },
+  {
+    "task_id": "fastapi_12942",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:fastapi_12942:1"
+  },
+  {
+    "task_id": "fastapi_5077",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:fastapi_5077:1"
+  },
+  {
+    "task_id": "fastapi_5624",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:fastapi_5624:1"
+  },
+  {
+    "task_id": "fastapi_14262",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:fastapi_14262:1"
+  },
+  {
+    "task_id": "rich_3953",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:rich_3953:1"
+  },
+  {
+    "task_id": "rich_3935",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:rich_3935:1"
+  },
+  {
+    "task_id": "fastapi_14605",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:fastapi_14605:1"
+  },
+  {
+    "task_id": "fastapi_14303",
+    "rollout": 1,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 12,
+    "patch_sha256": "4fe06d2f5a4ce7c503f4091332c54206e7b32ab40a142ebea832105d387f1136",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:fastapi_14303:1"
+  },
+  {
+    "task_id": "fastapi_11194",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:fastapi_11194:1"
+  },
+  {
+    "task_id": "rich_3675",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:rich_3675:1"
+  },
+  {
+    "task_id": "rich_3518",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:rich_3518:1"
+  },
+  {
+    "task_id": "rich_3480",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:rich_3480:1"
+  },
+  {
+    "task_id": "rich_3470",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:rich_3470:1"
+  },
+  {
+    "task_id": "rich_3469",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:rich_3469:1"
+  },
+  {
+    "task_id": "rich_2725",
+    "rollout": 1,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k01_c05_20261129T173746Z_a7729a26:rich_2725:1"
+  },
+  {
+    "task_id": "fastapi_15661",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:fastapi_15661:1"
+  },
+  {
+    "task_id": "fastapi_15280",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:fastapi_15280:1"
+  },
+  {
+    "task_id": "requests_7427",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:requests_7427:1"
+  },
+  {
+    "task_id": "requests_7205",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:requests_7205:1"
+  },
+  {
+    "task_id": "fastapi_14794",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:fastapi_14794:1"
+  },
+  {
+    "task_id": "fastapi_14609",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:fastapi_14609:1"
+  },
+  {
+    "task_id": "fastapi_14485",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:fastapi_14485:1"
+  },
+  {
+    "task_id": "fastapi_5077",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:fastapi_5077:1"
+  },
+  {
+    "task_id": "fastapi_14262",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:fastapi_14262:1"
+  },
+  {
+    "task_id": "fastapi_9425",
+    "rollout": 2,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 18,
+    "patch_sha256": "d3260b414fdf1842853ed446eec75d6f682a0e6237e84f55f2befb742d182312",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:fastapi_9425:1"
+  },
+  {
+    "task_id": "rich_3894",
+    "rollout": 2,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 11,
+    "patch_sha256": "82d5b8a04b6502bde5e21c887c7a99f0cd923437045d748b321c7169e99b1b45",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:rich_3894:1"
+  },
+  {
+    "task_id": "rich_3935",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:rich_3935:1"
+  },
+  {
+    "task_id": "requests_6644",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:requests_6644:1"
+  },
+  {
+    "task_id": "rich_3180",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:rich_3180:1"
+  },
+  {
+    "task_id": "rich_3518",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:rich_3518:1"
+  },
+  {
+    "task_id": "rich_3521",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c00_20261129T181726Z_82f3ba56:rich_3521:1"
+  },
+  {
+    "task_id": "fastapi_15023",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:fastapi_15023:1"
+  },
+  {
+    "task_id": "fastapi_14873",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:fastapi_14873:1"
+  },
+  {
+    "task_id": "fastapi_14099",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:fastapi_14099:1"
+  },
+  {
+    "task_id": "fastapi_14349",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:fastapi_14349:1"
+  },
+  {
+    "task_id": "fastapi_14482",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:fastapi_14482:1"
+  },
+  {
+    "task_id": "fastapi_14458",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:fastapi_14458:1"
+  },
+  {
+    "task_id": "fastapi_5624",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:fastapi_5624:1"
+  },
+  {
+    "task_id": "rich_3944",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:rich_3944:1"
+  },
+  {
+    "task_id": "rich_3930",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:rich_3930:1"
+  },
+  {
+    "task_id": "fastapi_14371",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:fastapi_14371:1"
+  },
+  {
+    "task_id": "fastapi_15763",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:fastapi_15763:1"
+  },
+  {
+    "task_id": "rich_3480",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:rich_3480:1"
+  },
+  {
+    "task_id": "rich_3472",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:rich_3472:1"
+  },
+  {
+    "task_id": "rich_3130",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:rich_3130:1"
+  },
+  {
+    "task_id": "rich_3043",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c01_20261129T181943Z_e3875a62:rich_3043:1"
+  },
+  {
+    "task_id": "fastapi_15030",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:fastapi_15030:1"
+  },
+  {
+    "task_id": "fastapi_14964",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:fastapi_14964:1"
+  },
+  {
+    "task_id": "rich_4070",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:rich_4070:1"
+  },
+  {
+    "task_id": "rich_4076",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:rich_4076:1"
+  },
+  {
+    "task_id": "fastapi_12942",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:fastapi_12942:1"
+  },
+  {
+    "task_id": "fastapi_9753",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:fastapi_9753:1"
+  },
+  {
+    "task_id": "fastapi_14356",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:fastapi_14356:1"
+  },
+  {
+    "task_id": "fastapi_14301",
+    "rollout": 2,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 13,
+    "patch_sha256": "83ae5aa7961dbcd12d639d1dcf7ff04086a5246509c2f5db2b99102559dbd780",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:fastapi_14301:1"
+  },
+  {
+    "task_id": "fastapi_14266",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:fastapi_14266:1"
+  },
+  {
+    "task_id": "fastapi_14186",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:fastapi_14186:1"
+  },
+  {
+    "task_id": "httpx_3672",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:httpx_3672:1"
+  },
+  {
+    "task_id": "fastapi_11194",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:fastapi_11194:1"
+  },
+  {
+    "task_id": "requests_6629",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:requests_6629:1"
+  },
+  {
+    "task_id": "requests_6589",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:requests_6589:1"
+  },
+  {
+    "task_id": "rich_3470",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c02_20261129T182215Z_45eb0a45:rich_3470:1"
+  },
+  {
+    "task_id": "requests_7505",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:requests_7505:1"
+  },
+  {
+    "task_id": "requests_7315",
+    "rollout": 2,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 3,
+    "total_tools": 16,
+    "patch_sha256": "7a94ed25d3cd6a8cc81d34e530c8d28806061c57fe4c5ea86b775b52f349278c",
+    "revoked": false,
+    "accepted": false,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:requests_7315:1"
+  },
+  {
+    "task_id": "fastapi_14258",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:fastapi_14258:1"
+  },
+  {
+    "task_id": "fastapi_13920",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:fastapi_13920:1"
+  },
+  {
+    "task_id": "fastapi_14448",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:fastapi_14448:1"
+  },
+  {
+    "task_id": "rich_3718",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:rich_3718:1"
+  },
+  {
+    "task_id": "rich_3905",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:rich_3905:1"
+  },
+  {
+    "task_id": "fastapi_14303",
+    "rollout": 2,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 5,
+    "total_tools": 25,
+    "patch_sha256": "dca11817403c157340d72aa95a7983d6bfaa18c2d74e44f411528a35f8fc554a",
+    "revoked": false,
+    "accepted": false,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:fastapi_14303:1"
+  },
+  {
+    "task_id": "rich_3782",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:rich_3782:1"
+  },
+  {
+    "task_id": "rich_3296",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:rich_3296:1"
+  },
+  {
+    "task_id": "rich_3675",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:rich_3675:1"
+  },
+  {
+    "task_id": "rich_3454",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:rich_3454:1"
+  },
+  {
+    "task_id": "rich_2725",
+    "rollout": 2,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 3,
+    "total_tools": 7,
+    "patch_sha256": "3aa1f59705e4816554ba96fe0d1d724fef6ec1efd45b48bda8179fc69bd78f58",
+    "revoked": false,
+    "accepted": false,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:rich_2725:1"
+  },
+  {
+    "task_id": "rich_3105",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:rich_3105:1"
+  },
+  {
+    "task_id": "rich_3064",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c03_20261129T182928Z_2658eba8:rich_3064:1"
+  },
+  {
+    "task_id": "fastapi_15589",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:fastapi_15589:1"
+  },
+  {
+    "task_id": "fastapi_14978",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:fastapi_14978:1"
+  },
+  {
+    "task_id": "requests_7433",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:requests_7433:1"
+  },
+  {
+    "task_id": "requests_7309",
+    "rollout": 2,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 12,
+    "patch_sha256": "c39457d64f7c49077d4892aa2a31061732fb55f68f13cc3d21f0d7ddac962e83",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:requests_7309:1"
+  },
+  {
+    "task_id": "rich_4075",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:rich_4075:1"
+  },
+  {
+    "task_id": "fastapi_14492",
+    "rollout": 2,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "a6486453390ac6e9464582a95bb6e1879b9839066ec2df79a6ee31e368ab866d",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:fastapi_14492:1"
+  },
+  {
+    "task_id": "fastapi_14372",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:fastapi_14372:1"
+  },
+  {
+    "task_id": "fastapi_14459",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:fastapi_14459:1"
+  },
+  {
+    "task_id": "fastapi_14430",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:fastapi_14430:1"
+  },
+  {
+    "task_id": "fastapi_13537",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:fastapi_13537:1"
+  },
+  {
+    "task_id": "fastapi_14953",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:fastapi_14953:1"
+  },
+  {
+    "task_id": "fastapi_13786",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:fastapi_13786:1"
+  },
+  {
+    "task_id": "rich_3676",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:rich_3676:1"
+  },
+  {
+    "task_id": "rich_3469",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:rich_3469:1"
+  },
+  {
+    "task_id": "rich_3063",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c04_20261129T183906Z_5a7a6bd1:rich_3063:1"
+  },
+  {
+    "task_id": "rich_4079",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:rich_4079:1"
+  },
+  {
+    "task_id": "fastapi_14786",
+    "rollout": 2,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 11,
+    "patch_sha256": "b014f9881df30a205d9d5c6cab63e7de8c519805e96ea54fc4ded26eb9a9c509",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:fastapi_14786:1"
+  },
+  {
+    "task_id": "fastapi_14479",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:fastapi_14479:1"
+  },
+  {
+    "task_id": "fastapi_14512",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:fastapi_14512:1"
+  },
+  {
+    "task_id": "fastapi_14361",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:fastapi_14361:1"
+  },
+  {
+    "task_id": "fastapi_13207",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:fastapi_13207:1"
+  },
+  {
+    "task_id": "rich_3953",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:rich_3953:1"
+  },
+  {
+    "task_id": "rich_3938",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:rich_3938:1"
+  },
+  {
+    "task_id": "fastapi_14791",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:fastapi_14791:1"
+  },
+  {
+    "task_id": "fastapi_15785",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:fastapi_15785:1"
+  },
+  {
+    "task_id": "fastapi_14605",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:fastapi_14605:1"
+  },
+  {
+    "task_id": "rich_3486",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:rich_3486:1"
+  },
+  {
+    "task_id": "rich_3777",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:rich_3777:1"
+  },
+  {
+    "task_id": "rich_3052",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:rich_3052:1"
+  },
+  {
+    "task_id": "rich_3006",
+    "rollout": 2,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k02_c05_20261129T184611Z_ce14e477:rich_3006:1"
+  },
+  {
+    "task_id": "rich_4079",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:rich_4079:1"
+  },
+  {
+    "task_id": "fastapi_14786",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:fastapi_14786:1"
+  },
+  {
+    "task_id": "fastapi_14492",
+    "rollout": 3,
+    "resolved": true,
+    "malformed_tool_calls": 2,
+    "FileEditError": 0,
+    "total_tools": 9,
+    "patch_sha256": "a6486453390ac6e9464582a95bb6e1879b9839066ec2df79a6ee31e368ab866d",
+    "revoked": false,
+    "accepted": false,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:fastapi_14492:1"
+  },
+  {
+    "task_id": "fastapi_9753",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:fastapi_9753:1"
+  },
+  {
+    "task_id": "fastapi_14356",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:fastapi_14356:1"
+  },
+  {
+    "task_id": "fastapi_14262",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:fastapi_14262:1"
+  },
+  {
+    "task_id": "fastapi_14266",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:fastapi_14266:1"
+  },
+  {
+    "task_id": "fastapi_9425",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:fastapi_9425:1"
+  },
+  {
+    "task_id": "rich_3953",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:rich_3953:1"
+  },
+  {
+    "task_id": "rich_3894",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:rich_3894:1"
+  },
+  {
+    "task_id": "fastapi_14791",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:fastapi_14791:1"
+  },
+  {
+    "task_id": "fastapi_14605",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:fastapi_14605:1"
+  },
+  {
+    "task_id": "rich_3469",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:rich_3469:1"
+  },
+  {
+    "task_id": "rich_3043",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:rich_3043:1"
+  },
+  {
+    "task_id": "rich_3006",
+    "rollout": 3,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 9,
+    "patch_sha256": "0437a4a823b317600d55ca1d3fa4ff1dcf2278ce13118c2c47482dac9b48bce5",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:rich_3006:1"
+  },
+  {
+    "task_id": "rich_3064",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c00_20261129T192253Z_bc68bb81:rich_3064:1"
+  },
+  {
+    "task_id": "fastapi_15030",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:fastapi_15030:1"
+  },
+  {
+    "task_id": "fastapi_14964",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:fastapi_14964:1"
+  },
+  {
+    "task_id": "fastapi_14258",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:fastapi_14258:1"
+  },
+  {
+    "task_id": "fastapi_14349",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:fastapi_14349:1"
+  },
+  {
+    "task_id": "fastapi_14485",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:fastapi_14485:1"
+  },
+  {
+    "task_id": "fastapi_14430",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:fastapi_14430:1"
+  },
+  {
+    "task_id": "fastapi_14301",
+    "rollout": 3,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 12,
+    "patch_sha256": "45cdeb26e01eb2cfbb1763f2ed4151f8d287028928dc9ce461323b2c70292a67",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:fastapi_14301:1"
+  },
+  {
+    "task_id": "rich_3905",
+    "rollout": 3,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 18,
+    "patch_sha256": "ef4d25c686326fee09d052dc2257072c799ff4113e849823900bfbd39864255f",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:rich_3905:1"
+  },
+  {
+    "task_id": "fastapi_14371",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:fastapi_14371:1"
+  },
+  {
+    "task_id": "fastapi_13537",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:fastapi_13537:1"
+  },
+  {
+    "task_id": "fastapi_13786",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:fastapi_13786:1"
+  },
+  {
+    "task_id": "rich_3180",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:rich_3180:1"
+  },
+  {
+    "task_id": "rich_3777",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:rich_3777:1"
+  },
+  {
+    "task_id": "rich_3518",
+    "rollout": 3,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 15,
+    "patch_sha256": "558799c2f5077b9e1107c01d77e81e44d259cdcf1bae14893bff1bb3a314ede2",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:rich_3518:1"
+  },
+  {
+    "task_id": "rich_2725",
+    "rollout": 3,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 8,
+    "patch_sha256": "c6b3795e11bef6c69117e99995946b79f88c63c2131ad5f7aef44c474c3ea01d",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k03_c01_20261129T192423Z_c5faaa4b:rich_2725:1"
+  },
+  {
+    "task_id": "fastapi_15661",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:fastapi_15661:1"
+  },
+  {
+    "task_id": "requests_7433",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:requests_7433:1"
+  },
+  {
+    "task_id": "rich_4075",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:rich_4075:1"
+  },
+  {
+    "task_id": "fastapi_14609",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:fastapi_14609:1"
+  },
+  {
+    "task_id": "fastapi_14361",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:fastapi_14361:1"
+  },
+  {
+    "task_id": "fastapi_5624",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:fastapi_5624:1"
+  },
+  {
+    "task_id": "rich_3718",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:rich_3718:1"
+  },
+  {
+    "task_id": "rich_3944",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:rich_3944:1"
+  },
+  {
+    "task_id": "rich_3935",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:rich_3935:1"
+  },
+  {
+    "task_id": "fastapi_15785",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:fastapi_15785:1"
+  },
+  {
+    "task_id": "fastapi_14953",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:fastapi_14953:1"
+  },
+  {
+    "task_id": "fastapi_11194",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:fastapi_11194:1"
+  },
+  {
+    "task_id": "rich_3782",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:rich_3782:1"
+  },
+  {
+    "task_id": "rich_3675",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:rich_3675:1"
+  },
+  {
+    "task_id": "rich_3105",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c02_20261129T192708Z_a8abf3ad:rich_3105:1"
+  },
+  {
+    "task_id": "fastapi_15280",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:fastapi_15280:1"
+  },
+  {
+    "task_id": "fastapi_14978",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:fastapi_14978:1"
+  },
+  {
+    "task_id": "requests_7315",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:requests_7315:1"
+  },
+  {
+    "task_id": "rich_4070",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:rich_4070:1"
+  },
+  {
+    "task_id": "fastapi_12942",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:fastapi_12942:1"
+  },
+  {
+    "task_id": "fastapi_14482",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:fastapi_14482:1"
+  },
+  {
+    "task_id": "fastapi_14458",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:fastapi_14458:1"
+  },
+  {
+    "task_id": "rich_3938",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:rich_3938:1"
+  },
+  {
+    "task_id": "rich_3930",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:rich_3930:1"
+  },
+  {
+    "task_id": "requests_6644",
+    "rollout": 3,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 2,
+    "total_tools": 24,
+    "patch_sha256": "9ab2a3d11ef3e2e96e8b6caad1d6c882317c7464f0747bfdc35f3e5db3a386c1",
+    "revoked": false,
+    "accepted": false,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:requests_6644:1"
+  },
+  {
+    "task_id": "requests_6589",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:requests_6589:1"
+  },
+  {
+    "task_id": "rich_3486",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:rich_3486:1"
+  },
+  {
+    "task_id": "rich_3454",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:rich_3454:1"
+  },
+  {
+    "task_id": "rich_3052",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:rich_3052:1"
+  },
+  {
+    "task_id": "rich_3130",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c03_20261129T192728Z_f1134571:rich_3130:1"
+  },
+  {
+    "task_id": "fastapi_15589",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:fastapi_15589:1"
+  },
+  {
+    "task_id": "fastapi_15023",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:fastapi_15023:1"
+  },
+  {
+    "task_id": "requests_7505",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:requests_7505:1"
+  },
+  {
+    "task_id": "requests_7309",
+    "rollout": 3,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 7,
+    "patch_sha256": "c39457d64f7c49077d4892aa2a31061732fb55f68f13cc3d21f0d7ddac962e83",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:requests_7309:1"
+  },
+  {
+    "task_id": "fastapi_14873",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:fastapi_14873:1"
+  },
+  {
+    "task_id": "fastapi_13920",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:fastapi_13920:1"
+  },
+  {
+    "task_id": "fastapi_14479",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:fastapi_14479:1"
+  },
+  {
+    "task_id": "fastapi_14372",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:fastapi_14372:1"
+  },
+  {
+    "task_id": "fastapi_14512",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:fastapi_14512:1"
+  },
+  {
+    "task_id": "fastapi_14459",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:fastapi_14459:1"
+  },
+  {
+    "task_id": "fastapi_14303",
+    "rollout": 3,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "4fe06d2f5a4ce7c503f4091332c54206e7b32ab40a142ebea832105d387f1136",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:fastapi_14303:1"
+  },
+  {
+    "task_id": "requests_6629",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:requests_6629:1"
+  },
+  {
+    "task_id": "rich_3296",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:rich_3296:1"
+  },
+  {
+    "task_id": "rich_3521",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:rich_3521:1"
+  },
+  {
+    "task_id": "rich_3480",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c04_20261129T193504Z_89ad6301:rich_3480:1"
+  },
+  {
+    "task_id": "requests_7427",
+    "rollout": 3,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 8,
+    "patch_sha256": "c56d797d7cc8fbccf553ce41e5fecdede0ab3d259829ca92f35d1f6c138e703c",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:requests_7427:1"
+  },
+  {
+    "task_id": "requests_7205",
+    "rollout": 3,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 9,
+    "patch_sha256": "cf4c4440df0032430175452cfc3dc0f2204ad8e1e8896783794c8a277813d453",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:requests_7205:1"
+  },
+  {
+    "task_id": "rich_4076",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:rich_4076:1"
+  },
+  {
+    "task_id": "fastapi_14794",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:fastapi_14794:1"
+  },
+  {
+    "task_id": "fastapi_14099",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:fastapi_14099:1"
+  },
+  {
+    "task_id": "fastapi_14448",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:fastapi_14448:1"
+  },
+  {
+    "task_id": "fastapi_5077",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:fastapi_5077:1"
+  },
+  {
+    "task_id": "fastapi_13207",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:fastapi_13207:1"
+  },
+  {
+    "task_id": "fastapi_14186",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:fastapi_14186:1"
+  },
+  {
+    "task_id": "httpx_3672",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:httpx_3672:1"
+  },
+  {
+    "task_id": "fastapi_15763",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:fastapi_15763:1"
+  },
+  {
+    "task_id": "rich_3676",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:rich_3676:1"
+  },
+  {
+    "task_id": "rich_3472",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:rich_3472:1"
+  },
+  {
+    "task_id": "rich_3470",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:rich_3470:1"
+  },
+  {
+    "task_id": "rich_3063",
+    "rollout": 3,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k03_c05_20261129T194550Z_0be67d9f:rich_3063:1"
+  },
+  {
+    "task_id": "fastapi_15030",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:fastapi_15030:1"
+  },
+  {
+    "task_id": "fastapi_13920",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:fastapi_13920:1"
+  },
+  {
+    "task_id": "fastapi_14479",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:fastapi_14479:1"
+  },
+  {
+    "task_id": "fastapi_13207",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:fastapi_13207:1"
+  },
+  {
+    "task_id": "fastapi_14356",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:fastapi_14356:1"
+  },
+  {
+    "task_id": "fastapi_9425",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:fastapi_9425:1"
+  },
+  {
+    "task_id": "rich_3718",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:rich_3718:1"
+  },
+  {
+    "task_id": "rich_3935",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:rich_3935:1"
+  },
+  {
+    "task_id": "fastapi_14371",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:fastapi_14371:1"
+  },
+  {
+    "task_id": "rich_3486",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:rich_3486:1"
+  },
+  {
+    "task_id": "rich_3296",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:rich_3296:1"
+  },
+  {
+    "task_id": "rich_3676",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:rich_3676:1"
+  },
+  {
+    "task_id": "rich_3454",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:rich_3454:1"
+  },
+  {
+    "task_id": "rich_3469",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:rich_3469:1"
+  },
+  {
+    "task_id": "rich_2725",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:rich_2725:1"
+  },
+  {
+    "task_id": "rich_3006",
+    "rollout": 4,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "f8697ed8c28325faabad1dd2f86b7d08f2f664957bf6b5c5099c38199a367d24",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k04_c00_20261129T201751Z_1b5b2682:rich_3006:1"
+  },
+  {
+    "task_id": "fastapi_14978",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:fastapi_14978:1"
+  },
+  {
+    "task_id": "requests_7505",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:requests_7505:1"
+  },
+  {
+    "task_id": "requests_7315",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:requests_7315:1"
+  },
+  {
+    "task_id": "rich_4075",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:rich_4075:1"
+  },
+  {
+    "task_id": "fastapi_14794",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:fastapi_14794:1"
+  },
+  {
+    "task_id": "fastapi_14485",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:fastapi_14485:1"
+  },
+  {
+    "task_id": "fastapi_14448",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:fastapi_14448:1"
+  },
+  {
+    "task_id": "fastapi_14303",
+    "rollout": 4,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 9,
+    "patch_sha256": "4fe06d2f5a4ce7c503f4091332c54206e7b32ab40a142ebea832105d387f1136",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:fastapi_14303:1"
+  },
+  {
+    "task_id": "fastapi_13786",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:fastapi_13786:1"
+  },
+  {
+    "task_id": "requests_6644",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:requests_6644:1"
+  },
+  {
+    "task_id": "requests_6589",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:requests_6589:1"
+  },
+  {
+    "task_id": "rich_3777",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:rich_3777:1"
+  },
+  {
+    "task_id": "rich_3782",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:rich_3782:1"
+  },
+  {
+    "task_id": "rich_3521",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:rich_3521:1"
+  },
+  {
+    "task_id": "rich_3105",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c01_20261129T201808Z_af9b1149:rich_3105:1"
+  },
+  {
+    "task_id": "fastapi_15661",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:fastapi_15661:1"
+  },
+  {
+    "task_id": "requests_7427",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:requests_7427:1"
+  },
+  {
+    "task_id": "rich_4079",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:rich_4079:1"
+  },
+  {
+    "task_id": "fastapi_14786",
+    "rollout": 4,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 8,
+    "patch_sha256": "b014f9881df30a205d9d5c6cab63e7de8c519805e96ea54fc4ded26eb9a9c509",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:fastapi_14786:1"
+  },
+  {
+    "task_id": "fastapi_14099",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:fastapi_14099:1"
+  },
+  {
+    "task_id": "fastapi_14609",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:fastapi_14609:1"
+  },
+  {
+    "task_id": "fastapi_14512",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:fastapi_14512:1"
+  },
+  {
+    "task_id": "fastapi_14458",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:fastapi_14458:1"
+  },
+  {
+    "task_id": "fastapi_14459",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:fastapi_14459:1"
+  },
+  {
+    "task_id": "fastapi_5077",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:fastapi_5077:1"
+  },
+  {
+    "task_id": "fastapi_14186",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:fastapi_14186:1"
+  },
+  {
+    "task_id": "rich_3938",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:rich_3938:1"
+  },
+  {
+    "task_id": "rich_3894",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:rich_3894:1"
+  },
+  {
+    "task_id": "fastapi_14953",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:fastapi_14953:1"
+  },
+  {
+    "task_id": "rich_3472",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c02_20261129T202233Z_1f477766:rich_3472:1"
+  },
+  {
+    "task_id": "fastapi_15280",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:fastapi_15280:1"
+  },
+  {
+    "task_id": "rich_4076",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:rich_4076:1"
+  },
+  {
+    "task_id": "fastapi_12942",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:fastapi_12942:1"
+  },
+  {
+    "task_id": "fastapi_14372",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:fastapi_14372:1"
+  },
+  {
+    "task_id": "fastapi_14301",
+    "rollout": 4,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 15,
+    "patch_sha256": "5508bafb349eecf29408db09de917a97b4a43407f39d7f697a551db6212c1f64",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:fastapi_14301:1"
+  },
+  {
+    "task_id": "rich_3953",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:rich_3953:1"
+  },
+  {
+    "task_id": "rich_3944",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:rich_3944:1"
+  },
+  {
+    "task_id": "rich_3930",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:rich_3930:1"
+  },
+  {
+    "task_id": "fastapi_14791",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:fastapi_14791:1"
+  },
+  {
+    "task_id": "fastapi_15763",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:fastapi_15763:1"
+  },
+  {
+    "task_id": "fastapi_13537",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:fastapi_13537:1"
+  },
+  {
+    "task_id": "rich_3675",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:rich_3675:1"
+  },
+  {
+    "task_id": "rich_3470",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:rich_3470:1"
+  },
+  {
+    "task_id": "rich_3130",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:rich_3130:1"
+  },
+  {
+    "task_id": "rich_3043",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c03_20261129T203421Z_c4e84f53:rich_3043:1"
+  },
+  {
+    "task_id": "fastapi_15589",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_15589:1"
+  },
+  {
+    "task_id": "requests_7309",
+    "rollout": 4,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 12,
+    "patch_sha256": "f84805d4ceeff8a61256d72eae21a4a2ce610e0585e4a43f61d77730b8885826",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:requests_7309:1"
+  },
+  {
+    "task_id": "fastapi_14258",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_14258:1"
+  },
+  {
+    "task_id": "fastapi_14873",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_14873:1"
+  },
+  {
+    "task_id": "fastapi_14492",
+    "rollout": 4,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 7,
+    "patch_sha256": "a6486453390ac6e9464582a95bb6e1879b9839066ec2df79a6ee31e368ab866d",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_14492:1"
+  },
+  {
+    "task_id": "fastapi_14349",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_14349:1"
+  },
+  {
+    "task_id": "fastapi_14482",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_14482:1"
+  },
+  {
+    "task_id": "fastapi_14430",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_14430:1"
+  },
+  {
+    "task_id": "fastapi_5624",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_5624:1"
+  },
+  {
+    "task_id": "fastapi_14262",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_14262:1"
+  },
+  {
+    "task_id": "fastapi_15785",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_15785:1"
+  },
+  {
+    "task_id": "fastapi_14605",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_14605:1"
+  },
+  {
+    "task_id": "fastapi_11194",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:fastapi_11194:1"
+  },
+  {
+    "task_id": "rich_3518",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:rich_3518:1"
+  },
+  {
+    "task_id": "rich_3480",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c04_20261129T203529Z_7e76c030:rich_3480:1"
+  },
+  {
+    "task_id": "fastapi_14964",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:fastapi_14964:1"
+  },
+  {
+    "task_id": "fastapi_15023",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:fastapi_15023:1"
+  },
+  {
+    "task_id": "requests_7433",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:requests_7433:1"
+  },
+  {
+    "task_id": "requests_7205",
+    "rollout": 4,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 14,
+    "patch_sha256": "ba706c9cc18ac4b42d673de3785361a0d3225340853d9b01beea0698303b874d",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:requests_7205:1"
+  },
+  {
+    "task_id": "rich_4070",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:rich_4070:1"
+  },
+  {
+    "task_id": "fastapi_9753",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:fastapi_9753:1"
+  },
+  {
+    "task_id": "fastapi_14361",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:fastapi_14361:1"
+  },
+  {
+    "task_id": "fastapi_14266",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:fastapi_14266:1"
+  },
+  {
+    "task_id": "rich_3905",
+    "rollout": 4,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 9,
+    "patch_sha256": "ef4d25c686326fee09d052dc2257072c799ff4113e849823900bfbd39864255f",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:rich_3905:1"
+  },
+  {
+    "task_id": "httpx_3672",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:httpx_3672:1"
+  },
+  {
+    "task_id": "requests_6629",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:requests_6629:1"
+  },
+  {
+    "task_id": "rich_3180",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:rich_3180:1"
+  },
+  {
+    "task_id": "rich_3052",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:rich_3052:1"
+  },
+  {
+    "task_id": "rich_3064",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:rich_3064:1"
+  },
+  {
+    "task_id": "rich_3063",
+    "rollout": 4,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k04_c05_20261129T203544Z_ef754b7a:rich_3063:1"
+  },
+  {
+    "task_id": "fastapi_15661",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:fastapi_15661:1"
+  },
+  {
+    "task_id": "requests_7315",
+    "rollout": 5,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 16,
+    "patch_sha256": "20d68cb2eec4a460e2e74061c62eb1455cedb1bc968d027907446165a6256ef7",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:requests_7315:1"
+  },
+  {
+    "task_id": "fastapi_14258",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:fastapi_14258:1"
+  },
+  {
+    "task_id": "fastapi_14492",
+    "rollout": 5,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 11,
+    "patch_sha256": "a6486453390ac6e9464582a95bb6e1879b9839066ec2df79a6ee31e368ab866d",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:fastapi_14492:1"
+  },
+  {
+    "task_id": "fastapi_14609",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:fastapi_14609:1"
+  },
+  {
+    "task_id": "fastapi_5077",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:fastapi_5077:1"
+  },
+  {
+    "task_id": "rich_3953",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:rich_3953:1"
+  },
+  {
+    "task_id": "rich_3935",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:rich_3935:1"
+  },
+  {
+    "task_id": "fastapi_14371",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:fastapi_14371:1"
+  },
+  {
+    "task_id": "fastapi_13537",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:fastapi_13537:1"
+  },
+  {
+    "task_id": "requests_6644",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:requests_6644:1"
+  },
+  {
+    "task_id": "rich_3782",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:rich_3782:1"
+  },
+  {
+    "task_id": "rich_3296",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:rich_3296:1"
+  },
+  {
+    "task_id": "rich_3470",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:rich_3470:1"
+  },
+  {
+    "task_id": "rich_3043",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:rich_3043:1"
+  },
+  {
+    "task_id": "rich_3063",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c00_20261129T211659Z_07f9a077:rich_3063:1"
+  },
+  {
+    "task_id": "fastapi_15030",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:fastapi_15030:1"
+  },
+  {
+    "task_id": "requests_7427",
+    "rollout": 5,
+    "resolved": true,
+    "malformed_tool_calls": 2,
+    "FileEditError": 8,
+    "total_tools": 32,
+    "patch_sha256": "bb2c9710a07053d063e051e2ae4d0bbd53570fca0ab1e99c70ae4c48559e7b8c",
+    "revoked": false,
+    "accepted": false,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:requests_7427:1"
+  },
+  {
+    "task_id": "rich_4079",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:rich_4079:1"
+  },
+  {
+    "task_id": "fastapi_14794",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:fastapi_14794:1"
+  },
+  {
+    "task_id": "fastapi_14349",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:fastapi_14349:1"
+  },
+  {
+    "task_id": "fastapi_14459",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:fastapi_14459:1"
+  },
+  {
+    "task_id": "fastapi_13207",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:fastapi_13207:1"
+  },
+  {
+    "task_id": "rich_3938",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:rich_3938:1"
+  },
+  {
+    "task_id": "fastapi_14605",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:fastapi_14605:1"
+  },
+  {
+    "task_id": "fastapi_14303",
+    "rollout": 5,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 13,
+    "patch_sha256": "4fe06d2f5a4ce7c503f4091332c54206e7b32ab40a142ebea832105d387f1136",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:fastapi_14303:1"
+  },
+  {
+    "task_id": "rich_3180",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:rich_3180:1"
+  },
+  {
+    "task_id": "rich_3777",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:rich_3777:1"
+  },
+  {
+    "task_id": "rich_3469",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:rich_3469:1"
+  },
+  {
+    "task_id": "rich_3105",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:rich_3105:1"
+  },
+  {
+    "task_id": "rich_3006",
+    "rollout": 5,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 11,
+    "patch_sha256": "f8697ed8c28325faabad1dd2f86b7d08f2f664957bf6b5c5099c38199a367d24",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k05_c01_20261129T212005Z_36b46091:rich_3006:1"
+  },
+  {
+    "task_id": "fastapi_15280",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:fastapi_15280:1"
+  },
+  {
+    "task_id": "rich_4076",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:rich_4076:1"
+  },
+  {
+    "task_id": "fastapi_14786",
+    "rollout": 5,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "b014f9881df30a205d9d5c6cab63e7de8c519805e96ea54fc4ded26eb9a9c509",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:fastapi_14786:1"
+  },
+  {
+    "task_id": "fastapi_14512",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:fastapi_14512:1"
+  },
+  {
+    "task_id": "fastapi_14485",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:fastapi_14485:1"
+  },
+  {
+    "task_id": "fastapi_5624",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:fastapi_5624:1"
+  },
+  {
+    "task_id": "fastapi_14266",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:fastapi_14266:1"
+  },
+  {
+    "task_id": "rich_3944",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:rich_3944:1"
+  },
+  {
+    "task_id": "rich_3930",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:rich_3930:1"
+  },
+  {
+    "task_id": "httpx_3672",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:httpx_3672:1"
+  },
+  {
+    "task_id": "fastapi_13786",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:fastapi_13786:1"
+  },
+  {
+    "task_id": "rich_3675",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:rich_3675:1"
+  },
+  {
+    "task_id": "rich_3521",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:rich_3521:1"
+  },
+  {
+    "task_id": "rich_3480",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:rich_3480:1"
+  },
+  {
+    "task_id": "rich_3052",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c02_20261129T212250Z_61ce2dde:rich_3052:1"
+  },
+  {
+    "task_id": "fastapi_15023",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:fastapi_15023:1"
+  },
+  {
+    "task_id": "fastapi_14978",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:fastapi_14978:1"
+  },
+  {
+    "task_id": "requests_7433",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:requests_7433:1"
+  },
+  {
+    "task_id": "requests_7205",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:requests_7205:1"
+  },
+  {
+    "task_id": "fastapi_14099",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:fastapi_14099:1"
+  },
+  {
+    "task_id": "fastapi_14372",
+    "rollout": 5,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 3,
+    "total_tools": 17,
+    "patch_sha256": "f7bca47020f94b0bc7555e5fe9ba3b5656f3db4fd95ea08423534d4ddeb4cd26",
+    "revoked": false,
+    "accepted": false,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:fastapi_14372:1"
+  },
+  {
+    "task_id": "fastapi_14482",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:fastapi_14482:1"
+  },
+  {
+    "task_id": "fastapi_14430",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:fastapi_14430:1"
+  },
+  {
+    "task_id": "fastapi_14301",
+    "rollout": 5,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 11,
+    "total_tools": 32,
+    "patch_sha256": "d8f79452d706d54cb564d2e7bf2dfaf63eec68d13c01da9aa0b17f8e5dd5e297",
+    "revoked": false,
+    "accepted": false,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:fastapi_14301:1"
+  },
+  {
+    "task_id": "fastapi_9425",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:fastapi_9425:1"
+  },
+  {
+    "task_id": "rich_3894",
+    "rollout": 5,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 8,
+    "patch_sha256": "ec74faf1decebd0ccd07522a051113e60f2940ec14a56d5cfcd6458feb41699c",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:rich_3894:1"
+  },
+  {
+    "task_id": "requests_6629",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:requests_6629:1"
+  },
+  {
+    "task_id": "rich_3676",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:rich_3676:1"
+  },
+  {
+    "task_id": "rich_3472",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:rich_3472:1"
+  },
+  {
+    "task_id": "rich_2725",
+    "rollout": 5,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 11,
+    "patch_sha256": "c6b3795e11bef6c69117e99995946b79f88c63c2131ad5f7aef44c474c3ea01d",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k05_c03_20261129T212856Z_58e94596:rich_2725:1"
+  },
+  {
+    "task_id": "fastapi_15589",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:fastapi_15589:1"
+  },
+  {
+    "task_id": "fastapi_14964",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:fastapi_14964:1"
+  },
+  {
+    "task_id": "requests_7505",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:requests_7505:1"
+  },
+  {
+    "task_id": "requests_7309",
+    "rollout": 5,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "c39457d64f7c49077d4892aa2a31061732fb55f68f13cc3d21f0d7ddac962e83",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:requests_7309:1"
+  },
+  {
+    "task_id": "rich_4070",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:rich_4070:1"
+  },
+  {
+    "task_id": "fastapi_13920",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:fastapi_13920:1"
+  },
+  {
+    "task_id": "fastapi_14186",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:fastapi_14186:1"
+  },
+  {
+    "task_id": "rich_3718",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:rich_3718:1"
+  },
+  {
+    "task_id": "rich_3905",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:rich_3905:1"
+  },
+  {
+    "task_id": "fastapi_14791",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:fastapi_14791:1"
+  },
+  {
+    "task_id": "fastapi_15785",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:fastapi_15785:1"
+  },
+  {
+    "task_id": "fastapi_15763",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:fastapi_15763:1"
+  },
+  {
+    "task_id": "requests_6589",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:requests_6589:1"
+  },
+  {
+    "task_id": "rich_3518",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:rich_3518:1"
+  },
+  {
+    "task_id": "rich_3130",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c04_20261129T213644Z_573a73d6:rich_3130:1"
+  },
+  {
+    "task_id": "rich_4075",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:rich_4075:1"
+  },
+  {
+    "task_id": "fastapi_14873",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:fastapi_14873:1"
+  },
+  {
+    "task_id": "fastapi_14479",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:fastapi_14479:1"
+  },
+  {
+    "task_id": "fastapi_12942",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:fastapi_12942:1"
+  },
+  {
+    "task_id": "fastapi_14458",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:fastapi_14458:1"
+  },
+  {
+    "task_id": "fastapi_14448",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:fastapi_14448:1"
+  },
+  {
+    "task_id": "fastapi_9753",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:fastapi_9753:1"
+  },
+  {
+    "task_id": "fastapi_14361",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:fastapi_14361:1"
+  },
+  {
+    "task_id": "fastapi_14356",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:fastapi_14356:1"
+  },
+  {
+    "task_id": "fastapi_14262",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:fastapi_14262:1"
+  },
+  {
+    "task_id": "fastapi_14953",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:fastapi_14953:1"
+  },
+  {
+    "task_id": "fastapi_11194",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:fastapi_11194:1"
+  },
+  {
+    "task_id": "rich_3486",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:rich_3486:1"
+  },
+  {
+    "task_id": "rich_3454",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:rich_3454:1"
+  },
+  {
+    "task_id": "rich_3064",
+    "rollout": 5,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k05_c05_20261129T214324Z_6c9d305c:rich_3064:1"
+  },
+  {
+    "task_id": "fastapi_15661",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:fastapi_15661:1"
+  },
+  {
+    "task_id": "fastapi_15589",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:fastapi_15589:1"
+  },
+  {
+    "task_id": "rich_4079",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:rich_4079:1"
+  },
+  {
+    "task_id": "fastapi_14794",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:fastapi_14794:1"
+  },
+  {
+    "task_id": "fastapi_14786",
+    "rollout": 6,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 9,
+    "patch_sha256": "b014f9881df30a205d9d5c6cab63e7de8c519805e96ea54fc4ded26eb9a9c509",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:fastapi_14786:1"
+  },
+  {
+    "task_id": "fastapi_14372",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:fastapi_14372:1"
+  },
+  {
+    "task_id": "fastapi_14458",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:fastapi_14458:1"
+  },
+  {
+    "task_id": "fastapi_14186",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:fastapi_14186:1"
+  },
+  {
+    "task_id": "fastapi_15785",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:fastapi_15785:1"
+  },
+  {
+    "task_id": "fastapi_13537",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:fastapi_13537:1"
+  },
+  {
+    "task_id": "fastapi_14953",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:fastapi_14953:1"
+  },
+  {
+    "task_id": "requests_6589",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:requests_6589:1"
+  },
+  {
+    "task_id": "rich_3180",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:rich_3180:1"
+  },
+  {
+    "task_id": "rich_3296",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:rich_3296:1"
+  },
+  {
+    "task_id": "rich_3518",
+    "rollout": 6,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 12,
+    "patch_sha256": "558799c2f5077b9e1107c01d77e81e44d259cdcf1bae14893bff1bb3a314ede2",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:rich_3518:1"
+  },
+  {
+    "task_id": "rich_3472",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c00_20261129T221145Z_6bf3aae6:rich_3472:1"
+  },
+  {
+    "task_id": "fastapi_15280",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:fastapi_15280:1"
+  },
+  {
+    "task_id": "fastapi_14978",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:fastapi_14978:1"
+  },
+  {
+    "task_id": "fastapi_14258",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:fastapi_14258:1"
+  },
+  {
+    "task_id": "fastapi_12942",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:fastapi_12942:1"
+  },
+  {
+    "task_id": "fastapi_14099",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:fastapi_14099:1"
+  },
+  {
+    "task_id": "fastapi_14459",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:fastapi_14459:1"
+  },
+  {
+    "task_id": "fastapi_9753",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:fastapi_9753:1"
+  },
+  {
+    "task_id": "rich_3894",
+    "rollout": 6,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 11,
+    "patch_sha256": "62a391a0d7ebe3f4b3d0e03b0177fd4f1fa055efbddbf7509871d93dd334d91a",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:rich_3894:1"
+  },
+  {
+    "task_id": "fastapi_14605",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:fastapi_14605:1"
+  },
+  {
+    "task_id": "requests_6644",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:requests_6644:1"
+  },
+  {
+    "task_id": "rich_3676",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:rich_3676:1"
+  },
+  {
+    "task_id": "rich_3521",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:rich_3521:1"
+  },
+  {
+    "task_id": "rich_3480",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:rich_3480:1"
+  },
+  {
+    "task_id": "rich_3105",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:rich_3105:1"
+  },
+  {
+    "task_id": "rich_3064",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c01_20261129T221227Z_8fda2a86:rich_3064:1"
+  },
+  {
+    "task_id": "requests_7433",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:requests_7433:1"
+  },
+  {
+    "task_id": "rich_4075",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:rich_4075:1"
+  },
+  {
+    "task_id": "fastapi_14479",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:fastapi_14479:1"
+  },
+  {
+    "task_id": "fastapi_14349",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:fastapi_14349:1"
+  },
+  {
+    "task_id": "fastapi_14482",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:fastapi_14482:1"
+  },
+  {
+    "task_id": "fastapi_14430",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:fastapi_14430:1"
+  },
+  {
+    "task_id": "fastapi_14356",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:fastapi_14356:1"
+  },
+  {
+    "task_id": "fastapi_14301",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:fastapi_14301:1"
+  },
+  {
+    "task_id": "rich_3953",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:rich_3953:1"
+  },
+  {
+    "task_id": "rich_3905",
+    "rollout": 6,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "ef4d25c686326fee09d052dc2257072c799ff4113e849823900bfbd39864255f",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:rich_3905:1"
+  },
+  {
+    "task_id": "fastapi_11194",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:fastapi_11194:1"
+  },
+  {
+    "task_id": "rich_3486",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:rich_3486:1"
+  },
+  {
+    "task_id": "rich_3777",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:rich_3777:1"
+  },
+  {
+    "task_id": "rich_3675",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:rich_3675:1"
+  },
+  {
+    "task_id": "rich_3052",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c02_20261129T222247Z_7924f309:rich_3052:1"
+  },
+  {
+    "task_id": "fastapi_15030",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:fastapi_15030:1"
+  },
+  {
+    "task_id": "requests_7205",
+    "rollout": 6,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "726cde05584b4bf228738215be719ce5b62949a258959beba5150c93f564b4c2",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:requests_7205:1"
+  },
+  {
+    "task_id": "fastapi_13920",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:fastapi_13920:1"
+  },
+  {
+    "task_id": "fastapi_14492",
+    "rollout": 6,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "a6486453390ac6e9464582a95bb6e1879b9839066ec2df79a6ee31e368ab866d",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:fastapi_14492:1"
+  },
+  {
+    "task_id": "fastapi_14485",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:fastapi_14485:1"
+  },
+  {
+    "task_id": "fastapi_14448",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:fastapi_14448:1"
+  },
+  {
+    "task_id": "fastapi_5077",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:fastapi_5077:1"
+  },
+  {
+    "task_id": "rich_3944",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:rich_3944:1"
+  },
+  {
+    "task_id": "rich_3938",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:rich_3938:1"
+  },
+  {
+    "task_id": "rich_3930",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:rich_3930:1"
+  },
+  {
+    "task_id": "httpx_3672",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:httpx_3672:1"
+  },
+  {
+    "task_id": "fastapi_14791",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:fastapi_14791:1"
+  },
+  {
+    "task_id": "rich_2725",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:rich_2725:1"
+  },
+  {
+    "task_id": "rich_3043",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:rich_3043:1"
+  },
+  {
+    "task_id": "rich_3063",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c03_20261129T223042Z_e8762377:rich_3063:1"
+  },
+  {
+    "task_id": "fastapi_14964",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:fastapi_14964:1"
+  },
+  {
+    "task_id": "requests_7505",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:requests_7505:1"
+  },
+  {
+    "task_id": "requests_7427",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:requests_7427:1"
+  },
+  {
+    "task_id": "requests_7309",
+    "rollout": 6,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 9,
+    "patch_sha256": "c39457d64f7c49077d4892aa2a31061732fb55f68f13cc3d21f0d7ddac962e83",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:requests_7309:1"
+  },
+  {
+    "task_id": "rich_4070",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:rich_4070:1"
+  },
+  {
+    "task_id": "fastapi_14873",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:fastapi_14873:1"
+  },
+  {
+    "task_id": "fastapi_14609",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:fastapi_14609:1"
+  },
+  {
+    "task_id": "fastapi_14512",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:fastapi_14512:1"
+  },
+  {
+    "task_id": "fastapi_14361",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:fastapi_14361:1"
+  },
+  {
+    "task_id": "fastapi_13207",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:fastapi_13207:1"
+  },
+  {
+    "task_id": "fastapi_14266",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:fastapi_14266:1"
+  },
+  {
+    "task_id": "fastapi_14371",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:fastapi_14371:1"
+  },
+  {
+    "task_id": "fastapi_15763",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:fastapi_15763:1"
+  },
+  {
+    "task_id": "rich_3782",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:rich_3782:1"
+  },
+  {
+    "task_id": "rich_3130",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c04_20261129T223058Z_a5644ec6:rich_3130:1"
+  },
+  {
+    "task_id": "fastapi_15023",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:fastapi_15023:1"
+  },
+  {
+    "task_id": "requests_7315",
+    "rollout": 6,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 11,
+    "patch_sha256": "7a94ed25d3cd6a8cc81d34e530c8d28806061c57fe4c5ea86b775b52f349278c",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:requests_7315:1"
+  },
+  {
+    "task_id": "rich_4076",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:rich_4076:1"
+  },
+  {
+    "task_id": "fastapi_5624",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:fastapi_5624:1"
+  },
+  {
+    "task_id": "fastapi_14262",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:fastapi_14262:1"
+  },
+  {
+    "task_id": "fastapi_9425",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:fastapi_9425:1"
+  },
+  {
+    "task_id": "rich_3718",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:rich_3718:1"
+  },
+  {
+    "task_id": "rich_3935",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:rich_3935:1"
+  },
+  {
+    "task_id": "fastapi_14303",
+    "rollout": 6,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 7,
+    "patch_sha256": "4fe06d2f5a4ce7c503f4091332c54206e7b32ab40a142ebea832105d387f1136",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:fastapi_14303:1"
+  },
+  {
+    "task_id": "fastapi_13786",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:fastapi_13786:1"
+  },
+  {
+    "task_id": "requests_6629",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:requests_6629:1"
+  },
+  {
+    "task_id": "rich_3454",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:rich_3454:1"
+  },
+  {
+    "task_id": "rich_3470",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:rich_3470:1"
+  },
+  {
+    "task_id": "rich_3469",
+    "rollout": 6,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:rich_3469:1"
+  },
+  {
+    "task_id": "rich_3006",
+    "rollout": 6,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "f8697ed8c28325faabad1dd2f86b7d08f2f664957bf6b5c5099c38199a367d24",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k06_c05_20261129T225113Z_f738ecda:rich_3006:1"
+  },
+  {
+    "task_id": "fastapi_15030",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:fastapi_15030:1"
+  },
+  {
+    "task_id": "fastapi_15023",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:fastapi_15023:1"
+  },
+  {
+    "task_id": "requests_7315",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "b7a9cc0de9acf2943c628d8f9ce73f9157a141ff1b0425713fdd055a8f39eb80",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:requests_7315:1"
+  },
+  {
+    "task_id": "fastapi_14258",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:fastapi_14258:1"
+  },
+  {
+    "task_id": "fastapi_14492",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 11,
+    "patch_sha256": "a6486453390ac6e9464582a95bb6e1879b9839066ec2df79a6ee31e368ab866d",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:fastapi_14492:1"
+  },
+  {
+    "task_id": "fastapi_14349",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:fastapi_14349:1"
+  },
+  {
+    "task_id": "fastapi_9425",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 1,
+    "total_tools": 32,
+    "patch_sha256": "c9b9290fec7e9a11de677101a09e1fbdc1bd16f925ca376a02c4a7e681ca7943",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:fastapi_9425:1"
+  },
+  {
+    "task_id": "rich_3894",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:rich_3894:1"
+  },
+  {
+    "task_id": "rich_3935",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:rich_3935:1"
+  },
+  {
+    "task_id": "httpx_3672",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:httpx_3672:1"
+  },
+  {
+    "task_id": "fastapi_14605",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:fastapi_14605:1"
+  },
+  {
+    "task_id": "fastapi_14953",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:fastapi_14953:1"
+  },
+  {
+    "task_id": "rich_3777",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:rich_3777:1"
+  },
+  {
+    "task_id": "rich_3469",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:rich_3469:1"
+  },
+  {
+    "task_id": "rich_2725",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:rich_2725:1"
+  },
+  {
+    "task_id": "rich_3130",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c00_20261129T230453Z_fd9311a2:rich_3130:1"
+  },
+  {
+    "task_id": "fastapi_15280",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:fastapi_15280:1"
+  },
+  {
+    "task_id": "fastapi_14964",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:fastapi_14964:1"
+  },
+  {
+    "task_id": "rich_4070",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:rich_4070:1"
+  },
+  {
+    "task_id": "rich_4076",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:rich_4076:1"
+  },
+  {
+    "task_id": "fastapi_14485",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:fastapi_14485:1"
+  },
+  {
+    "task_id": "fastapi_14459",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:fastapi_14459:1"
+  },
+  {
+    "task_id": "fastapi_14430",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:fastapi_14430:1"
+  },
+  {
+    "task_id": "fastapi_14361",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:fastapi_14361:1"
+  },
+  {
+    "task_id": "fastapi_15763",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:fastapi_15763:1"
+  },
+  {
+    "task_id": "fastapi_14303",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "4fe06d2f5a4ce7c503f4091332c54206e7b32ab40a142ebea832105d387f1136",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:fastapi_14303:1"
+  },
+  {
+    "task_id": "fastapi_13786",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:fastapi_13786:1"
+  },
+  {
+    "task_id": "requests_6589",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:requests_6589:1"
+  },
+  {
+    "task_id": "rich_3782",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:rich_3782:1"
+  },
+  {
+    "task_id": "rich_3454",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 4,
+    "FileEditError": 0,
+    "total_tools": 17,
+    "patch_sha256": "4522f9d92154ea3f1888f0a64dac87991c767fb1c3c06144f0a5455381025dda",
+    "revoked": false,
+    "accepted": false,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:rich_3454:1"
+  },
+  {
+    "task_id": "rich_3006",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 13,
+    "patch_sha256": "f8697ed8c28325faabad1dd2f86b7d08f2f664957bf6b5c5099c38199a367d24",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c01_20261129T231848Z_c3a035eb:rich_3006:1"
+  },
+  {
+    "task_id": "fastapi_15589",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:fastapi_15589:1"
+  },
+  {
+    "task_id": "requests_7505",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:requests_7505:1"
+  },
+  {
+    "task_id": "requests_7205",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 21,
+    "patch_sha256": "d20095fab60078095f53ab10836c96cb49d9e36588563b219c242514991f3009",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:requests_7205:1"
+  },
+  {
+    "task_id": "fastapi_14873",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:fastapi_14873:1"
+  },
+  {
+    "task_id": "fastapi_14482",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:fastapi_14482:1"
+  },
+  {
+    "task_id": "fastapi_14356",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:fastapi_14356:1"
+  },
+  {
+    "task_id": "fastapi_5624",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:fastapi_5624:1"
+  },
+  {
+    "task_id": "rich_3944",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:rich_3944:1"
+  },
+  {
+    "task_id": "rich_3938",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:rich_3938:1"
+  },
+  {
+    "task_id": "rich_3905",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 10,
+    "patch_sha256": "ef4d25c686326fee09d052dc2257072c799ff4113e849823900bfbd39864255f",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:rich_3905:1"
+  },
+  {
+    "task_id": "requests_6644",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 20,
+    "patch_sha256": "c46994faae46c63ae97ecbe9fa02c92fa34de7978f3dcb0f60db99026e7e9806",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": false,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:requests_6644:1"
+  },
+  {
+    "task_id": "rich_3180",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:rich_3180:1"
+  },
+  {
+    "task_id": "rich_3296",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:rich_3296:1"
+  },
+  {
+    "task_id": "rich_3675",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:rich_3675:1"
+  },
+  {
+    "task_id": "rich_3518",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c02_20261129T231929Z_cc1733ea:rich_3518:1"
+  },
+  {
+    "task_id": "rich_4079",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:rich_4079:1"
+  },
+  {
+    "task_id": "fastapi_14099",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:fastapi_14099:1"
+  },
+  {
+    "task_id": "fastapi_14609",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:fastapi_14609:1"
+  },
+  {
+    "task_id": "fastapi_14512",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:fastapi_14512:1"
+  },
+  {
+    "task_id": "fastapi_9753",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:fastapi_9753:1"
+  },
+  {
+    "task_id": "fastapi_14262",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:fastapi_14262:1"
+  },
+  {
+    "task_id": "rich_3718",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:rich_3718:1"
+  },
+  {
+    "task_id": "fastapi_15785",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:fastapi_15785:1"
+  },
+  {
+    "task_id": "fastapi_14371",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:fastapi_14371:1"
+  },
+  {
+    "task_id": "rich_3521",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:rich_3521:1"
+  },
+  {
+    "task_id": "rich_3480",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:rich_3480:1"
+  },
+  {
+    "task_id": "rich_3472",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:rich_3472:1"
+  },
+  {
+    "task_id": "rich_3105",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:rich_3105:1"
+  },
+  {
+    "task_id": "rich_3043",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:rich_3043:1"
+  },
+  {
+    "task_id": "rich_3063",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c03_20261129T232837Z_55ff05d7:rich_3063:1"
+  },
+  {
+    "task_id": "fastapi_15661",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:fastapi_15661:1"
+  },
+  {
+    "task_id": "requests_7309",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 12,
+    "patch_sha256": "c39457d64f7c49077d4892aa2a31061732fb55f68f13cc3d21f0d7ddac962e83",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:requests_7309:1"
+  },
+  {
+    "task_id": "fastapi_13920",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:fastapi_13920:1"
+  },
+  {
+    "task_id": "fastapi_14794",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:fastapi_14794:1"
+  },
+  {
+    "task_id": "fastapi_12942",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:fastapi_12942:1"
+  },
+  {
+    "task_id": "fastapi_14372",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:fastapi_14372:1"
+  },
+  {
+    "task_id": "fastapi_5077",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:fastapi_5077:1"
+  },
+  {
+    "task_id": "fastapi_14266",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:fastapi_14266:1"
+  },
+  {
+    "task_id": "fastapi_14791",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:fastapi_14791:1"
+  },
+  {
+    "task_id": "fastapi_13537",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:fastapi_13537:1"
+  },
+  {
+    "task_id": "fastapi_11194",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:fastapi_11194:1"
+  },
+  {
+    "task_id": "requests_6629",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:requests_6629:1"
+  },
+  {
+    "task_id": "rich_3486",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:rich_3486:1"
+  },
+  {
+    "task_id": "rich_3470",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 11,
+    "patch_sha256": "e9a7f8034e2c267907367efeb46d40e8bcf9f4e506749fa48e80ce27092acd3e",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:rich_3470:1"
+  },
+  {
+    "task_id": "rich_3052",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c04_20261129T232853Z_37ea0562:rich_3052:1"
+  },
+  {
+    "task_id": "fastapi_14978",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:fastapi_14978:1"
+  },
+  {
+    "task_id": "requests_7433",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:requests_7433:1"
+  },
+  {
+    "task_id": "requests_7427",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:requests_7427:1"
+  },
+  {
+    "task_id": "rich_4075",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:rich_4075:1"
+  },
+  {
+    "task_id": "fastapi_14786",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 11,
+    "patch_sha256": "b014f9881df30a205d9d5c6cab63e7de8c519805e96ea54fc4ded26eb9a9c509",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:fastapi_14786:1"
+  },
+  {
+    "task_id": "fastapi_14479",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:fastapi_14479:1"
+  },
+  {
+    "task_id": "fastapi_14458",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:fastapi_14458:1"
+  },
+  {
+    "task_id": "fastapi_14448",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:fastapi_14448:1"
+  },
+  {
+    "task_id": "fastapi_13207",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:fastapi_13207:1"
+  },
+  {
+    "task_id": "fastapi_14301",
+    "rollout": 7,
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError": 0,
+    "total_tools": 24,
+    "patch_sha256": "e950f4b1dd1da3e36738eaeb79111955d41947ee76119ee185246fc518a59ccb",
+    "revoked": false,
+    "accepted": true,
+    "submit_patch_present": true,
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:fastapi_14301:1"
+  },
+  {
+    "task_id": "fastapi_14186",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:fastapi_14186:1"
+  },
+  {
+    "task_id": "rich_3953",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:rich_3953:1"
+  },
+  {
+    "task_id": "rich_3930",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:rich_3930:1"
+  },
+  {
+    "task_id": "rich_3676",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:rich_3676:1"
+  },
+  {
+    "task_id": "rich_3064",
+    "rollout": 7,
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved",
+    "attempt_id": "candidate_exp_G001_pass8_k07_c05_20261129T234458Z_aa176ff6:rich_3064:1"
+  }
+]

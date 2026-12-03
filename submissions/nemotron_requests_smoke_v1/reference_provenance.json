@@ -1,0 +1,6 @@
+{
+  "task_id": "requests_7205",
+  "reference_patch_sha256": "76845b68f91fdf595119d2116c081eefc83199aa78587f9d650b00bd9774b0b8",
+  "gold_exposed": true,
+  "private_tests_supplied": false
+}

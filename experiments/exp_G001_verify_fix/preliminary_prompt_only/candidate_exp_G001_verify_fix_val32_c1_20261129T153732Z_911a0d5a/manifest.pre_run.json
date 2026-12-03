@@ -1,0 +1,207 @@
+{
+  "experiment_id": "candidate_exp_G001_verify_fix_val32_c1_20261129T153732Z_911a0d5a",
+  "created_utc": "2026-11-29T15:37:33Z",
+  "candidate_label": "exp_G001_verify_fix_val32_c1",
+  "code_snapshot_sha256": {
+    "local_verify/run_agent.py": "ea6d3eac86adf89c4bdb7f2d106a34e070008efc4b73a6ca4ab9a23fd994d00b",
+    "gemma4-swe/scripts/run_provenanced_panel.py": "cf8ee89c4ccdc564cbe3c56707e56f8dbe6c91f8553650a9638b66bac5f5c57f",
+    "gemma4-swe/scripts/finalize_panel_provenance.py": "b5ab4939a7549d7040391ef7836646b870ddb0c95c69e495167a26a502787f1d",
+    ".venv/lib/python3.12/site-packages/swegemma/evaluate.py": "96a46f49267ffcf861f7f90b98efbe828d03f27553ceefce745819028589de1e",
+    ".venv/lib/python3.12/site-packages/swegemma/harness/verification.py": "45b02aaa33d634c3b386ee68418cc32a9010c3507b488b8175bb9aed788bc787",
+    ".venv/lib/python3.12/site-packages/swegemma/results.py": "4705de95a05ae5f01f743cbb97046fb0f47f1407f4cd1db249489b2253a7f72f",
+    "local_verify/tool_policy_stall_checkpoint.py": "d266b1b9651e360b9f0323f57c3c57ce82eb610a7ca4ab801f9188e22d2742de",
+    "local_verify/tool_policy_read_range_recovery.py": "4ffbe1d5b3642841081d576d52aa5fe13017cc95cbdc0b61f555ada36ab90c03",
+    "local_verify/tool_policy_edit_schema.py": "96c75027775d5db85690a4437f1577f1c2bdc62ed4791f81e9654fe0a7adbf9f",
+    "local_verify/tool_policy_python_syntax.py": "c76b38efd174146dd4f598d94011d5dd6b3402e115abd0fed9534c76154cd9e3",
+    "local_verify/tool_policy_read_range_normalizer.py": "ade20e357ae6c3691eafeb015259416166c54073528e384333b1512f5131c9d0",
+    "local_verify/tool_policy_nudge.py": "5d18731c6f2843b0d045865fac81a73715d0db3296ca49609e8de67c1329e5d2",
+    "local_verify/tool_policy_empty_streak.py": "3b806e02fadd585c43564bb1536fb6ce08b0a86b705d6d1d47ca61476cddfe35",
+    "local_verify/tool_policy_guard.py": "ed37462e763e82fb15eadf1b491532520e68fc2f0be9dcd680f1e005bf72e87a",
+    "local_verify/tool_policy_empty_search_guard.py": "72b4500dd992d20a730ab241a738f2e77432c9b0db6bdf6f30ee22d4eefa99b8",
+    "local_verify/tool_policy_file_outline.py": "2682f14bbf790fe74877e0e8256c4a4c8936dea275195f9e7153cb60c8691e54",
+    "local_verify/tool_policy_semantic_rescue.py": "461b6693ba2bb598cf057362896a23a1f1056b13df1dbe95aadf8a8809aeb583",
+    "local_verify/tool_policy_compact.py": "02528bc912b641e5cc8a3447050b34bf07e62875b69e99f188e61ea689cd63a2",
+    "local_verify/tool_policy_post_edit_checkpoint.py": "bbcd65ed171d024f3468c7c0304164aed70a6414a008c3c6859368a4c9d3ff0e"
+  },
+  "purpose": "targeted DEVELOPMENT scaffold/tool-policy comparison",
+  "base_model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "checkpoint_sha256": "19d89d2a4b3e401a3eae75ec08ab112810421a036c91d8c8226b686be7fe0c5d",
+  "base_model_identity": {
+    "path": "models/gemma-4-E4B-it-qat-w4a16-ct",
+    "config_sha256": "7f0cd2d17bdb0d5adc6db8e7168bb9a9aa68a6c4ad879d80ecf83e6819c893d3",
+    "weights_sha256": "19d89d2a4b3e401a3eae75ec08ab112810421a036c91d8c8226b686be7fe0c5d",
+    "generation_config_sha256": "70110aa886fa7ee25ce47346d102dd29ca5f967500490b4362fc72068e1db70a"
+  },
+  "adapter_path": null,
+  "adapter_sha256": null,
+  "adapter_config_sha256": null,
+  "prompt_sha256": "ecb7eddca43e81b89101b2e44d5e742b9f08d8dbc8dd8db8655842b0ff9e27cc",
+  "agent_config_sha256": "7c71cd2bcc6cd98aa6453d8b9c4feb2c6ed564fd7c1947389f0a7335ffa16659",
+  "sampling_config_sha256": "64b2d9290428e499a62114b1747a346624830be5b693041ff52022a4abcfefcb",
+  "evaluation_config_sha256": "7c7737e9fac103eb1eafebe6a1f6b76b2d9fd66749cd94691a78bf1fe309f1de",
+  "submission_dir": "submissions/exp_G001_verify_fix",
+  "submission_configuration_files": {
+    "agent.yaml": "7c71cd2bcc6cd98aa6453d8b9c4feb2c6ed564fd7c1947389f0a7335ffa16659",
+    "configs/sampling.yaml": "64b2d9290428e499a62114b1747a346624830be5b693041ff52022a4abcfefcb",
+    "configs/sampling_escalation.yaml": "d4a1433c41283712b772cd061464f8515d13cf3394db3201d46d22f44fae2493",
+    "eval_config.yaml": "7c7737e9fac103eb1eafebe6a1f6b76b2d9fd66749cd94691a78bf1fe309f1de",
+    "prompts/baseline_solver.md": "cf7ad22d67e1f3d4662bd8c13d07a635674a095a1adae0bac3629ed6fcccf161",
+    "prompts/escalation_solver.md": "b3fb91087fff9aaa2709df88a1c05161cb5dc8c11e7b6af9ce8e863b49293151",
+    "prompts/system.md": "ecb7eddca43e81b89101b2e44d5e742b9f08d8dbc8dd8db8655842b0ff9e27cc",
+    "skills/verify-workspace/SKILL.md": "8fe9a52cec856062b062fd6f94b1b725acdbdad371ebcc23ccf9dd627cbc9227",
+    "skills/verify-workspace/scripts/pre_submit.py": "461eced47529d5f78f776817212b32b2d3003e318e8eca37c8b79799045ec934",
+    "sub_agents/baseline_solver.yaml": "baed32d5b403289d95617bac7f6f31ba9c652358e2ad343131d54ccf10389e77",
+    "sub_agents/fresh_escalation_solver.yaml": "dad89d4b2e06d6baa490028c0178571075527cc18233f2dbdff6a181e0d09657"
+  },
+  "runner_sha256": "ea6d3eac86adf89c4bdb7f2d106a34e070008efc4b73a6ca4ab9a23fd994d00b",
+  "evaluator_source_sha256": "96a46f49267ffcf861f7f90b98efbe828d03f27553ceefce745819028589de1e",
+  "evaluator_verification_source_sha256": "45b02aaa33d634c3b386ee68418cc32a9010c3507b488b8175bb9aed788bc787",
+  "evaluator_workspace_import_guard": true,
+  "evaluator_results_source_sha256": "4705de95a05ae5f01f743cbb97046fb0f47f1407f4cd1db249489b2253a7f72f",
+  "task_file_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+  "git": {
+    "commit": "9af7d654289202c95dd83415268fdfeed3751ce2",
+    "dirty": true,
+    "status_sha256": "2c23f11608d21ef205321cd33e2efda70ca3dfe9d8b680905f389c1528345cc6"
+  },
+  "environment": {
+    "python": "3.12.3 (main, Aug 31 2026, 10:18:26) [GCC 13.3.0]",
+    "platform": "Linux-7.0.0-1025-nvidia-aarch64-with-glibc2.39",
+    "vllm_image_id": "sha256:d13ae7abc9fc71a57393660827f9aadf9f4025b258e4f5729c4a46e3a50c5666",
+    "evaluator_sandbox_image_id": "sha256:963ff66f99eea93f29353be6d5b32b6eece539bec4f9c1397f76c864a145c7b2",
+    "python_environment_freeze_sha256": "4f681b480f5107a96c881f90f59ce1fc9cd39ce5d32a27c071001b48d045427b",
+    "vllm_host_config_sha256": "295d9cbdd29a7e49a01ea1ba6ec612932d31f562a9581728f9271845eaa33074",
+    "vllm_environment_sha256": "60daccf0ff9b2784c5ccbad02f5b3253df31f940ddf1e8cf57f1ae2da6486133",
+    "model_api_port": 8010,
+    "container_command": [
+      "serve",
+      "/model",
+      "--served-model-name",
+      "gemma-4-e4b-it-qat-w4a16-ct",
+      "--host",
+      "0.0.0.0",
+      "--port",
+      "8000",
+      "--gpu-memory-utilization",
+      "0.45",
+      "--max-model-len",
+      "32768",
+      "--dtype",
+      "bfloat16",
+      "--tensor-parallel-size",
+      "1",
+      "--enable-auto-tool-choice",
+      "--tool-call-parser",
+      "gemma4",
+      "--reasoning-parser",
+      "gemma4",
+      "--enable-lora",
+      "--lora-modules",
+      "exp_SB_003_cat_r32=/adapters/cat",
+      "e4b_onpolicy_v2=/adapters/v2",
+      "exp_G001_e4b_sft82=/adapters/g001",
+      "--max-lora-rank",
+      "128"
+    ],
+    "container_image": "sha256:d13ae7abc9fc71a57393660827f9aadf9f4025b258e4f5729c4a46e3a50c5666"
+  },
+  "sampling": {
+    "temperature": 0.1,
+    "top_p": 0.95,
+    "thinking_budget": 0,
+    "include_thoughts": false,
+    "seed": "UNKNOWN (vLLM command omits explicit seed; recorded default in historical logs is 0)"
+  },
+  "tool_schema": [],
+  "timeout": {
+    "task_minutes": 4.5,
+    "command_seconds": 120,
+    "max_tool_calls": 60,
+    "max_turns": 100
+  },
+  "context_compaction": {
+    "compaction_interval": 15,
+    "overlap_size": 2,
+    "token_threshold": 14336,
+    "event_retention_size": 5
+  },
+  "task_ids": [
+    "fastapi_13713",
+    "fastapi_14297",
+    "fastapi_14419",
+    "fastapi_14487",
+    "fastapi_14962",
+    "fastapi_15800",
+    "rich_3061",
+    "rich_3468",
+    "rich_3535",
+    "rich_3934",
+    "rich_4077"
+  ],
+  "split": "DEVELOPMENT",
+  "selection_gold_informed": false,
+  "selection_basis": "same_G001_val32_panel_verification_fix",
+  "task_type_routing": null,
+  "locator_hints": null,
+  "tool_policy_guard": null,
+  "selection_outcome_informed": true,
+  "task_snapshots": {
+    "fastapi_13713": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_13713.tgz",
+      "sha256": "12518dc0f275c8a41025dc27af43ff7981a44cc118f8f9fadb8b920af8064bad",
+      "size": 211447276
+    },
+    "fastapi_14297": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_14297.tgz",
+      "sha256": "faf251417cee0c2119c8dcaed978ca394abd35bd6c719ca9be175ed49688a595",
+      "size": 227517412
+    },
+    "fastapi_14419": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_14419.tgz",
+      "sha256": "a406f6a3b53a9dee9306b3cf21a8f0cd75b105946f2ac48a7f45cbae5f82cbb5",
+      "size": 225512591
+    },
+    "fastapi_14487": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_14487.tgz",
+      "sha256": "722bb1695638689fd562f3a82c3ff883110e8df6f222c2000ba854d12abaa538",
+      "size": 230764426
+    },
+    "fastapi_14962": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_14962.tgz",
+      "sha256": "b6d6572e9eba6e2696fbd34ec182a6f62760bdb03de4813446d6569b4e6495bb",
+      "size": 270901588
+    },
+    "fastapi_15800": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_15800.tgz",
+      "sha256": "39db9ef995f8066b5f3cc70a7d8c54325e7bdc4faa9599e76099b533a4e034c0",
+      "size": 334879209
+    },
+    "rich_3061": {
+      "path": "gemma-4-developer-agent/snapshots/rich_3061.tgz",
+      "sha256": "f32c9ed11538db2bf049314ff7c8f08c01ca23006bbd994c25ad72c2815fe905",
+      "size": 90568092
+    },
+    "rich_3468": {
+      "path": "gemma-4-developer-agent/snapshots/rich_3468.tgz",
+      "sha256": "d3463cbf7de5e600c583b7ae4c4e9b69f6a53427e7657b1786503ab329804cd1",
+      "size": 92821190
+    },
+    "rich_3535": {
+      "path": "gemma-4-developer-agent/snapshots/rich_3535.tgz",
+      "sha256": "56a32aaa56ec7e81487f096ed90716dcc3ddb0ef5b6d0563e643b4ffccbc9dce",
+      "size": 94267814
+    },
+    "rich_3934": {
+      "path": "gemma-4-developer-agent/snapshots/rich_3934.tgz",
+      "sha256": "88616c074a9b3a3063977ac18b09a5bdb2e5d309409f95d56a2e0d8d3ded6cd6",
+      "size": 95882565
+    },
+    "rich_4077": {
+      "path": "gemma-4-developer-agent/snapshots/rich_4077.tgz",
+      "sha256": "96aab6cf7a51b313a5e203b27c7bc4c557b044eaa65f0120fe0c27357fa6ed4f",
+      "size": 97076310
+    }
+  },
+  "evaluator": "gemma-4-developer-agent/swegemma.Evaluator; evaluator source hash recorded above",
+  "pre_run": true
+}

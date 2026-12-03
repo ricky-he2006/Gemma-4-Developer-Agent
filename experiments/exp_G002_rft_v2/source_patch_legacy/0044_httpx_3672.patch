@@ -1,0 +1,100 @@
+diff --git a/src/ahttpx/_parsers.py b/src/ahttpx/_parsers.py
+index 8a52a56..ac89bdc 100644
+--- a/src/ahttpx/_parsers.py
++++ b/src/ahttpx/_parsers.py
+@@ -375,7 +375,7 @@ class HTTPParser:
+             self.recv_state = State.DONE
+         return body
+ 
+-    async def complete(self):
++    async def reset(self):
+         is_fully_complete = self.send_state == State.DONE and self.recv_state == State.DONE
+         is_keepalive = self.send_keep_alive and self.recv_keep_alive
+ 
+@@ -398,6 +398,14 @@ class HTTPParser:
+         self.recv_keep_alive = True
+         self.processing_1xx = False
+ 
++    @property
++    def keep_alive(self) -> bool:
++        return self.send_keep_alive and self.recv_keep_alive
++
++    # Backward compatibility alias
++    async def complete(self):
++        await self.reset()
++
+     async def close(self):
+         if self.send_state != State.CLOSED:
+             self.send_state = State.CLOSED
+diff --git a/src/ahttpx/_server.py b/src/ahttpx/_server.py
+index a9103cc..dfcceb4 100644
+--- a/src/ahttpx/_server.py
++++ b/src/ahttpx/_server.py
+@@ -89,7 +89,7 @@ class HTTPConnection:
+ 
+     # Start it all over again...
+     async def _complete(self):
+-        await self._parser.complete
++        await self._parser.reset()
+         self._idle_expiry = time.monotonic() + self._keepalive_duration
+ 
+ 
+@@ -123,4 +123,7 @@ async def serve_http(endpoint):
+ 
+ async def run(app):
+     async with await serve_http(app) as server:
+-        server.wait()
++        try:
++            await server.wait()
++        except KeyboardInterrupt:
++            pass
+diff --git a/src/httpx/_parsers.py b/src/httpx/_parsers.py
+index 830fccd..65da98f 100644
+--- a/src/httpx/_parsers.py
++++ b/src/httpx/_parsers.py
+@@ -375,7 +375,7 @@ class HTTPParser:
+             self.recv_state = State.DONE
+         return body
+ 
+-    def complete(self):
++    def reset(self):
+         is_fully_complete = self.send_state == State.DONE and self.recv_state == State.DONE
+         is_keepalive = self.send_keep_alive and self.recv_keep_alive
+ 
+@@ -398,6 +398,14 @@ class HTTPParser:
+         self.recv_keep_alive = True
+         self.processing_1xx = False
+ 
++    @property
++    def keep_alive(self) -> bool:
++        return self.send_keep_alive and self.recv_keep_alive
++
++    # Backward compatibility alias
++    def complete(self):
++        self.reset()
++
+     def close(self):
+         if self.send_state != State.CLOSED:
+             self.send_state = State.CLOSED
+diff --git a/src/httpx/_server.py b/src/httpx/_server.py
+index 95226d9..06408f6 100644
+--- a/src/httpx/_server.py
++++ b/src/httpx/_server.py
+@@ -89,7 +89,7 @@ class HTTPConnection:
+ 
+     # Start it all over again...
+     def _complete(self):
+-        self._parser.complete
++        self._parser.reset()
+         self._idle_expiry = time.monotonic() + self._keepalive_duration
+ 
+ 
+@@ -123,4 +123,7 @@ def serve_http(endpoint):
+ 
+ def run(app):
+     with serve_http(app) as server:
+-        server.wait()
++        try:
++            server.wait()
++        except KeyboardInterrupt:
++            pass

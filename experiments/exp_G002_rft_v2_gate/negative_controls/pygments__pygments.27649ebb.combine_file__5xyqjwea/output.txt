@@ -1,0 +1,281 @@
+STDOUT:
+........................................................................ [  2%]
+........................................................................ [  4%]
+........................................................................ [  7%]
+........................................................................ [  9%]
+........................................................................ [ 11%]
+........................................................................ [ 14%]
+........................................................................ [ 16%]
+........................................................................ [ 18%]
+........................................................................ [ 21%]
+........................................................................ [ 23%]
+........................................................................ [ 25%]
+........................................................................ [ 28%]
+........................................................................ [ 30%]
+........................................................................ [ 32%]
+........................................................................ [ 35%]
+........................................................................ [ 37%]
+........................................................................ [ 39%]
+........................................................................ [ 42%]
+........................................................................ [ 44%]
+........................................................................ [ 46%]
+........................................................................ [ 49%]
+........................................................................ [ 51%]
+.......................F................................................ [ 53%]
+........................................................................ [ 56%]
+........................................................................ [ 58%]
+........................................................................ [ 60%]
+........................................................................ [ 63%]
+........................................................................ [ 65%]
+........................................................................ [ 67%]
+........................................................................ [ 70%]
+........................................................................ [ 72%]
+........................................................................ [ 74%]
+.......................................................ss...ss.......... [ 77%]
+..ss...ss....................sFFssFFFF.FF....FFF........................ [ 79%]
+........................................................................ [ 81%]
+........................................................................ [ 84%]
+............................................................ssss........ [ 86%]
+........................................................................ [ 88%]
+........................................................................ [ 91%]
+........................................................................ [ 93%]
+........................................................................ [ 95%]
+........................................................................ [ 98%]
+.........................................................FF              [100%]
+=================================== FAILURES ===================================
+_______________________ test_random_input[RawTokenLexer] _______________________
+
+cls = <class 'pygments.lexers.special.RawTokenLexer'>
+
+    @pytest.mark.parametrize("cls", lexers._iter_lexerclasses(plugins=False))
+    def test_random_input(cls):
+        inst = cls()
+        try:
+            tokens = list(inst.get_tokens(test_content))
+        except KeyboardInterrupt:
+            raise KeyboardInterrupt(
+                f'interrupted {cls.__name__}.get_tokens(): test_content={test_content!r}')
+        txt = ""
+        for token in tokens:
+            assert isinstance(token, tuple)
+            assert isinstance(token[0], _TokenType)
+            assert isinstance(token[1], str)
+            txt += token[1]
+>       assert txt == test_content, f"{cls.name} lexer roundtrip failed: {test_content!r} != {txt!r}"
+E       AssertionError: Raw token data lexer roundtrip failed: '0z\'M_{f*]>o3MOC<K-(V(bu/*kNN4rk_lJ=Zi_ogvf8|aL;P<2c\x7fGWBc_ak88d1fny#e+`&wP/U[0W-U7I+Y^]5;JCE[!a1#WG>Bhd:\'@qu"UaVD\'`h{Qy.7;TMMlsQ$F78tip-\x7fKw\x7f,2XYF$zTL@s%7r,Z|v29pB^jVO3rMF{*x\\2)sA.s~iuyv5pL63:wQ|n4_u}\'xCV=v"?$HWDJ\'#m%e,1)~t*b#?>mmi>6]{]:rtYC6t0ZqIBk1&:4uV%@%jePBA+Tqvezi|S,DwGJ=YG9!.,4y[h2o#\x7fq}<`$!K^j80!Hjxf)-$SOg<[9"[sG.UQANmZ/Fa"lX}bTnX}H)+I1od@=(lL(P6.KWXSX~HTnH\\Y\\"mh{@pRhD9C\\5??zUbQN9j/]<DRF:El)z+}o=SZb%wcfI?rc5Rk^/xc0;SN^J~>O;qn\x7fLE`&&xd3g5(AEg4~yePR*!g\\7ORtE3d`|-KA6&Ip\n' != '0z\'M_{f*]>o3MOC<K-(V(bu/*kNN4rk_lJ=Zi_ogvf8|aL;P<2c\x7fGWBc_ak88d1fny#e+`&wP/U[0W-U7I+Y^]5;JCE[!a1#WG>Bhd:\'@qu"UaVD\'`h{Qy.7;TMMlsQ$F78tip-\x7fKw\x7f,2XYF$zTL@s%7r,Z|v29pB^jVO3rMF{*x\\2)sA.s~iuyv5pL63:wQ|n4_u}\'xCV=v"?$HWDJ\'#m%e,1)~t*b#?>mmi>6]{]:rtYC6t0ZqIBk1&:4uV%@%jePBA+Tqvezi|S,DwGJ=YG9!.,4y[h2o#\x7fq}<`$!K^j80!Hjxf)-$SOg<[9"[sG.UQANmZ/Fa"lX}bTnX}H)+I1od@=(lL(P6.KWXSX~HTnH\\Y\\"mh{@pRhD9C\\5??zUbQN9j/]<DRF:El)z+}o=SZb%wcfI?rc5Rk^/xc0;SN^J~>O;qn\x7fLE`&&xd3g5(AEg4~yePR*!g\\7ORtE3d`|-KA6&Ip\n0z\'M_{f*]>o3MOC<K-(V(bu/*kNN4rk_lJ=Zi_ogvf8|aL;P<2c\x7fGWBc_ak88d1fny#e+`&wP/U[0W-U7I+Y^]5;JCE[!a1#WG>Bhd:\'@qu"UaVD\'`h{Qy.7;TMMlsQ$F78tip-\x7fKw\x7f,2XYF$zTL@s%7r,Z|v29pB^jVO3rMF{*x\\2)sA.s~iuyv5pL63:wQ|n4_u}\'xCV=v"?$HWDJ\'#m%e,1)~t*b#?>mmi>6]{]:rtYC6t0ZqIBk1&:4uV%@%jePBA+Tqvezi|S,DwGJ=YG9!.,4y[h2o#\x7fq}<`$!K^j80!Hjxf)-$SOg<[9"[sG.UQANmZ/Fa"lX}bTnX}H)+I1od@=(lL(P6.KWXSX~HTnH\\Y\\"mh{@pRhD9C\\5??zUbQN9j/]<DRF:El)z+}o=SZb%wcfI?rc5Rk^/xc0;SN^J~>O;qn\x7fLE`&&xd3g5(AEg4~yePR*!g\\7ORtE3d`|-KA6&Ip\n'
+E       assert "0z'M_{f*]>o3...3d`|-KA6&Ip\n" == "0z'M_{f*]>o3...3d`|-KA6&Ip\n"
+E         
+E         Skipping 465 identical leading characters in diff, use -v to show
+E           d`|-KA6&Ip
+E         + 0z'M_{f*]>o3MOC<K-(V(bu/*kNN4rk_lJ=Zi_ogvf8|aL;P<2cGWBc_ak88d1fny#e+`&wP/U[0W-U7I+Y^]5;JCE[!a1#WG>Bhd:'@qu"UaVD'`h{Qy.7;TMMlsQ$F78tip-Kw,2XYF$zTL@s%7r,Z|v29pB^jVO3rMF{*x\2)sA.s~iuyv5pL63:wQ|n4_u}'xCV=v"?$HWDJ'#m%e,1)~t*b#?>mmi>6]{]:rtYC6t0ZqIBk1&:4uV%@%jePBA+Tqvezi|S,DwGJ=YG9!.,4y[h2o#q}<`$!K^j80!Hjxf)-$SOg<[9"[sG.UQANmZ/Fa"lX}bTnX}H)+I1od@=(lL(P6.KWXSX~HTnH\Y\"mh{@pRhD9C\5??zUbQN9j/]<DRF:El)z+}o=SZb%wcfI?rc5Rk^/xc0;SN^J~>O;qnLE`&&xd3g5(AEg4~yePR*!g\7ORtE3d`|-KA6&Ip
+
+tests/test_basic_api.py:135: AssertionError
+__________________________ test_guess_lexer_brainfuck __________________________
+
+    def test_guess_lexer_brainfuck():
+        lx = guess_lexer('>>[-]<<[->>+<<]')
+>       assert lx.__class__.__name__ == 'BrainfuckLexer'
+E       AssertionError: assert 'TextLexer' == 'BrainfuckLexer'
+E         
+E         - BrainfuckLexer
+E         + TextLexer
+
+tests/test_guess.py:37: AssertionError
+_________________________ test_guess_lexer_singularity _________________________
+
+    def test_guess_lexer_singularity():
+        lx = guess_lexer(get_input('singularity', 'Singularity'))
+>       assert lx.__class__.__name__ == 'SingularityLexer'
+E       AssertionError: assert 'TextLexer' == 'SingularityLexer'
+E         
+E         - SingularityLexer
+E         + TextLexer
+
+tests/test_guess.py:42: AssertionError
+____________________________ test_guess_lexer_forth ____________________________
+
+    def test_guess_lexer_forth():
+        lx = guess_lexer(get_input('forth', 'demo.frt'))
+>       assert lx.__class__.__name__ == 'ForthLexer'
+E       AssertionError: assert 'TextLexer' == 'ForthLexer'
+E         
+E         - ForthLexer
+E         + TextLexer
+
+tests/test_guess.py:59: AssertionError
+___________________________ test_guess_lexer_modula2 ___________________________
+
+    def test_guess_lexer_modula2():
+        lx = guess_lexer(get_input('modula2', 'modula2_test_cases.def'))
+>       assert lx.__class__.__name__ == 'Modula2Lexer'
+E       AssertionError: assert 'TextLexer' == 'Modula2Lexer'
+E         
+E         - Modula2Lexer
+E         + TextLexer
+
+tests/test_guess.py:64: AssertionError
+___________________________ test_guess_lexer_unicon ____________________________
+
+    def test_guess_lexer_unicon():
+        lx = guess_lexer(get_input('unicon', 'example.icn'))
+>       assert lx.__class__.__name__ == 'UcodeLexer'
+E       AssertionError: assert 'TextLexer' == 'UcodeLexer'
+E         
+E         - UcodeLexer
+E         + TextLexer
+
+tests/test_guess.py:69: AssertionError
+____________________________ test_guess_lexer_ezhil ____________________________
+
+    def test_guess_lexer_ezhil():
+        lx = guess_lexer(get_input('ezhil', 'ezhil_primefactors.n'))
+>       assert lx.__class__.__name__ == 'EzhilLexer'
+E       AssertionError: assert 'TextLexer' == 'EzhilLexer'
+E         
+E         - EzhilLexer
+E         + TextLexer
+
+tests/test_guess.py:74: AssertionError
+_____________________________ test_guess_lexer_gap _____________________________
+
+    def test_guess_lexer_gap():
+        lx = guess_lexer(get_input('gap', 'example.gd'))
+>       assert lx.__class__.__name__ == 'GAPLexer'
+E       AssertionError: assert 'TextLexer' == 'GAPLexer'
+E         
+E         - GAPLexer
+E         + TextLexer
+
+tests/test_guess.py:84: AssertionError
+_________________________ test_guess_lexer_easytrieve __________________________
+
+    def test_guess_lexer_easytrieve():
+        lx = guess_lexer(get_input('easytrieve', 'example.ezt'))
+>       assert lx.__class__.__name__ == 'EasytrieveLexer'
+E       AssertionError: assert 'TextLexer' == 'EasytrieveLexer'
+E         
+E         - EasytrieveLexer
+E         + TextLexer
+
+tests/test_guess.py:91: AssertionError
+______________________ test_guess_cmake_lexer_from_header ______________________
+
+    def test_guess_cmake_lexer_from_header():
+        headers = [
+            "CMAKE_MINIMUM_REQUIRED(VERSION 2.6 FATAL_ERROR)",
+            "cmake_minimum_required(version 3.13)  # CMake version check",
+            " CMAKE_MINIMUM_REQUIRED\t( VERSION 2.6 FATAL_ERROR ) ",
+        ]
+        for header in headers:
+            code = '\n'.join([
+                header,
+                'project(example)',
+                'set(CMAKE_CXX_STANDARD 14)',
+                'set(SOURCE_FILES main.cpp)',
+                'add_executable(example ${SOURCE_FILES})',
+            ])
+            lexer = guess_lexer(code)
+>           assert lexer.__class__.__name__ == 'CMakeLexer', \
+                f"header must be detected as CMake: {header!r}"
+E           AssertionError: header must be detected as CMake: 'CMAKE_MINIMUM_REQUIRED(VERSION 2.6 FATAL_ERROR)'
+E           assert 'TextLexer' == 'CMakeLexer'
+E             
+E             - CMakeLexer
+E             + TextLexer
+
+tests/test_guess.py:155: AssertionError
+______________________________ test_guess_c_lexer ______________________________
+
+    def test_guess_c_lexer():
+        code = '''
+        #include <stdio.h>
+        #include <stdlib.h>
+    
+        int main(void);
+    
+        int main(void) {
+            uint8_t x = 42;
+            uint8_t y = x + 1;
+    
+            /* exit 1 for success! */
+            return 1;
+        }
+        '''
+        lexer = guess_lexer(code)
+>       assert lexer.__class__.__name__ == 'CLexer'
+E       AssertionError: assert 'TextLexer' == 'CLexer'
+E         
+E         - CLexer
+E         + TextLexer
+
+tests/test_guess.py:175: AssertionError
+___________________________ test_guess_carbon_lexer ____________________________
+
+    def test_guess_carbon_lexer():
+        code = '''
+        package Sorting api;
+    
+        abstract class C {
+          var a: i32;
+        }
+    
+        base class B {
+          var value_b: i32;
+        }
+    
+        impl JustX as X {}
+        '''
+        lexer = guess_lexer(code)
+>       assert lexer.__class__.__name__ == 'CarbonLexer'
+E       AssertionError: assert 'TextLexer' == 'CarbonLexer'
+E         
+E         - CarbonLexer
+E         + TextLexer
+
+tests/test_guess.py:192: AssertionError
+________________________________ test_raw_token ________________________________
+
+    def test_raw_token():
+        code = "2 + α"
+        raw = highlight(code, PythonLexer(), RawTokenFormatter())
+        html = highlight(code, PythonLexer(), HtmlFormatter())
+    
+>       assert highlight(raw, RawTokenLexer(), RawTokenFormatter()) == raw
+E       assert b'Token.Error...ce\t\'\\n\'\n' == b"Token.Liter...pace\t'\\n'\n"
+E         
+E         At index 6 diff: b'E' != b'L'
+E         Use -v to get more diff
+
+tests/test_raw_token.py:14: AssertionError
+____________________________ test_invalid_raw_token ____________________________
+
+    def test_invalid_raw_token():
+        # These should not throw exceptions.
+>       assert (
+            highlight("Tolkien", RawTokenLexer(), RawTokenFormatter())
+            == b"Token.Error\t'Tolkien\\n'\n"
+        )
+E       assert b"Token.Error...Tolkien\\n'\n" == b"Token.Error\t'Tolkien\\n'\n"
+E         
+E         At index 20 diff: b"'" != b'\\'
+E         Use -v to get more diff
+
+tests/test_raw_token.py:41: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_basic_api.py::test_random_input[RawTokenLexer] - AssertionE...
+FAILED tests/test_guess.py::test_guess_lexer_brainfuck - AssertionError: asse...
+FAILED tests/test_guess.py::test_guess_lexer_singularity - AssertionError: as...
+FAILED tests/test_guess.py::test_guess_lexer_forth - AssertionError: assert '...
+FAILED tests/test_guess.py::test_guess_lexer_modula2 - AssertionError: assert...
+FAILED tests/test_guess.py::test_guess_lexer_unicon - AssertionError: assert ...
+FAILED tests/test_guess.py::test_guess_lexer_ezhil - AssertionError: assert '...
+FAILED tests/test_guess.py::test_guess_lexer_gap - AssertionError: assert 'Te...
+FAILED tests/test_guess.py::test_guess_lexer_easytrieve - AssertionError: ass...
+FAILED tests/test_guess.py::test_guess_cmake_lexer_from_header - AssertionErr...
+FAILED tests/test_guess.py::test_guess_c_lexer - AssertionError: assert 'Text...
+FAILED tests/test_guess.py::test_guess_carbon_lexer - AssertionError: assert ...
+FAILED tests/test_raw_token.py::test_raw_token - assert b'Token.Error...ce\t\...
+FAILED tests/test_raw_token.py::test_invalid_raw_token - assert b"Token.Error...
+14 failed, 3054 passed, 15 skipped in 2.91s
+
+STDERR:

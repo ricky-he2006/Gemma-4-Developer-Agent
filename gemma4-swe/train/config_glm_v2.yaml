@@ -1,0 +1,19 @@
+# LoRA SFT on all verified GLM teacher solves (~30 train: independent+feedback).
+
+rank: 16
+alpha: 32
+dropout: 0.05
+target_modules: []
+
+lr: 1.0e-4
+epochs: 3
+batch: 1
+grad_accum: 8
+warmup_ratio: 0.05
+scheduler: cosine
+weight_decay: 0.0
+seed: 1337
+bf16: true
+grad_checkpointing: true
+attn: sdpa
+qat: true

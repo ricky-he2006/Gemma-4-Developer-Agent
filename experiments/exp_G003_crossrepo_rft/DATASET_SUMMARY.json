@@ -1,0 +1,19 @@
+{
+  "variant": "G003_crossrepo_rft",
+  "G00182": 82,
+  "pass8_short": 14,
+  "swe_short": 10,
+  "total_training_traces": 106,
+  "unique_training_tasks": 66,
+  "heldout_overlap": 0,
+  "ext16_overlap": 0,
+  "system_prompt_sha256": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f",
+  "attempts_pass8": 728,
+  "selected_new_traces": 24,
+  "dropped": {
+    "dup_G00182": 30,
+    "dup_Pass8": 3,
+    "skip_Pass8": 3
+  },
+  "super_teacher": false
+}

@@ -1,0 +1,30 @@
+# Localization sub-agent (Stage 1 of the E4B TTC pipeline).
+#
+# Fresh context (include_contents: none): sees only the issue (templated from
+# session.state) and its own instruction. Writes its shortlist to
+# session.state["ttc_localization"] via output_key, where the patcher
+# templates it in. Read-only + run_command; it never edits the workspace.
+
+name: localizer
+
+model: gemma-4-e4b-it-qat-w4a16-ct
+
+description: >
+  Localization stage. Call it exactly ONCE at the start of the task, with
+  request "go". It runs the deterministic locator and returns a LOCALIZATION
+  block: 1-2 target files with line ranges plus the target test_file.
+  It never edits the workspace and never runs tests.
+
+instruction: !include ../prompts/localizer.md
+
+include_contents: none
+
+output_key: ttc_localization
+
+tools:
+  - run_command
+  - read_file
+  - search_similar_code
+  - get_code_neighbors
+
+generate_content_config: !include ../configs/sampling_localizer.yaml

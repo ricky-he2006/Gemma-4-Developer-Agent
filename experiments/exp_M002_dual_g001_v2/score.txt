@@ -1,0 +1,2 @@
+exp_M002_dual_g001_v2: n=32 | resolved=2/32 (6.2%) | rf_all=20/32 (62.5%) | rf_fail=18/30 (60.0%) | non_empty=27/32 (84.4%) | avg_tools=23.2 | exit=2:3 | exit=124:2 | FileEditError:13 | timeout_300s:0
+  RESOLVED: ['fastapi_14463', 'rich_4077']

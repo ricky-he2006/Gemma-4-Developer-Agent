@@ -1,0 +1,17 @@
+# Per-task budgets — submission_2 aggressive policy.
+#
+# Public evidence: ~4.5 min per task outperforms both shorter and longer
+# scoring runs, and longer per-task budgets blow the GLOBAL 12-hour cap when
+# multiplied across ~120 tasks. This budget targets:
+#   easy task    1-2 min
+#   medium task  2-3 min
+#   hard task    4-4.5 min
+#   hopeless     best attempt submitted by ~4 min
+#
+# A timeout still yields the working-tree diff (harness fallback extraction),
+# so the ceiling is a risk cap, not a cliff.
+evaluation:
+  max_time_minutes: 4.5
+  max_tool_calls: 60
+  max_turns: 100
+  timeout_seconds: 120

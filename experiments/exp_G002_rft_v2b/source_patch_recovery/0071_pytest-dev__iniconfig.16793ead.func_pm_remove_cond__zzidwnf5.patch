@@ -1,0 +1,14 @@
+diff --git a/src/iniconfig/_parse.py b/src/iniconfig/_parse.py
+index 4f3550b..36d687e 100644
+--- a/src/iniconfig/_parse.py
++++ b/src/iniconfig/_parse.py
+@@ -50,6 +50,9 @@ def _parseline(path: str, line: str, lineno: int) -> tuple[str | None, str | Non
+         line = ""
+     else:
+         line = line.rstrip()
++    # blank line
++    if not line:
++        return None, None
+     # section
+     if line[0] == "[":
+         realline = line

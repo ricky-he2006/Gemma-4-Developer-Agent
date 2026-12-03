@@ -1,0 +1,17 @@
+diff --git a/pygments/formatters/other.py b/pygments/formatters/other.py
+index a72d671..df76a02 100644
+--- a/pygments/formatters/other.py
++++ b/pygments/formatters/other.py
+@@ -93,7 +93,11 @@ class RawTokenFormatter(Formatter):
+             compressor = bz2.BZ2Compressor(9)
+ 
+             def write(text):
+-                outfile.write(compressor.compress(text[::-1]))
++                outfile.write(compressor.compress(text))
++
++            def flush():
++                outfile.write(compressor.flush())
++                outfile.flush()
+ 
+             def flush():
+                 outfile.write(compressor.flush())

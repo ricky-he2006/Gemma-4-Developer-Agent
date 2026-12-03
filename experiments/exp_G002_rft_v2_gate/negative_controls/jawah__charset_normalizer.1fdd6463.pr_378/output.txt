@@ -1,0 +1,24 @@
+STDOUT:
+..........................F.                                             [100%]
+=================================== FAILURES ===================================
+________________________ test_doc_example_short_cp1251 _________________________
+
+    def test_doc_example_short_cp1251():
+        best_guess = from_bytes(
+            "Bсеки човек има право на образование.".encode("cp1251")
+        ).best()
+    
+>       assert best_guess.encoding == "cp1251"
+E       AssertionError: assert 'cp1257' == 'cp1251'
+E         
+E         - cp1251
+E         ?      ^
+E         + cp1257
+E         ?      ^
+
+tests/test_base_detection.py:153: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_base_detection.py::test_doc_example_short_cp1251 - Assertio...
+1 failed, 27 passed in 0.09s
+
+STDERR:

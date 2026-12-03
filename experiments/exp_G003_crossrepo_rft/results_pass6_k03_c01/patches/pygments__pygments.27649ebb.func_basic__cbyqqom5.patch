@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/modula2.py b/pygments/lexers/modula2.py
+index df0aceb..bc5cd9e 100644
+--- a/pygments/lexers/modula2.py
++++ b/pygments/lexers/modula2.py
+@@ -1496,7 +1496,7 @@ class Modula2Lexer(RegexLexer):
+                     token = Error
+                 if self.algol_publication_mode:
+                     if value == '#':
+-                        value = '='
++                        value = '≠'
+                     elif value == '<=':
+                         value = '>'
+                     elif value == '>=':

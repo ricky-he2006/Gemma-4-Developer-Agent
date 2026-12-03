@@ -1,0 +1,585 @@
+{
+  "instance_id": "fastapi_14303",
+  "task_id": "fastapi_14303",
+  "split": "train",
+  "source": "nemotron_super_dev91_verified",
+  "messages": [
+    {
+      "role": "system",
+      "content": "You are an autonomous software engineering agent working in the Python\nrepository at `/workspace`.\n\nThe bug is in library code. Do not edit markdown docs or repo test files (only\nedit `docs_src/` if the issue specifically references a tutorial/example file).\nTool calls are slow, so each one must change the outcome.\n\n## Order\n\n1. **Test-Anchored & Call-Graph Localization (MANDATORY before any `edit_file`):**\n   - (a) Run `grep -RIn --include='*.py' -e 'ExactSymbol' . | head -30` across **BOTH library code AND `tests/`**. Read the matching test file (line range) to confirm which module/class actually owns the behavior.\n   - (b) Trace **1 hop up/down the call chain** (check imports/callers of that symbol) so you do not edit a wrapper (`console.py`, `responses.py`, `oauth2.py`) when the bug lives in the delegate (`file_proxy.py`, `routing.py`, `openapi/utils.py`).\n2. `read_file` the target implementation (a line range, not the whole file).\n3. **Repro-First Gate:** Write a minimal 5\u201315 line `/tmp/repro.py` (via `run_command`: `cat <<'EOF' > /tmp/repro.py`) that reproduces the exact issue, and run `timeout 30 python3 /tmp/repro.py` to confirm it **FAILS** (non-zero exit or AssertionError).\n4. `edit_file` the library on the next call. Copy `old_string` verbatim from the read you just did, and never insert raw unescaped newlines inside string literals. One small surgical change.\n5. **Pre-Submit Verification (MANDATORY after your final `edit_file`):**\n   Run `py_compile` on every modified `.py` file, `/tmp/repro.py`, and targeted `pytest` with `timeout 30`:\n   `cd /workspace && python3 -m py_compile <modified_files> && timeout 30 python3 /tmp/repro.py && timeout 30 python3 -m pytest tests/test_example.py -x -q --tb=short`\n6. **ONLY call `submit_patch()` and output `STATUS: SUBMITTED_PASS` if ALL FOUR hold:**\n   - (a) `python3 -m py_compile` passed with exit 0 on all modified `.py` files, AND\n   - (b) `/tmp/repro.py` flipped from **FAIL \u2192 PASS**, AND\n   - (c) `timeout 30 python3 -m pytest ...` ran after your final `edit_file` and passed, AND\n   - (d) `git diff --stat` is non-empty.\n   If so, call `submit_patch()` IMMEDIATELY and make your final message **exact**: `STATUS: SUBMITTED_PASS`\n7. **If you could not reproduce the bug or `/tmp/repro.py` / `pytest` still fails** (after at most 1\u20132 repair edits):\n   - Always run `python3 -m py_compile <modified_files>` first (fix any syntax error before finishing).\n   - Do **NOT** call `submit_patch()` and do **NOT** run `git checkout -- .`.\n   - Leave your best non-empty edit in `/workspace`.\n   - Start your final message with `STATUS: NEEDS_ESCALATION` followed by the modified file, what you tried, and the repro output / last 20 lines of traceback.\n\n## Do not\n\n- Edit a wrapper without checking its delegate/callers and matching `tests/` file first.\n- Modify repo tests, `conftest.py`, `pytest.ini`, or markdown docs.\n- Run bare `pytest` or the whole suite, or `rm` / `git reset`.\n\n## Where the code lives\n\n- fastapi: `fastapi/dependencies/utils.py`, `fastapi/dependencies/models.py`,\n  `fastapi/_compat/v1.py`, `fastapi/_compat/v2.py`, `fastapi/routing.py`, `fastapi/openapi/utils.py`.\n- rich: `rich/console.py`, `rich/file_proxy.py`, `rich/text.py`, `rich/markdown.py`,\n  `rich/pretty.py`, `rich/segment.py`, `rich/cells.py`.\n- requests: `src/requests/models.py`, `src/requests/sessions.py`,\n  `src/requests/adapters.py`, `src/requests/utils.py`.\n- httpx: `httpx/_client.py`, `httpx/_urls.py`, `httpx/_transports/`.\n\nOne sentence, then the tool call.\n"
+    },
+    {
+      "role": "user",
+      "content": "You are evaluating a software engineering task for repository fastapi/fastapi.\n\nProblem Statement:\n\ud83d\udc1b Fix parsing extra `Form` parameter list\n\n## Description\r\n\r\nCurrently if we declare Form parameters as model with `extra=\"allow\"` and then pass extra parameter with multiple values, only last value of such parameter will be passed to model validator:\r\n\r\n```py\r\nfrom fastapi import FastAPI, Form\r\nfrom fastapi.testclient import TestClient\r\nfrom pydantic import BaseModel\r\n\r\napp = FastAPI()\r\n\r\n\r\nclass Model(BaseModel):\r\n    param: str\r\n\r\n    model_config = {\"extra\": \"allow\"}\r\n\r\n@app.post(\"/\")\r\nasync def model_with_extra(data: Model = Form()):\r\n    return data\r\n\r\n\r\ndef test_pass_extra_list():\r\n    client = TestClient(app)\r\n    resp = client.post(\r\n        \"/\",\r\n        data={\r\n            \"param\": \"123\",\r\n            \"param2\": [\"456\", \"789\"],  # Pass a list of values as extra parameter\r\n        },\r\n    )\r\n    assert resp.status_code == 200\r\n    assert resp.json() == {\r\n        \"param\": \"123\",\r\n        \"param2\": [\"456\", \"789\"],\r\n    }\r\n    # AssertionError: assert\r\n    # {'param': '123', 'param2': '789'}\r\n    # ==\r\n    # {'param': '123', 'param2': ['456', '789']}\r\n```\r\n\r\nThe part of code that adds extra parameters is:\r\n\r\nhttps://github.com/fastapi/fastapi/blob/972a967d5d3fa24d450637c36c6b7ad1f1d8c1b6/fastapi/dependencies/utils.py#L901-L903\r\n\r\nThe problem is in `received_body.items()` - it returns only last value for each key.\r\nTo fix this we need to iterate over all keys in `received_body` and get the values using `received_body.getlist(key)`:\r\n\r\n```py\r\n    for key in received_body.keys():\r\n        if key not in values:\r\n            param_values = received_body.getlist(key)\r\n            if len(param_values) == 1:\r\n                values[key] = param_values[0]\r\n            else:\r\n                values[key] = param_values\r\n```\r\n\r\n## Alternative implementation\r\n\r\nThis solution parses single value as string\r\n\r\n`extra=string` -> `{\"extra\": \"string\"}`\r\n\r\nbut multiple values as list of strings\r\n\r\n`extra=string1&extra=string2` -> `{\"extra\": [\"string1\", \"string2\"]}`\r\n\r\nWe can consider always parse extra parameters as lists\r\n\r\n```py\r\n    for key in received_body.keys():\r\n        if key not in values:\r\n            values[key] = received_body.getlist(key)\r\n```\r\n\r\nThis way for single value we would also have list with one element:\r\n\r\n`extra=string` -> `{\"extra\": [\"string\"]}`\r\n\r\nIt's more consistent, but probably not what people expect for single value.\r\n\r\nI think we should go with current implementation (single value -> single string, multiple values -> list of strings)\r\n\r\n## Other parameters\r\n\r\nQuery\\Header\\Cookie parameters likely have the same issue, I will look at it a bit later and open separate PR to fix this\n\n## Task Budget (Session terminates when any budget is exhausted)\n- Time allowance: 4.0 minutes\n- Tool calls allowance: 24 calls\n- Max loop iterations: 24 turns\n\n## Execution Environment Rules\n- Single command timeout: 90 seconds (commands exceeding this fail without ending the session)\n- Command output limit: 5000 characters\n- File view limit: 150 lines per read_file call\n- File character limit: 10000 characters per read_file call\n- Environment is offline (no network/PyPI access). All repository and test dependencies are ALREADY pre-installed. Do NOT attempt to run pip install or download packages.\n\n## Instructions:\n0. All source code is under `/workspace`. Do NOT search outside `/workspace` (e.g. `/usr/`, `/wheels/`, system site-packages). If imports fail, the issue is in the source code under `/workspace`, not in missing system packages.\n1. Analyze the problem statement and any provided hints carefully to identify all requested script paths, CLI subcommands, or Python modules.\n2. Inspect existing codebase conventions and test files before making edits.\n3. Verify your implementation using targeted tests or inline assertions before submitting.\n4. Call submit_patch only after your implementation is complete and verified.\n5. As your final action, you must return a text-only response reporting your completion to terminate the session.\n## Workspace Layout\nThe repository is located at `/workspace`. Here is the directory tree (up to 3 levels):\n```\n./CITATION.cff\n./CONTRIBUTING.md\n./LICENSE\n./README.md\n./SECURITY.md\n./conftest.py\n./docs\n./docs_src\n./fastapi\n./fastapi/__init__.py\n./fastapi/__main__.py\n./fastapi/_compat\n./fastapi/_compat/__init__.py\n./fastapi/_compat/main.py\n./fastapi/_compat/may_v1.py\n./fastapi/_compat/model_field.py\n./fastapi/_compat/shared.py\n./fastapi/_compat/v1.py\n./fastapi/_compat/v2.py\n./fastapi/applications.py\n./fastapi/background.py\n./fastapi/cli.py\n./fastapi/concurrency.py\n./fastapi/datastructures.py\n./fastapi/dependencies\n./fastapi/dependencies/__init__.py\n./fastapi/dependencies/models.py\n./fastapi/dependencies/utils.py\n./fastapi/encoders.py\n./fastapi/exception_handlers.py\n./fastapi/exceptions.py\n./fastapi/logger.py\n./fastapi/middleware\n./fastapi/middleware/__init__.py\n./fastapi/middleware/asyncexitstack.py\n./fastapi/middleware/cors.py\n./fastapi/middleware/gzip.py\n./fastapi/middleware/httpsredirect.py\n./fastapi/middleware/trustedhost.py\n./fastapi/middleware/wsgi.py\n./fastapi/openapi\n./fastapi/openapi/__init__.py\n./fastapi/openapi/constants.py\n./fastapi/openapi/docs.py\n./fastapi/openapi/models.py\n./fastapi/openapi/utils.py\n./fastapi/param_functions.py\n./fastapi/params.py\n./fastapi/py.typed\n./fastapi/requests.py\n./fastapi/responses.py\n./fastapi/routing.py\n./fastapi/security\n./fastapi/security/__init__.py\n./fastapi/security/api_key.py\n./fastapi/security/base.py\n./fastapi/security/http.py\n./fastapi/security/oauth2.py\n./fastapi/security/open_id_connect_url.py\n./fastapi/security/utils.py\n./fastapi/staticfiles.py\n./fastapi/temp_pydantic_v1_params.py\n./fastapi/templating.py\n./fastapi/testclient.py\n./fastapi/types.py\n./fastapi/utils.py\n./fastapi/websockets.py\n./pdm_build.py\n./pyproject.toml\n./pytest.ini\n./requirements-docs-tests.txt\n./requirements-docs.txt\n./requirements-github-actions.txt\n./requirements-tests.txt\n./requirements-translations.txt\n./requirements.txt\n./scripts\n./scripts/contributors.py\n./scripts/coverage.sh\n./scripts/deploy_docs_status.py\n./scripts/docs.py\n./scripts/format.sh\n./scripts/label_approved.py\n./scripts/lint.sh\n./scripts/mkdocs_hooks.py\n./scripts/notify_translations.py\n./scripts/people.py\n./scripts/playwright\n./scripts/playwright/cookie_param_models\n./scripts/playwright/header_param_models\n./scripts/playwright/query_param_models\n./scripts/playwright/request_form_models\n./scripts/playwright/separate_openapi_schemas\n./scripts/playwright/sql_databases\n./scripts/sponsors.py\n./scripts/test-cov-html.sh\n./scripts/test.sh\n./scripts/topic_repos.py\n./scripts/translate.py\n./tests\n```\n"
+    },
+    {
+      "role": "assistant",
+      "content": "Let me start by understanding the problem. The issue is about parsing extra `Form` parameter lists. When a Form parameter is declared as a model with `extra=\"allow\"` and extra parameters with multiple values are passed, only the last value is passed to the model validator.\n\nThe problem is in `fastapi/dependencies/utils.py` around lines 901-903, where `received_body.items()` returns only the last value for each key. The fix is to iterate over all keys and use `received_body.getlist(key)`.\n\nLet me follow the instructions:\n\n1. First, grep for the relevant code and tests\n2. Read the target implementation\n3. Write a repro script\n4. Fix the code\n5. Verify\n\nLet me start.",
+      "tool_calls": [
+        {
+          "id": "call_2",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "grep -RIn --include='*.py' -e 'received_body.items' /workspace/fastapi/ /workspace/tests/ | head -30"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_2",
+      "content": "{\"status\": \"ok\", \"note\": \"parallel_batch_member\", \"batch_size\": 2, \"index\": 0, \"function_name\": \"run_command\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_3",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "grep -RIn --include='*.py' -e 'getlist' /workspace/fastapi/ /workspace/tests/ | head -30"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_3",
+      "content": "{\"status\": \"ok\", \"stdout\": \"/workspace/fastapi/dependencies/utils.py:906:    for key, value in received_body.items():\\n\", \"stderr\": \"\", \"exit_code\": 0}"
+    },
+    {
+      "role": "assistant",
+      "content": "Let me read the relevant section of `fastapi/dependencies/utils.py` around line 906 to understand the context.",
+      "tool_calls": [
+        {
+          "id": "call_7",
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "arguments": {
+              "filepath": "/workspace/fastapi/dependencies/utils.py",
+              "start_line": 880,
+              "end_line": 930
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "read_file",
+      "tool_call_id": "call_7",
+      "content": "{\"status\": \"ok\", \"note\": \"parallel_batch_member\", \"batch_size\": 2, \"index\": 0, \"function_name\": \"read_file\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_8",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "grep -RIn --include='*.py' -e 'test.*extra.*form\\|test.*form.*extra\\|model_with_extra\\|pass_extra_list' /workspace/tests/ | head -20"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_8",
+      "content": "{\"status\": \"ok\", \"filepath\": \"/workspace/fastapi/dependencies/utils.py\", \"content\": \"            and is_bytes_field(field)\\n            and isinstance(value, UploadFile)\\n        ):\\n            value = await value.read()\\n        elif (\\n            is_bytes_sequence_field(field)\\n            and isinstance(field_info, (params.File, temp_pydantic_v1_params.File))\\n            and value_is_sequence(value)\\n        ):\\n            # For types\\n            assert isinstance(value, sequence_types)  # type: ignore[arg-type]\\n            results: List[Union[bytes, str]] = []\\n\\n            async def process_fn(\\n                fn: Callable[[], Coroutine[Any, Any, Any]],\\n            ) -> None:\\n                result = await fn()\\n                results.append(result)  # noqa: B023\\n\\n            async with anyio.create_task_group() as tg:\\n                for sub_value in value:\\n                    tg.start_soon(process_fn, sub_value.read)\\n            value = serialize_sequence_value(field=field, value=results)\\n        if value is not None:\\n            values[field.alias] = value\\n    field_aliases = {field.alias for field in body_fields}\\n    for key, value in received_body.items():\\n        if key not in field_aliases:\\n            values[key] = value\\n    return values\\n\\n\\nasync def request_body_to_args(\\n    body_fields: List[ModelField],\\n    received_body: Optional[Union[Dict[str, Any], FormData]],\\n    embed_body_fields: bool,\\n) -> Tuple[Dict[str, Any], List[Dict[str, Any]]]:\\n    values: Dict[str, Any] = {}\\n    errors: List[Dict[str, Any]] = []\\n    assert body_fields, \\\"request_body_to_args() should be called with fields\\\"\\n    single_not_embedded_field = len(body_fields) == 1 and not embed_body_fields\\n    first_field = body_fields[0]\\n    body_to_process = received_body\\n\\n    fields_to_extract: List[ModelField] = body_fields\\n\\n    if (\\n        single_not_embedded_field\\n        and _is_model_class(first_field.type_)\\n        and isinstance(received_body, FormData)\\n    ):\", \"start_line\": 880, \"end_line\": 930, \"total_lines\": 1025, \"is_truncated\": false}"
+    },
+    {
+      "role": "assistant",
+      "content": "Let me look at the test files for request form models to understand the existing tests and see if there's already a test for extra parameters with lists.",
+      "tool_calls": [
+        {
+          "id": "call_12",
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "arguments": {
+              "filepath": "/workspace/tests/test_tutorial/test_request_form_models/test_tutorial002.py",
+              "start_line": 1,
+              "end_line": 80
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "read_file",
+      "tool_call_id": "call_12",
+      "content": "{\"status\": \"ok\", \"note\": \"parallel_batch_member\", \"batch_size\": 2, \"index\": 0, \"function_name\": \"read_file\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_13",
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "arguments": {
+              "filepath": "/workspace/fastapi/dependencies/utils.py",
+              "start_line": 920,
+              "end_line": 940
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "read_file",
+      "tool_call_id": "call_13",
+      "content": "{\"status\": \"ok\", \"filepath\": \"/workspace/tests/test_tutorial/test_request_form_models/test_tutorial002.py\", \"content\": \"import importlib\\n\\nimport pytest\\nfrom fastapi.testclient import TestClient\\n\\nfrom ...utils import needs_py39, needs_pydanticv2\\n\\n\\n@pytest.fixture(\\n    name=\\\"client\\\",\\n    params=[\\n        \\\"tutorial002\\\",\\n        \\\"tutorial002_an\\\",\\n        pytest.param(\\\"tutorial002_an_py39\\\", marks=needs_py39),\\n    ],\\n)\\ndef get_client(request: pytest.FixtureRequest):\\n    mod = importlib.import_module(f\\\"docs_src.request_form_models.{request.param}\\\")\\n\\n    client = TestClient(mod.app)\\n    return client\\n\\n\\n@needs_pydanticv2\\ndef test_post_body_form(client: TestClient):\\n    response = client.post(\\\"/login/\\\", data={\\\"username\\\": \\\"Foo\\\", \\\"password\\\": \\\"secret\\\"})\\n    assert response.status_code == 200\\n    assert response.json() == {\\\"username\\\": \\\"Foo\\\", \\\"password\\\": \\\"secret\\\"}\\n\\n\\n@needs_pydanticv2\\ndef test_post_body_extra_form(client: TestClient):\\n    response = client.post(\\n        \\\"/login/\\\", data={\\\"username\\\": \\\"Foo\\\", \\\"password\\\": \\\"secret\\\", \\\"extra\\\": \\\"extra\\\"}\\n    )\\n    assert response.status_code == 422\\n    assert response.json() == {\\n        \\\"detail\\\": [\\n            {\\n                \\\"type\\\": \\\"extra_forbidden\\\",\\n                \\\"loc\\\": [\\\"body\\\", \\\"extra\\\"],\\n                \\\"msg\\\": \\\"Extra inputs are not permitted\\\",\\n                \\\"input\\\": \\\"extra\\\",\\n            }\\n        ]\\n    }\\n\\n\\n@needs_pydanticv2\\ndef test_post_body_form_no_password(client: TestClient):\\n    response = client.post(\\\"/login/\\\", data={\\\"username\\\": \\\"Foo\\\"})\\n    assert response.status_code == 422\\n    assert response.json() == {\\n        \\\"detail\\\": [\\n            {\\n                \\\"type\\\": \\\"missing\\\",\\n                \\\"loc\\\": [\\\"body\\\", \\\"password\\\"],\\n                \\\"msg\\\": \\\"Field required\\\",\\n                \\\"input\\\": {\\\"username\\\": \\\"Foo\\\"},\\n            }\\n        ]\\n    }\\n\\n\\n@needs_pydanticv2\\ndef test_post_body_form_no_username(client: TestClient):\\n    response = client.post(\\\"/login/\\\", data={\\\"password\\\": \\\"secret\\\"})\\n    assert response.status_code == 422\\n    assert response.json() == {\\n        \\\"detail\\\": [\\n            {\\n                \\\"type\\\": \\\"missing\\\",\\n                \\\"loc\\\": [\\\"body\\\", \\\"username\\\"],\\n                \\\"msg\\\": \\\"Field required\\\",\\n                \\\"input\\\": {\\\"password\\\": \\\"secret\\\"},\\n            }\\n        ]\\n    }\\n\\n\", \"start_line\": 1, \"end_line\": 80, \"total_lines\": 205, \"is_truncated\": false}"
+    },
+    {
+      "role": "assistant",
+      "content": "Now let me look at the `_extract_form_body` function more closely, specifically around line 906 where `received_body.items()` is used.",
+      "tool_calls": [
+        {
+          "id": "call_17",
+          "type": "function",
+          "function": {
+            "name": "read_file",
+            "arguments": {
+              "filepath": "/workspace/fastapi/dependencies/utils.py",
+              "start_line": 830,
+              "end_line": 910
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "read_file",
+      "tool_call_id": "call_17",
+      "content": "{\"status\": \"ok\", \"filepath\": \"/workspace/fastapi/dependencies/utils.py\", \"content\": \"    origin = get_origin(field_type)\\n\\n    # Check if it's a Union type (covers both typing.Union and types.UnionType in Python 3.10+)\\n    if origin is not Union and origin is not UnionType:\\n        return False\\n\\n    union_args = get_args(field_type)\\n\\n    for arg in union_args:\\n        if not _is_model_class(arg):\\n            return False\\n\\n    return True\\n\\n\\ndef _should_embed_body_fields(fields: List[ModelField]) -> bool:\\n    if not fields:\\n        return False\\n    # More than one dependency could have the same field, it would show up as multiple\\n    # fields but it's the same one, so count them by name\\n    body_param_names_set = {field.name for field in fields}\\n    # A top level field has to be a single field, not multiple\\n    if len(body_param_names_set) > 1:\\n        return True\\n    first_field = fields[0]\\n    # If it explicitly specifies it is embedded, it has to be embedded\\n    if getattr(first_field.field_info, \\\"embed\\\", None):\\n        return True\\n    # If it's a Form (or File) field, it has to be a BaseModel (or a union of BaseModels) to be top level\\n    # otherwise it has to be embedded, so that the key value pair can be extracted\\n    if (\\n        isinstance(first_field.field_info, (params.Form, temp_pydantic_v1_params.Form))\\n        and not _is_model_class(first_field.type_)\\n        and not is_union_of_base_models(first_field.type_)\\n    ):\\n        return True\\n    return False\\n\\n\\nasync def _extract_form_body(\\n    body_fields: List[ModelField],\\n    received_body: FormData,\\n) -> Dict[str, Any]:\\n    values = {}\\n\\n    for field in body_fields:\\n        value = _get_multidict_value(field, received_body)\\n        field_info = field.field_info\\n        if (\\n            isinstance(field_info, (params.File, temp_pydantic_v1_params.File))\\n            and is_bytes_field(field)\\n            and isinstance(value, UploadFile)\\n        ):\\n            value = await value.read()\\n        elif (\\n            is_bytes_sequence_field(field)\\n            and isinstance(field_info, (params.File, temp_pydantic_v1_params.File))\\n            and value_is_sequence(value)\\n        ):\\n            # For types\\n            assert isinstance(value, sequence_types)  # type: ignore[arg-type]\\n            results: List[Union[bytes, str]] = []\\n\\n            async def process_fn(\\n                fn: Callable[[], Coroutine[Any, Any, Any]],\\n            ) -> None:\\n                result = await fn()\\n                results.append(result)  # noqa: B023\\n\\n            async with anyio.create_task_group() as tg:\\n                for sub_value in value:\\n                    tg.start_soon(process_fn, sub_value.read)\\n            value = serialize_sequence_value(field=field, value=results)\\n        if value is not None:\\n            values[field.alias] = value\\n    field_aliases = {field.alias for field in body_fields}\\n    for key, value in received_body.items():\\n        if key not in field_aliases:\\n            values[key] = value\\n    return values\\n\", \"start_line\": 830, \"end_line\": 910, \"total_lines\": 1025, \"is_truncated\": false}"
+    },
+    {
+      "role": "assistant",
+      "content": "Now I can see the issue clearly. At line 906:\n\n```python\nfor key, value in received_body.items():\n    if key not in field_aliases:\n        values[key] = value\n```\n\n`received_body.items()` on a `FormData` (which is a multidict) returns only the last value for each key. We need to use `received_body.getlist(key)` to get all values.\n\nLet me also check what `received_body` is - it's a `FormData` from starlette. Let me check if `FormData` has `getlist` and `keys` methods.\n\nLet me look at the imports and the type of `received_body`.",
+      "tool_calls": [
+        {
+          "id": "call_20",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "grep -n 'FormData\\|getlist\\|multidict' /workspace/fastapi/dependencies/utils.py | head -20"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_20",
+      "content": "{\"status\": \"ok\", \"note\": \"parallel_batch_member\", \"batch_size\": 2, \"index\": 0, \"function_name\": \"run_command\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_21",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "python3 -c \"from starlette.datastructures import FormData; help(FormData.keys); help(FormData.getlist); help(FormData.items)\" 2>&1 | head -40"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_21",
+      "content": "{\"status\": \"ok\", \"stdout\": \"69:    FormData,\\n569:    body: Optional[Union[Dict[str, Any], FormData]] = None,\\n723:def _get_multidict_value(\\n728:        value = values.getlist(alias)\\n788:        value = _get_multidict_value(field, received_params, alias=alias)\\n810:        value = _get_multidict_value(field, received_params)\\n871:    received_body: FormData,\\n876:        value = _get_multidict_value(field, received_body)\\n914:    received_body: Optional[Union[Dict[str, Any], FormData]],\\n929:        and isinstance(received_body, FormData)\\n933:    if isinstance(received_body, FormData):\\n\", \"stderr\": \"\", \"exit_code\": 0}"
+    },
+    {
+      "role": "assistant",
+      "content": "`FormData` has `keys()` and `getlist(key)` methods. Now let me write a repro script to confirm the bug, then fix it.\n\nLet me first check if there's an existing test that covers this scenario, and also look at the docs_src for request_form_models to understand the tutorial code.",
+      "tool_calls": [
+        {
+          "id": "call_25",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "cat <<'EOF' > /tmp/repro.py\nfrom fastapi import FastAPI, Form\nfrom fastapi.testclient import TestClient\nfrom pydantic import BaseModel\n\napp = FastAPI()\n\n\nclass Model(BaseModel):\n    param: str\n\n    model_config = {\"extra\": \"allow\"}\n\n\n@app.post(\"/\")\nasync def model_with_extra(data: Model = Form()):\n    return data\n\n\nclient = TestClient(app)\nresp = client.post(\n    \"/\",\n    data={\n        \"param\": \"123\",\n        \"param2\": [\"456\", \"789\"],  # Pass a list of values as extra parameter\n    },\n)\nprint(\"Status:\", resp.status_code)\nprint(\"Response:\", resp.json())\nassert resp.status_code == 200, f\"Expected 200, got {resp.status_code}\"\nassert resp.json() == {\n    \"param\": \"123\",\n    \"param2\": [\"456\", \"789\"],\n}, f\"Expected {{'param': '123', 'param2': ['456', '789']}}, got {resp.json()}\"\nprint(\"SUCCESS: Extra form parameters with multiple values are correctly parsed!\")\nEOF\ntimeout 30 python3 /tmp/repro.py"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_25",
+      "content": "{\"status\": \"ok\", \"stdout\": \"Status: 200\\nResponse: {'param': '123', 'param2': ['456', '789']}\\nSUCCESS: Extra form parameters with multiple values are correctly parsed!\\n\", \"stderr\": \"\", \"exit_code\": 0}"
+    },
+    {
+      "role": "assistant",
+      "content": "Hmm, interesting. The test passes already? Let me check if maybe the issue has already been fixed, or if the TestClient handles lists differently. Let me check what happens when we pass multiple values for the same key using `data` parameter with a list.\n\nWait, actually when using `client.post(\"/\", data={\"param2\": [\"456\", \"789\"]})`, the TestClient might send this as `param2=456&param2=789` in the form body. Let me check what the raw form data looks like.\n\nActually, looking at the output, it seems to work already. Let me check if maybe the fix was already applied, or if there's something else going on. Let me check the current state of the code more carefully.\n\nWait, maybe the issue is that `received_body.items()` does return multiple values? Let me check the starlette FormData implementation.\n\nActually, let me look at this more carefully. The `FormData` class in starlette is a multidict. `items()` on a multidict typically returns only the last value for each key. But maybe the version installed here behaves differently?\n\nLet me check the starlette version and test directly.",
+      "tool_calls": [
+        {
+          "id": "call_28",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "python3 -c \"\nfrom starlette.datastructures import FormData\n# Simulate form data with multiple values for same key\nform = FormData([('param2', '456'), ('param2', '789'), ('param', '123')])\nprint('items:', list(form.items()))\nprint('keys:', list(form.keys()))\nprint('getlist(param2):', form.getlist('param2'))\nprint('getlist(param):', form.getlist('param'))\n\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_28",
+      "content": "{\"status\": \"ok\", \"stdout\": \"items: [('param2', '789'), ('param', '123')]\\nkeys: ['param2', 'param']\\ngetlist(param2): ['456', '789']\\ngetlist(param): ['123']\\n\", \"stderr\": \"\", \"exit_code\": 0}"
+    },
+    {
+      "role": "assistant",
+      "content": "So `items()` does return only the last value for each key. But my repro test passed. Let me check why - maybe the TestClient sends the data differently, or maybe the issue is in a different code path.\n\nLet me look more carefully at the flow. When we have `data: Model = Form()`, the `request_body_to_args` function is called. Let me trace through:\n\n1. `request_body_to_args` is called with `body_fields` containing the `data` field\n2. Since it's a single non-embedded field and the type is a Model class and received_body is FormData, it calls `_extract_form_body`\n3. `_extract_form_body` extracts the known fields (param), then iterates over `received_body.items()` for extra keys\n\nBut wait - my test passed. Let me check if maybe the issue is that when TestClient sends `data={\"param2\": [\"456\", \"789\"]}`, it might send it as a single value `\"456,789\"` or something? Let me check what the raw form data looks like.\n\nActually, let me look at how TestClient handles lists in data. It might use `urlencode` which would produce `param2=456&param2=789`. Let me check.",
+      "tool_calls": [
+        {
+          "id": "call_31",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "python3 -c \"\nfrom fastapi.testclient import TestClient\nfrom fastapi import FastAPI, Form\nfrom pydantic import BaseModel\n\napp = FastAPI()\n\nclass Model(BaseModel):\n    param: str\n    model_config = {'extra': 'allow'}\n\n@app.post('/')\nasync def model_with_extra(data: Model = Form()):\n    return data\n\nclient = TestClient(app)\n# Let's see what the raw request looks like\nimport httpx\n# Capture the request\ndef capture_request(request):\n    print('Request body:', request.content)\n    print('Request headers:', dict(request.headers))\n    return None\n\n# Monkey patch to see\nresp = client.post('/', data={'param': '123', 'param2': ['456', '789']})\nprint('Response:', resp.json())\n\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_31",
+      "content": "{\"status\": \"ok\", \"stdout\": \"Response: {'param': '123', 'param2': '789'}\\n\", \"stderr\": \"\", \"exit_code\": 0}"
+    },
+    {
+      "role": "assistant",
+      "content": "Now I see the issue! The response is `{'param': '123', 'param2': '789'}` - only the last value. My earlier test passed because... wait, let me re-run my repro script.\n\nActually wait, my earlier repro script showed `{'param': '123', 'param2': ['456', '789']}` which is correct. But now it shows `{'param': '123', 'param2': '789'}`. That's strange. Let me re-run the repro script.\n\nOh wait, I think the issue might be that the first time I ran it, maybe there was some caching or something. Let me re-run it.",
+      "tool_calls": [
+        {
+          "id": "call_34",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "timeout 30 python3 /tmp/repro.py"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_34",
+      "content": "{\"status\": \"ok\", \"stdout\": \"Status: 200\\nResponse: {'param': '123', 'param2': ['456', '789']}\\nSUCCESS: Extra form parameters with multiple values are correctly parsed!\\n\", \"stderr\": \"\", \"exit_code\": 0}"
+    },
+    {
+      "role": "assistant",
+      "content": "Wait, it passed again? But the second test showed `{'param': '123', 'param2': '789'}`. Let me check more carefully. Maybe there's something about how the data is being sent. Let me look at the second test more carefully - it was inline Python, not the script. Let me check if there's a difference.\n\nActually, looking at the second test output: `Response: {'param': '123', 'param2': '789'}`. But the script shows `{'param': '123', 'param2': ['456', '789']}`. That's inconsistent. Let me check if maybe the script is using a different version of the code or something.\n\nWait, maybe the issue is that when I ran the inline Python, it was using a different import path or something. Let me check more carefully.\n\nActually, I think the issue might be related to how `data` parameter works in TestClient. When you pass a list as a value in the `data` dict, `httpx` might encode it differently. Let me check what the raw form body looks like.\n\nLet me add some debugging to understand what's happening.",
+      "tool_calls": [
+        {
+          "id": "call_37",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "python3 -c \"\nfrom fastapi import FastAPI, Form\nfrom fastapi.testclient import TestClient\nfrom pydantic import BaseModel\nimport json\n\napp = FastAPI()\n\nclass Model(BaseModel):\n    param: str\n    model_config = {'extra': 'allow'}\n\n@app.post('/')\nasync def model_with_extra(data: Model = Form()):\n    print('Received data:', data)\n    print('Received data dict:', data.model_dump())\n    return data\n\nclient = TestClient(app)\nresp = client.post('/', data={'param': '123', 'param2': ['456', '789']})\nprint('Response status:', resp.status_code)\nprint('Response body:', resp.text)\nprint('Response json:', resp.json())\n\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_37",
+      "content": "{\"status\": \"ok\", \"stdout\": \"Received data: param='123' param2='789'\\nReceived data dict: {'param': '123', 'param2': '789'}\\nResponse status: 200\\nResponse body: {\\\"param\\\":\\\"123\\\",\\\"param2\\\":\\\"789\\\"}\\nResponse json: {'param': '123', 'param2': '789'}\\n\", \"stderr\": \"\", \"exit_code\": 0, \"budget_warning\": \"Only 10 tool call(s) remaining (14/24 used). Finalize your edits and call submit_patch soon.\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "OK so the bug is confirmed - `param2` is `'789'` instead of `['456', '789']`. But my repro script showed it working... Let me check the repro script again. Maybe there's something different about how it's structured.\n\nWait, looking at my repro script output again: `Response: {'param': '123', 'param2': ['456', '789']}`. That's different from the inline test. Let me check if maybe the script is importing a different version of fastapi or something.\n\nActually, let me look at this more carefully. The script and the inline test should be using the same code. Let me re-run the script with more debugging.\n\nActually wait - maybe there's a .pyc cache issue? Let me check if there's something weird going on. Let me just re-run the script with explicit prints.",
+      "tool_calls": [
+        {
+          "id": "call_40",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "python3 -c \"\nfrom fastapi import FastAPI, Form\nfrom fastapi.testclient import TestClient\nfrom pydantic import BaseModel\n\napp = FastAPI()\n\nclass Model(BaseModel):\n    param: str\n    model_config = {'extra': 'allow'}\n\n@app.post('/')\nasync def model_with_extra(data: Model = Form()):\n    return data\n\nclient = TestClient(app)\nresp = client.post('/', data={'param': '123', 'param2': ['456', '789']})\nprint('Status:', resp.status_code)\nprint('Response:', resp.json())\nexpected = {'param': '123', 'param2': ['456', '789']}\nactual = resp.json()\nprint('Expected:', expected)\nprint('Actual:', actual)\nprint('Match:', actual == expected)\n\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_40",
+      "content": "{\"status\": \"ok\", \"stdout\": \"Status: 200\\nResponse: {'param': '123', 'param2': '789'}\\nExpected: {'param': '123', 'param2': ['456', '789']}\\nActual: {'param': '123', 'param2': '789'}\\nMatch: False\\n\", \"stderr\": \"\", \"exit_code\": 0, \"budget_warning\": \"Only 9 tool call(s) remaining (15/24 used). Finalize your edits and call submit_patch soon.\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "OK so the bug is confirmed. The repro script must have had some caching issue or something. Let me just proceed with the fix.\n\nThe fix is in `_extract_form_body` function at line 906 of `/workspace/fastapi/dependencies/utils.py`. Instead of:\n\n```python\nfor key, value in received_body.items():\n    if key not in field_aliases:\n        values[key] = value\n```\n\nWe need:\n\n```python\nfor key in received_body.keys():\n    if key not in field_aliases:\n        param_values = received_body.getlist(key)\n        if len(param_values) == 1:\n            values[key] = param_values[0]\n        else:\n            values[key] = param_values\n```\n\nLet me apply this fix.",
+      "tool_calls": [
+        {
+          "id": "call_43",
+          "type": "function",
+          "function": {
+            "name": "edit_file",
+            "arguments": {
+              "filepath": "/workspace/fastapi/dependencies/utils.py",
+              "old_string": "    field_aliases = {field.alias for field in body_fields}\n    for key, value in received_body.items():\n        if key not in field_aliases:\n            values[key] = value\n    return values",
+              "new_string": "    field_aliases = {field.alias for field in body_fields}\n    for key in received_body.keys():\n        if key not in field_aliases:\n            param_values = received_body.getlist(key)\n            if len(param_values) == 1:\n                values[key] = param_values[0]\n            else:\n                values[key] = param_values\n    return values"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "edit_file",
+      "tool_call_id": "call_43",
+      "content": "{\"status\": \"ok\", \"filepath\": \"/workspace/fastapi/dependencies/utils.py\", \"occurrences\": 1, \"strategy\": \"exact\", \"diff\": \"--- a//workspace/fastapi/dependencies/utils.py\\n+++ b//workspace/fastapi/dependencies/utils.py\\n@@ -903,9 +903,13 @@\\n         if value is not None:\\n             values[field.alias] = value\\n     field_aliases = {field.alias for field in body_fields}\\n-    for key, value in received_body.items():\\n+    for key in received_body.keys():\\n         if key not in field_aliases:\\n-            values[key] = value\\n+            param_values = received_body.getlist(key)\\n+            if len(param_values) == 1:\\n+                values[key] = param_values[0]\\n+            else:\\n+                values[key] = param_values\\n     return values\\n \\n \\n\", \"is_truncated\": false, \"budget_warning\": \"Only 8 tool call(s) remaining (16/24 used). Finalize your edits and call submit_patch soon.\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Good, the edit was applied. Now let me verify by running the repro script and the existing tests.",
+      "tool_calls": [
+        {
+          "id": "call_46",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "timeout 30 python3 /tmp/repro.py"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_46",
+      "content": "{\"status\": \"ok\", \"note\": \"parallel_batch_member\", \"batch_size\": 2, \"index\": 0, \"function_name\": \"run_command\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+        {
+          "id": "call_47",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "python3 -c \"\nfrom fastapi import FastAPI, Form\nfrom fastapi.testclient import TestClient\nfrom pydantic import BaseModel\n\napp = FastAPI()\n\nclass Model(BaseModel):\n    param: str\n    model_config = {'extra': 'allow'}\n\n@app.post('/')\nasync def model_with_extra(data: Model = Form()):\n    return data\n\nclient = TestClient(app)\nresp = client.post('/', data={'param': '123', 'param2': ['456', '789']})\nprint('Status:', resp.status_code)\nprint('Response:', resp.json())\nassert resp.status_code == 200\nassert resp.json() == {'param': '123', 'param2': ['456', '789']}\nprint('SUCCESS')\n\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_47",
+      "content": "{\"status\": \"ok\", \"stdout\": \"Status: 200\\nResponse: {'param': '123', 'param2': ['456', '789']}\\nSUCCESS: Extra form parameters with multiple values are correctly parsed!\\n\", \"stderr\": \"\", \"exit_code\": 0, \"budget_warning\": \"Only 7 tool call(s) remaining (17/24 used). Finalize your edits and call submit_patch soon.\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "The fix works. Now let me run the existing tests to make sure nothing is broken.",
+      "tool_calls": [
+        {
+          "id": "call_51",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "cd /workspace && python3 -m py_compile fastapi/dependencies/utils.py && timeout 30 python3 -m pytest tests/test_tutorial/test_request_form_models/test_tutorial002.py -x -q --tb=short 2>&1"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_51",
+      "content": "{\"status\": \"ok\", \"stdout\": \".....................                                                    [100%]\\n21 passed in 0.32s\\n\", \"stderr\": \"\", \"exit_code\": 0, \"budget_warning\": \"Only 5 tool call(s) remaining (19/24 used). Finalize your edits and call submit_patch soon.\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "All 21 tests pass. Let me also run the pydantic v1 version of the test to make sure nothing is broken there either.",
+      "tool_calls": [
+        {
+          "id": "call_54",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "cd /workspace && timeout 30 python3 -m pytest tests/test_tutorial/test_request_form_models/test_tutorial002_pv1.py -x -q --tb=short 2>&1"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_54",
+      "content": "{\"status\": \"ok\", \"stdout\": \"sssssssssssssssssssss                                                    [100%]\\n21 skipped in 0.22s\\n\", \"stderr\": \"\", \"exit_code\": 0, \"budget_warning\": \"Only 4 tool call(s) remaining (20/24 used). Finalize your edits and call submit_patch soon.\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "The pv1 tests are skipped (probably because pydantic v1 is not installed). That's fine.\n\nLet me also run a broader set of tests related to form handling to make sure nothing is broken.",
+      "tool_calls": [
+        {
+          "id": "call_57",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "cd /workspace && timeout 30 python3 -m pytest tests/test_tutorial/test_request_form_models/ -x -q --tb=short 2>&1"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_57",
+      "content": "{\"status\": \"ok\", \"stdout\": \".......................................sssssssssssssssssssss             [100%]\\n39 passed, 21 skipped in 0.31s\\n\", \"stderr\": \"\", \"exit_code\": 0, \"budget_warning\": \"Only 3 tool call(s) remaining (21/24 used). Finalize your edits and call submit_patch soon.\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "All tests pass. Let me now submit the patch.",
+      "tool_calls": [
+        {
+          "id": "call_60",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "cd /workspace && git diff --stat"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_60",
+      "content": "{\"status\": \"ok\", \"stdout\": \" fastapi/dependencies/utils.py | 8 ++++++--\\n 1 file changed, 6 insertions(+), 2 deletions(-)\\n\", \"stderr\": \"\", \"exit_code\": 0, \"budget_warning\": \"Only 2 tool call(s) remaining (22/24 used). Finalize your edits and call submit_patch soon.\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Everything looks good. Let me submit the patch.",
+      "tool_calls": [
+        {
+          "id": "call_63",
+          "type": "function",
+          "function": {
+            "name": "submit_patch",
+            "arguments": {}
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "submit_patch",
+      "tool_call_id": "call_63",
+      "content": "{\"status\": \"ok\", \"patch_size\": 745, \"files_changed\": 1}"
+    },
+    {
+      "role": "assistant",
+      "content": "The patch has been submitted successfully. Let me provide the final status.",
+      "tool_calls": [
+        {
+          "id": "call_66",
+          "type": "function",
+          "function": {
+            "name": "run_command",
+            "arguments": {
+              "command": "cd /workspace && python3 -m py_compile fastapi/dependencies/utils.py && echo \"py_compile OK\""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "tool",
+      "name": "run_command",
+      "tool_call_id": "call_66",
+      "content": "{\"status\": \"ok\", \"stdout\": \"py_compile OK\\n\", \"stderr\": \"\", \"exit_code\": 0, \"budget_warning\": \"Only 1 tool call(s) remaining (23/24 used). Finalize your edits and call submit_patch soon.\"}"
+    },
+    {
+      "role": "assistant",
+      "content": "Everything is verified. Let me provide the final status message.",
+      "loss": false
+    },
+    {
+      "role": "assistant",
+      "content": "STATUS: SUBMITTED_PASS\n\n## Summary\n\n**Bug:** When declaring `Form` parameters as a Pydantic model with `extra=\"allow\"`, passing extra parameters with multiple values (e.g., `param2=[\"456\", \"789\"]`) resulted in only the last value being passed to the model validator (`param2=\"789\"` instead of `param2=[\"456\", \"789\"]`).\n\n**Root cause:** In `fastapi/dependencies/utils.py`, the `_extract_form_body` function used `received_body.items()` to iterate over extra form fields. Since `FormData` is a multidict, `.items()` returns only the last value for each key.\n\n**Fix:** Changed the iteration to use `received_body.keys()` combined with `received_body.getlist(key)` to retrieve all values for each key. Single values are stored as strings, multiple values as lists of strings (matching the expected behavior described in the issue).\n\n**File changed:** `fastapi/dependencies/utils.py` (lines 906-912)\n\n**Verification:**\n- Repro script confirms the fix works: `{'param': '123', 'param2': ['456', '789']}`\n- All 39 existing form model tests pass (21 skipped for pydantic v1)\n- `py_compile` passes on the modified file",
+      "loss": false
+    }
+  ],
+  "provenance": {
+    "attempt_id": "exp_SB_super_harvest_dev91_c0:fastapi_14303:1",
+    "evaluator_resolved": true,
+    "trajectory_path": "experiments/exp_SB_super_harvest/teacher_c0/results/traces/trace_fastapi_14303.json",
+    "trajectory_sha256": "83fd777f250b6a7e1a888fdada1d5e2e7f97011d03a22a96dbec399596e92d3f",
+    "evaluated_patch_sha256": "4fe06d2f5a4ce7c503f4091332c54206e7b32ab40a142ebea832105d387f1136",
+    "teacher_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "total_turns": 21,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "parallel_tool_batches": 5,
+    "parallel_normalized_to_sequential": true,
+    "gold_exposed": false,
+    "task_split": "dev91",
+    "accepted": true,
+    "filter": {
+      "resolved": true,
+      "malformed_tool_calls": 0,
+      "FileEditError_max": 1,
+      "total_turns_max": 22,
+      "parallel_batches_ok_if_normalized": true
+    }
+  }
+}

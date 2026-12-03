@@ -1,0 +1,2 @@
+from pathlib import Path
+p=Path('experiments/exp_G002_rft_v2_gate/check_panel_environment.py');s=p.read_text().replace('agent_patch=task.patch','agent_patch=""').replace("O/'environment_checks'","O/'negative_controls'").replace("'gold_patch_passed':r.resolved","'buggy_snapshot_resolved':r.resolved").replace("'gold_patch_passed':False","'buggy_snapshot_resolved':False").replace("O/'environment_check_results.json'","O/'negative_control_results.json'");p.with_name('run_negative_controls.py').write_text(s)

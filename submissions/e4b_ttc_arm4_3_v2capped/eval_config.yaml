@@ -1,0 +1,6 @@
+# Per-task budgets — e4b_ttc_arm4.
+evaluation:
+  max_time_minutes: 5.0
+  max_tool_calls: 22
+  max_turns: 26
+  timeout_seconds: 120

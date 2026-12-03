@@ -1,0 +1,13 @@
+diff --git a/src/iniconfig/__init__.py b/src/iniconfig/__init__.py
+index 293910f..be1fce7 100644
+--- a/src/iniconfig/__init__.py
++++ b/src/iniconfig/__init__.py
+@@ -118,6 +118,8 @@ class IniConfig:
+                 data = fp.read()
+ 
+         tokens = _parse.parse_lines(self.path, data.splitlines(True))
++
++        self._sources = {}
+         sections_data: dict[str, dict[str, str]]
+         self.sections = sections_data = {}
+ 

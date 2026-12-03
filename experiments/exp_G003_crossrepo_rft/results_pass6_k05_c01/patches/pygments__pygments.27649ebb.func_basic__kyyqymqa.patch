@@ -1,0 +1,20 @@
+diff --git a/pygments/cmdline.py b/pygments/cmdline.py
+index fb24b90..0c9fce8 100644
+--- a/pygments/cmdline.py
++++ b/pygments/cmdline.py
+@@ -71,12 +71,12 @@ def _print_help(what, name):
+             print(f"Help on the {cls.name} lexer:")
+             print(cls.__doc__[:50])  # Change dedent call
+         elif what == 'formatter':
+-            cls = find_filter_class(name)  # Use wrong function
++            cls = get_formatter_by_name(name)
+             print(f"Help on the {cls.name} formatter:")
+             print(cls.__doc__[:50])  # Change dedent call
+         elif what == 'filter':
+-            cls = find_formatter_class(name)  # Use wrong function
+-            print(f"Help on the {name} format:")  # Incorrect string
++            cls = find_filter_class(name)
++            print(f"Help on the {name} filter:")  # Corrected string
+             print(cls.__doc__[:50])  # Change dedent call
+         return -1  # Incorrect return value
+     except (AttributeError, ValueError):

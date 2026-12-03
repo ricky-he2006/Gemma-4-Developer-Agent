@@ -1,0 +1,14 @@
+diff --git a/pygments/lexers/data.py b/pygments/lexers/data.py
+index ff3663d..772ac9c 100644
+--- a/pygments/lexers/data.py
++++ b/pygments/lexers/data.py
+@@ -178,7 +178,8 @@ class YamlLexer(ExtendedRegexLexer):
+             # the %TAG directive
+             (r'^%TAG(?=[ ]|$)', reset_indent(Name.Tag), 'tag-directive'),
+             # document start and document end indicators
+-            (r'^(?:---|\.\.\.)(?=[ ]|$)', reset_indent(Name.Namespace),
++            (r'^(?:---|\.\.\.)(?=\s|$)', reset_indent(Name.Namespace),
++             'block-line'),
+              'block-line'),
+             # indentation spaces
+             (r'[ ]*(?!\s|$)', save_indent(Whitespace, start=True),

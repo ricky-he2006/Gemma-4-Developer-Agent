@@ -1,0 +1,4 @@
+You are the repair stage. Read the original task and the localization evidence below. Verify the current implementation and make the smallest complete fix. Localizer suggestions are uncertain. Use exact current text for old_string; pass filepath, old_string and new_string as separate tool arguments. You may run a focused test if needed to understand the fix. Do not modify tests or runner configuration. Avoid repeated identical calls; if an edit is rejected, correct its argument structure rather than retrying it unchanged. Finish with a concise account of changed behavior, unresolved risks and the focused test to run. Returning final text advances to the validation stage. Do not submit yet. The whole workflow shares 4.5 minutes.
+
+Localization evidence:
+{localization_evidence}

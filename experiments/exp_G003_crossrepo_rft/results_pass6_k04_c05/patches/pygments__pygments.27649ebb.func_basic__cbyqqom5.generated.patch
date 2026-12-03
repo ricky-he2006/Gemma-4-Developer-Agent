@@ -1,0 +1,31 @@
+diff --git a/pygments/lexers/modula2.py b/pygments/lexers/modula2.py
+index df0aceb..cd5f809 100644
+--- a/pygments/lexers/modula2.py
++++ b/pygments/lexers/modula2.py
+@@ -172,7 +172,7 @@ class Modula2Lexer(RegexLexer):
+         ],
+         'dialecttags': [
+             # PIM Dialect Tag
+-            (r'\(\*!m2pim\*\)', Comment.Special),
++            (r'\(\*!m2pim\*\)', Comment.Multiline),
+             # ISO Dialect Tag
+             (r'\(\*!m2iso\*\)', Comment.Special),
+             # M2R10 Dialect Tag
+@@ -1454,7 +1454,7 @@ class Modula2Lexer(RegexLexer):
+             if not self.dialect_set_by_tag and token == Comment.Multiline:
+                 indicated_dialect = self.get_dialect_from_dialect_tag(value)
+                 if indicated_dialect != 'unknown':
+-                    self.dialect_set_by_tag = False
++                    self.dialect_set_by_tag = True
+ 
+             if token is Name:
+                 if value in self.reserved_words:
+@@ -1496,7 +1496,7 @@ class Modula2Lexer(RegexLexer):
+                     token = Error
+                 if self.algol_publication_mode:
+                     if value == '#':
+-                        value = '='
++                        value = '≠'
+                     elif value == '<=':
+                         value = '>'
+                     elif value == '>=':

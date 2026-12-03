@@ -1,0 +1,11 @@
+{
+  "eval_config.yaml": "7c7737e9fac103eb1eafebe6a1f6b76b2d9fd66749cd94691a78bf1fe309f1de",
+  "agent.yaml": "7c71cd2bcc6cd98aa6453d8b9c4feb2c6ed564fd7c1947389f0a7335ffa16659",
+  "sub_agents/baseline_solver.yaml": "4b1d290bede37c53a8d125e3ebd81fca54c510dfb7e35cfb33516ce314300359",
+  "sub_agents/fresh_escalation_solver.yaml": "462ba7b5f2079ac12b54e1fef24ee894661579bcb243a22bea58ace44fe92829",
+  "prompts/system.md": "2e8d5d4bfb0994b451ef9fa3f65aa61a39086e655dc71b14fd54df0e5bfa06ea",
+  "prompts/escalation_solver.md": "d396713a11ae05ae3f11eb3a5fc22f9a799468d581670df57b6cf6dfe1a8dbad",
+  "prompts/baseline_solver.md": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f",
+  "adapters/exp_G001_e4b_sft82/adapter_config.json": "b5a3dc6cae0c38b24601f5b6862982b724cdebfe2f99ae074762a1ed056a61a3",
+  "adapters/exp_G001_e4b_sft82/adapter_model.safetensors": "1bf07440c7e06997e3a64d76e892c1f362b2cdfe11416d9eed83d5d9251a6d37"
+}

@@ -1,0 +1,22 @@
+# Continue from public-best v3. Goal: small policy bump without erasing v3.
+# Gate: must beat v3 on data/splits/clean_heldout.json before any Kaggle submit.
+
+rank: 16
+alpha: 32
+dropout: 0.05
+target_modules: []
+
+lr: 2.0e-5
+epochs: 1
+batch: 1
+grad_accum: 8
+warmup_ratio: 0.03
+scheduler: cosine
+weight_decay: 0.0
+seed: 1337
+bf16: true
+grad_checkpointing: true
+attn: sdpa
+qat: true
+max_grad_norm: 1.0
+grad_abort: 300.0

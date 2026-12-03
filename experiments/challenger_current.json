@@ -1,0 +1,11 @@
+{
+  "file": "submission_e4b_challenger.zip",
+  "sha256": "72635765e08826e5beed8650426fce9b88a62b50de5bbef7cf06499fc43e33c8",
+  "bytes": 33378724,
+  "candidate": "exp_G001_budget_28",
+  "combined": "8/48",
+  "val32": "4/32",
+  "ext16": "4/16",
+  "ADK_VALIDATION": "OK",
+  "max_abs_delta_logit": 0.375
+}

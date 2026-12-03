@@ -1,0 +1,24 @@
+STDOUT:
+....F                                                                    [100%]
+=================================== FAILURES ===================================
+_______________________________ test_256esc_seq ________________________________
+
+    def test_256esc_seq():
+        """
+        Test that a few escape sequences are actually used when using ansi<> color
+        codes.
+        """
+        def termtest(x):
+            return highlight(x, Python3Lexer(),
+                             Terminal256Formatter(style=MyStyle))
+    
+>       assert '32;101' in termtest('0x123')
+E       AssertionError: assert '32;101' in '\x1b[38;5;0;48;5;0;00m0x123\x1b[39;49m\n'
+E        +  where '\x1b[38;5;0;48;5;0;00m0x123\x1b[39;49m\n' = <function test_256esc_seq.<locals>.termtest at 0xf80c21473060>('0x123')
+
+tests/test_terminal_formatter.py:97: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_terminal_formatter.py::test_256esc_seq - AssertionError: as...
+1 failed, 4 passed in 0.07s
+
+STDERR:

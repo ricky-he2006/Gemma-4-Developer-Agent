@@ -1,0 +1,13 @@
+diff --git a/src/click/utils.py b/src/click/utils.py
+index f8494e4..5466fcb 100644
+--- a/src/click/utils.py
++++ b/src/click/utils.py
+@@ -269,6 +269,8 @@ def echo(
+             file = _default_text_stderr()
+         else:
+             file = _default_text_stdout()
++        if file is None:
++            return
+ 
+     # Convert non bytes/text into the native string type.
+     if message is not None and not isinstance(message, (str, bytes, bytearray)):

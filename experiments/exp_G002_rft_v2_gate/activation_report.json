@@ -1,0 +1,62 @@
+{
+  "mode": "raw_logits via vLLM --logprobs-mode raw_logits (not normalized log probabilities)",
+  "mount_method": "adk_submission.discover_adapters + VllmServer.build_cmd, PEFT checkpoint directories",
+  "local_vllm": "0.29.1rc1.dev452+g3df4ae153",
+  "target_vllm": "0.19.1",
+  "google_adk": "1.36.1",
+  "local_tensor_parallel_size": 1,
+  "target_tensor_parallel_size": 4,
+  "exact_Kaggle_stack_certified": false,
+  "rows": [
+    {
+      "adapter": "exp_G002_rft_v2",
+      "raw_logit_max_abs_delta_on_common_top_tokens": 0.75,
+      "tokens_compared": 123,
+      "base_repeat_noise": 0.0,
+      "active_above_repeat_noise": true,
+      "latency_seconds": 0.032
+    },
+    {
+      "adapter": "e4b_onpolicy_v2",
+      "raw_logit_max_abs_delta_on_common_top_tokens": 0.6875,
+      "tokens_compared": 124,
+      "base_repeat_noise": 0.0,
+      "active_above_repeat_noise": true,
+      "latency_seconds": 0.032
+    },
+    {
+      "adapter": "exp_G002_rft_v2",
+      "raw_logit_max_abs_delta_on_common_top_tokens": 0.4375,
+      "tokens_compared": 126,
+      "base_repeat_noise": 0.0,
+      "active_above_repeat_noise": true,
+      "latency_seconds": 0.031
+    },
+    {
+      "adapter": "e4b_onpolicy_v2",
+      "raw_logit_max_abs_delta_on_common_top_tokens": 0.4375,
+      "tokens_compared": 123,
+      "base_repeat_noise": 0.0,
+      "active_above_repeat_noise": true,
+      "latency_seconds": 0.034
+    },
+    {
+      "adapter": "exp_G002_rft_v2",
+      "raw_logit_max_abs_delta_on_common_top_tokens": 0.625,
+      "tokens_compared": 123,
+      "base_repeat_noise": 0.0,
+      "active_above_repeat_noise": true,
+      "latency_seconds": 0.032
+    },
+    {
+      "adapter": "e4b_onpolicy_v2",
+      "raw_logit_max_abs_delta_on_common_top_tokens": 0.6875,
+      "tokens_compared": 121,
+      "base_repeat_noise": 0.0,
+      "active_above_repeat_noise": true,
+      "latency_seconds": 0.031
+    }
+  ],
+  "RFT_activation_passed": true,
+  "onpolicy_activation_passed": true
+}

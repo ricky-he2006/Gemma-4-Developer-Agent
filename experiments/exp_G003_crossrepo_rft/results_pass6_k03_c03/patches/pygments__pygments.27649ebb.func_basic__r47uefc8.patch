@@ -1,0 +1,60 @@
+diff --git a/pygments/lexers/markup.py b/pygments/lexers/markup.py
+index 970efea..81ec363 100644
+--- a/pygments/lexers/markup.py
++++ b/pygments/lexers/markup.py
+@@ -1219,52 +1219,9 @@ class WikitextLexer(RegexLexer):
+              bygroups(Punctuation, Name.Tag, Whitespace, Punctuation)),
+             # <nowiki>
+             (r'(?i)(<)(nowiki)\b', bygroups(Punctuation,
+-             Name.Tag), ('tag-nowiki', 'tag-inner')),
+-            # <pre>
+-            (r'(?i)(<)(pre)\b', bygroups(Punctuation,
+-             Name.Tag), ('tag-pre', 'tag-inner')),
+-            # <categorytree>
+-            (r'(?i)(<)(categorytree)\b', bygroups(
+-                Punctuation, Name.Tag), ('tag-categorytree', 'tag-inner')),
+-            # <hiero>
+-            (r'(?i)(<)(hiero)\b', bygroups(Punctuation,
+-             Name.Tag), ('tag-hiero', 'tag-inner')),
+-            # <math>
+-            (r'(?i)(<)(math)\b', bygroups(Punctuation,
+-             Name.Tag), ('tag-math', 'tag-inner')),
+-            # <chem>
+-            (r'(?i)(<)(chem)\b', bygroups(Punctuation,
+-             Name.Tag), ('tag-chem', 'tag-inner')),
+-            # <ce>
+-            (r'(?i)(<)(ce)\b', bygroups(Punctuation,
+-             Name.Tag), ('tag-ce', 'tag-inner')),
+-            # <charinsert>
+-            (r'(?i)(<)(charinsert)\b', bygroups(
+-                Punctuation, Name.Tag), ('tag-charinsert', 'tag-inner')),
+-            # <templatedata>
+-            (r'(?i)(<)(templatedata)\b', bygroups(
+-                Punctuation, Name.Tag), ('tag-templatedata', 'tag-inner')),
+-            # <gallery>
+-            (r'(?i)(<)(gallery)\b', bygroups(
+-                Punctuation, Name.Tag), ('tag-gallery', 'tag-inner')),
+-            # <graph>
+-            (r'(?i)(<)(gallery)\b', bygroups(
+-                Punctuation, Name.Tag), ('tag-graph', 'tag-inner')),
+-            # <dynamicpagelist>
+-            (r'(?i)(<)(dynamicpagelist)\b', bygroups(
+-                Punctuation, Name.Tag), ('tag-dynamicpagelist', 'tag-inner')),
+-            # <inputbox>
+-            (r'(?i)(<)(inputbox)\b', bygroups(
+-                Punctuation, Name.Tag), ('tag-inputbox', 'tag-inner')),
+-            # <rss>
+-            (r'(?i)(<)(rss)\b', bygroups(
+-                Punctuation, Name.Tag), ('tag-rss', 'tag-inner')),
+-            # <imagemap>
+-            (r'(?i)(<)(imagemap)\b', bygroups(
+-                Punctuation, Name.Tag), ('tag-imagemap', 'tag-inner')),
+-            # <syntaxhighlight>
+-            (r'(?i)(</)(syntaxhighlight)\b(\s*)(>)',
+-             bygroups(Punctuation, Name.Tag, Whitespace, Punctuation)),
++             Name.Tag), ('tag-nowiki', 'tag-inner', 'nowiki_start')),
++            # </nowiki>
++            (r'(?i)(</)(nowiki)\b(\s*)(>)', bygroups(Punctuation, Name.Tag, Whitespace, Punctuation)),
+             (r'(?si)(<)(syntaxhighlight)\b([^>]*?(?<!/)>.*?)(?=</\2\s*>)',
+              bygroups(Punctuation, Name.Tag, handle_syntaxhighlight)),
+             # <syntaxhighlight>: Fallback case for self-closing tags

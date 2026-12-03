@@ -1,0 +1,9 @@
+[2026-11-29 10:14:37] CYCLE2 START
+[2026-11-29 10:34:28] exp_SB_020_t2: n=10 | resolved=1/10 (10.0%) | rf_all=4/10 (40.0%) | rf_fail=3/9 (33.3%) | non_empty=7/10 (70.0%) | avg_tools=34.4 | exit=2:2 | exit=124:0 | FileEditError:4 | timeout_300s:0
+  RESOLVED: ['fastapi_14463']
+[2026-11-29 10:34:28] sanity Tier2=1/10 (expect ~3)
+[2026-11-29 10:55:17] exp_SB_022_t2: n=10 | resolved=1/10 (10.0%) | rf_all=6/10 (60.0%) | rf_fail=5/9 (55.6%) | non_empty=7/10 (70.0%) | avg_tools=16.0 | exit=2:1 | exit=124:0 | FileEditError:2 | timeout_300s:0
+  RESOLVED: ['rich_3882']
+[2026-11-29 10:56:11] exp_SB_014_t2: n=10 | resolved=0/10 (0.0%) | rf_all=0/10 (0.0%) | rf_fail=0/10 (0.0%) | non_empty=0/10 (0.0%) | avg_tools=0.0 | exit=2:0 | exit=124:0 | FileEditError:0 | timeout_300s:0
+  RESOLVED: []
+[2026-11-29 10:56:11] CYCLE2 DONE

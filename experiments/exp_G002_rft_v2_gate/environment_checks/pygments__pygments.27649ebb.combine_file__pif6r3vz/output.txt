@@ -1,0 +1,19 @@
+STDOUT:
+
+==================================== ERRORS ====================================
+______________ ERROR collecting tests/contrast/test_contrasts.py _______________
+ImportError while importing test module '/workspace/tests/contrast/test_contrasts.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/local/lib/python3.13/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/contrast/test_contrasts.py:17: in <module>
+    import wcag_contrast_ratio
+E   ModuleNotFoundError: No module named 'wcag_contrast_ratio'
+=========================== short test summary info ============================
+ERROR tests/contrast/test_contrasts.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.09s
+
+STDERR:

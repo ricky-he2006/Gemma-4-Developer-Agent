@@ -1,0 +1,2 @@
+exp_G002_rft_v2b: n=32 | resolved=0/32 (0.0%) | rf_all=8/32 (25.0%) | rf_fail=8/32 (25.0%) | non_empty=14/32 (43.8%) | avg_tools=19.4 | exit=2:1 | exit=124:1 | FileEditError:7 | timeout_300s:0
+  RESOLVED: []

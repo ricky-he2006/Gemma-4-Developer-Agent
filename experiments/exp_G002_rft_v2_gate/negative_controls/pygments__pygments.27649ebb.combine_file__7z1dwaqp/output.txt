@@ -1,0 +1,165 @@
+STDOUT:
+.............F................sF.ssFFFF.FF.....FF....................... [ 10%]
+........................................................................ [ 20%]
+........................................................................ [ 30%]
+.............................................................ssss....... [ 40%]
+........................................................................ [ 50%]
+........................................................................ [ 61%]
+........................................................................ [ 71%]
+........................................................................ [ 81%]
+........................................................................ [ 91%]
+..........................................................               [100%]
+=================================== FAILURES ===================================
+__________________________________ test_C_opt __________________________________
+
+    def test_C_opt():
+        o = check_success('-C', stdin='#!python3\n')
+        assert 'python' == o.strip()
+        o = check_success('-C', stdin='x')
+>       assert 'text' == o.strip()
+E       AssertionError: assert 'text' == 'dtd'
+E         
+E         - dtd
+E         + text
+
+tests/test_cmdline.py:231: AssertionError
+__________________________ test_guess_lexer_brainfuck __________________________
+
+    def test_guess_lexer_brainfuck():
+        lx = guess_lexer('>>[-]<<[->>+<<]')
+>       assert lx.__class__.__name__ == 'BrainfuckLexer'
+E       AssertionError: assert 'DtdLexer' == 'BrainfuckLexer'
+E         
+E         - BrainfuckLexer
+E         + DtdLexer
+
+tests/test_guess.py:37: AssertionError
+____________________________ test_guess_lexer_forth ____________________________
+
+    def test_guess_lexer_forth():
+        lx = guess_lexer(get_input('forth', 'demo.frt'))
+>       assert lx.__class__.__name__ == 'ForthLexer'
+E       AssertionError: assert 'DtdLexer' == 'ForthLexer'
+E         
+E         - ForthLexer
+E         + DtdLexer
+
+tests/test_guess.py:59: AssertionError
+___________________________ test_guess_lexer_modula2 ___________________________
+
+    def test_guess_lexer_modula2():
+        lx = guess_lexer(get_input('modula2', 'modula2_test_cases.def'))
+>       assert lx.__class__.__name__ == 'Modula2Lexer'
+E       AssertionError: assert 'DtdLexer' == 'Modula2Lexer'
+E         
+E         - Modula2Lexer
+E         + DtdLexer
+
+tests/test_guess.py:64: AssertionError
+___________________________ test_guess_lexer_unicon ____________________________
+
+    def test_guess_lexer_unicon():
+        lx = guess_lexer(get_input('unicon', 'example.icn'))
+>       assert lx.__class__.__name__ == 'UcodeLexer'
+E       AssertionError: assert 'DtdLexer' == 'UcodeLexer'
+E         
+E         - UcodeLexer
+E         + DtdLexer
+
+tests/test_guess.py:69: AssertionError
+____________________________ test_guess_lexer_ezhil ____________________________
+
+    def test_guess_lexer_ezhil():
+        lx = guess_lexer(get_input('ezhil', 'ezhil_primefactors.n'))
+>       assert lx.__class__.__name__ == 'EzhilLexer'
+E       AssertionError: assert 'DtdLexer' == 'EzhilLexer'
+E         
+E         - EzhilLexer
+E         + DtdLexer
+
+tests/test_guess.py:74: AssertionError
+_____________________________ test_guess_lexer_gap _____________________________
+
+    def test_guess_lexer_gap():
+        lx = guess_lexer(get_input('gap', 'example.gd'))
+>       assert lx.__class__.__name__ == 'GAPLexer'
+E       AssertionError: assert 'DtdLexer' == 'GAPLexer'
+E         
+E         - GAPLexer
+E         + DtdLexer
+
+tests/test_guess.py:84: AssertionError
+_________________________ test_guess_lexer_easytrieve __________________________
+
+    def test_guess_lexer_easytrieve():
+        lx = guess_lexer(get_input('easytrieve', 'example.ezt'))
+>       assert lx.__class__.__name__ == 'EasytrieveLexer'
+E       AssertionError: assert 'DtdLexer' == 'EasytrieveLexer'
+E         
+E         - EasytrieveLexer
+E         + DtdLexer
+
+tests/test_guess.py:91: AssertionError
+______________________________ test_guess_c_lexer ______________________________
+
+    def test_guess_c_lexer():
+        code = '''
+        #include <stdio.h>
+        #include <stdlib.h>
+    
+        int main(void);
+    
+        int main(void) {
+            uint8_t x = 42;
+            uint8_t y = x + 1;
+    
+            /* exit 1 for success! */
+            return 1;
+        }
+        '''
+        lexer = guess_lexer(code)
+>       assert lexer.__class__.__name__ == 'CLexer'
+E       AssertionError: assert 'DtdLexer' == 'CLexer'
+E         
+E         - CLexer
+E         + DtdLexer
+
+tests/test_guess.py:175: AssertionError
+___________________________ test_guess_carbon_lexer ____________________________
+
+    def test_guess_carbon_lexer():
+        code = '''
+        package Sorting api;
+    
+        abstract class C {
+          var a: i32;
+        }
+    
+        base class B {
+          var value_b: i32;
+        }
+    
+        impl JustX as X {}
+        '''
+        lexer = guess_lexer(code)
+>       assert lexer.__class__.__name__ == 'CarbonLexer'
+E       AssertionError: assert 'DtdLexer' == 'CarbonLexer'
+E         
+E         - CarbonLexer
+E         + DtdLexer
+
+tests/test_guess.py:192: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_cmdline.py::test_C_opt - AssertionError: assert 'text' == '...
+FAILED tests/test_guess.py::test_guess_lexer_brainfuck - AssertionError: asse...
+FAILED tests/test_guess.py::test_guess_lexer_forth - AssertionError: assert '...
+FAILED tests/test_guess.py::test_guess_lexer_modula2 - AssertionError: assert...
+FAILED tests/test_guess.py::test_guess_lexer_unicon - AssertionError: assert ...
+FAILED tests/test_guess.py::test_guess_lexer_ezhil - AssertionError: assert '...
+FAILED tests/test_guess.py::test_guess_lexer_gap - AssertionError: assert 'Dt...
+FAILED tests/test_guess.py::test_guess_lexer_easytrieve - AssertionError: ass...
+FAILED tests/test_guess.py::test_guess_c_lexer - AssertionError: assert 'DtdL...
+FAILED tests/test_guess.py::test_guess_carbon_lexer - AssertionError: assert ...
+10 failed, 689 passed, 7 skipped in 0.75s
+
+STDERR:

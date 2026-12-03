@@ -1,0 +1,16 @@
+diff --git a/pygments/formatters/rtf.py b/pygments/formatters/rtf.py
+index 1fbe807..bfea6b6 100644
+--- a/pygments/formatters/rtf.py
++++ b/pygments/formatters/rtf.py
+@@ -284,9 +284,8 @@ class RtfFormatter(Formatter):
+         # first pass of tokens to count lines, needed for line numbering
+         if self.linenos:
+             line_count = 0
+-            tokens = [] # for copying the token source generator
+-            for ttype, value in tokensource:
+-                tokens.append((ttype, value))
++            tokens = list(tokensource) # copy the token source generator
++            for ttype, value in tokens:
+                 if value.endswith("\n"):
+                     line_count += 1
+ 

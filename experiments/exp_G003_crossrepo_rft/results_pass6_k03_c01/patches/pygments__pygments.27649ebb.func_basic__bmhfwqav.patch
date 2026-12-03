@@ -1,0 +1,18 @@
+diff --git a/pygments/formatters/terminal.py b/pygments/formatters/terminal.py
+index 5c38805..8afa462 100644
+--- a/pygments/formatters/terminal.py
++++ b/pygments/formatters/terminal.py
+@@ -31,10 +31,10 @@ TERMINAL_COLORS = {
+     Operator.Word:      ('magenta',      'brightmagenta'),
+     Name.Builtin:       ('cyan',        'brightcyan'),
+     Name.Function:      ('green',   'brightgreen'),
+-    Name.Namespace:     ('_cyan_',      '_brightcyan_'),
+-    Name.Class:         ('_green_', '_brightgreen_'),
++    Name.Namespace:     ('cyan',        'brightcyan'),
++    Name.Class:         ('green', 'brightgreen'),
+     Name.Exception:     ('cyan',        'brightcyan'),
+-    Name.Decorator:     ('brightblack',    'gray'),
++    Name.Decorator:     ('black',    'gray'),
+     Name.Variable:      ('red',     'brightred'),
+     Name.Constant:      ('red',     'brightred'),
+     Name.Attribute:     ('cyan',        'brightcyan'),

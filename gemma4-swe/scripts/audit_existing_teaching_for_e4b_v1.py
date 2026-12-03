@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+"""Read-only crosswalk; verified solutions and faithful trainable traces differ."""
+import hashlib,json,sys,time
+from collections import Counter
+from pathlib import Path
+R=Path(__file__).resolve().parents[2];D=R/'gemma4-swe/data/improvement_program_v1';BANK=R/'gemma4-swe/data/teacher_acquisition_v1';sys.path.insert(0,str(R/'gemma4-swe/scripts'))
+from sanitize_sft_tool_schema import process_record
+from teacher_acquisition.validate_causal import causal_check
+def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+canonical=json.loads((R/'gemma4-swe/data/training_inventory_v1/canonical_trajectory_manifest.json').read_text());base=json.loads((D/'e4b_full_development_baseline_v1_result.json').read_text());wins=set(base['solved_task_ids']);split=json.loads((D/'sft_candidate4_expanded_acquisition_v1/split_manifest.json').read_text());reserved=set(split['acquisition_internal_holdout_ids'])|set(split['preservation_internal_holdout_ids']);heldout=set(json.loads((R/'gemma4-swe/data/splits/clean_heldout.json').read_text())['tasks']);rows=[]
+for rec in canonical['records']:
+ if rec.get('trajectory_kind')!='genuine_teacher_acquisition':continue
+ tid=rec['task_id'];compressed=R/rec['compressed_artifact'];raw=BANK/'teacher_acquisition_raw_v1'/tid
+ if not compressed.is_file():continue
+ record=json.loads(compressed.read_text());meta=json.loads((raw/'meta.json').read_text());elig=meta.get('eligibility',{});normalized,issues,normalizations=process_record(record,normalize=True);causal=causal_check(normalized['messages']);calls=[(i,c) for i,m in enumerate(record['messages']) for c in m.get('tool_calls',[])];submits=[(i,c) for i,c in calls if c.get('function',{}).get('name')=='submit_patch'];synthetic=[c for _,c in submits if 'synth' in c.get('id','') or c.get('function',{}).get('arguments',{}).get('note')=='harvested_verified_diff']
+ replay_path=R/'results/improvement_program_v1/teacher_patch_exact_revalidation_v1'/f'{tid}.json';replay=json.loads(replay_path.read_text()) if replay_path.is_file() else {};patch=raw/'final.diff';patchsha=sha(patch) if patch.is_file() else None;binding=replay.get('teacher_patch_sha256')==patchsha and bool(patchsha);exactpass=binding and replay.get('exact_source_teacher_resolved') is True
+ failures=[]
+ if tid in heldout:failures.append('clean_heldout_protected')
+ if tid in reserved:failures.append('historical_internal_holdout_protected')
+ if tid in wins:failures.append('E4B_full_baseline_already_passes')
+ if issues:failures.append('current_schema_rejects_export')
+ if synthetic:failures.append('synthetic_submit_is_not_observed_solver_behavior')
+ if not causal['ok']:failures.append('causal_validation_failed')
+ if not exactpass:failures.append('exact_patch_private_pass_binding_missing')
+ if not (elig.get('no_gold_exposure') is True and elig.get('oracle_exposed') is False):failures.append('canonical_gold_status_not_explicitly_clean')
+ rows.append({'task_id':tid,'teacher_source':meta.get('source'),'role':meta.get('role'),'attempt':meta.get('attempt'),'canonical_meta_sha256':sha(raw/'meta.json'),'compressed_sha256':sha(compressed),'raw_patch_sha256':patchsha,'canonical_no_gold':elig.get('no_gold_exposure'),'canonical_oracle_exposed':elig.get('oracle_exposed'),'E4B_full_baseline':'PASS' if tid in wins else 'FAIL','private_replay_pass_same_patch':exactpass,'native_schema_valid_after_safe_normalization':not issues,'safe_normalizations':normalizations,'schema_errors':[x['error'] for x in issues],'synthetic_submit_calls':len(synthetic),'tool_calls':len(calls),'recorded_edit_calls':sum(c['function']['name']=='edit_file' for _,c in calls),'recorded_write_calls':sum(c['function']['name']=='write_file' for _,c in calls),'causal_heuristic_valid':causal['ok'],'old_holdout_protected':tid in reserved,'training_eligible':not failures,'blocked_reasons':failures,'next_use':'preserve original; inspect genuine recorded decision prefixes and exact replay before creating separately labelled partial-decision data; never invent native submit'})
+counts=Counter(reason for r in rows for reason in r['blocked_reasons']);report={'created_utc':time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime()),'scope':'existing genuine acquisition exports crosswalk against E4B, not approval for training','genuine_acquisition_records':len(rows),'sources':dict(Counter(r['teacher_source'] for r in rows)),'canonical_explicit_no_gold':sum(r['canonical_no_gold'] is True and r['canonical_oracle_exposed'] is False for r in rows),'same_patch_private_replay_pass':sum(r['private_replay_pass_same_patch'] for r in rows),'E4B_full_fail_teacher_replay_pass':sum(r['E4B_full_baseline']=='FAIL' and r['private_replay_pass_same_patch'] for r in rows),'synthetic_submit_examples':sum(r['synthetic_submit_calls']>0 for r in rows),'native_schema_valid_after_safe_normalization':sum(r['native_schema_valid_after_safe_normalization'] for r in rows),'full_trace_training_eligible':sum(r['training_eligible'] for r in rows),'blocked_counts':dict(counts),'rows':rows,'gold_scripted_corpora_separate':{n:len(list((R/'gemma4-swe/data'/n).glob('*.json'))) for n in ['gold_oracle_sft','trajectories_s4','trajectories_oracle_rejected']},'codex_teacher_note':'Other genuine completed Codex solves exist; custom tool traces require their own supported conversion/provenance audit. Verified patch does not imply current-tool trace. See codex_teacher_batches_summary_v1.md.','no_source_artifacts_modified':True,'clean_heldout_not_read':True};(D/'existing_teaching_for_e4b_v1.json').write_text(json.dumps(report,indent=2)+'\n');print(json.dumps({k:v for k,v in report.items() if k!='rows'},indent=2))
+if __name__=='__main__':pass

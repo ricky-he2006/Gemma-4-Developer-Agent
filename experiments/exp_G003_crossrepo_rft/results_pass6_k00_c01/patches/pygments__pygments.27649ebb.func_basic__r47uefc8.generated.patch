@@ -1,0 +1,18 @@
+diff --git a/pygments/lexers/markup.py b/pygments/lexers/markup.py
+index 970efea..b7db697 100644
+--- a/pygments/lexers/markup.py
++++ b/pygments/lexers/markup.py
+@@ -904,10 +904,9 @@ class WikitextLexer(RegexLexer):
+ 
+     def nowiki_tag_rules(tag_name):
+         return [
+-            (rf'(?i)(</)({tag_name})(\s*)(>)', bygroups(Punctuation,
+-             Name.Tag, Whitespace, Punctuation), '#pop'),
+-            include('entity'),
+-            include('text'),
++            (rf'(?i)(<{tag_name})(\s*)(>)', bygroups(Name.Tag, Whitespace, Punctuation), '#push'),
++            (rf'(?si).+?(?=</{tag_name}\\s*>)', Text, 'nowiki_content'),
++            (rf'(?i)(</)({tag_name})(\s*)(>)', bygroups(Punctuation, Name.Tag, Whitespace, Punctuation), '#pop'),
+         ]
+ 
+     def plaintext_tag_rules(tag_name):

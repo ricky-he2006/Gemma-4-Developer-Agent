@@ -1,0 +1,13 @@
+{
+  "source_submission": "/home/rickyhe2006/Documents/Gemma-4-Developer-Agent/submissions/e4b_ttc_arm4_2",
+  "adapter": null,
+  "kaggle_public": 0.05,
+  "kaggle_note": "baseline-first 2-stage, no LoRA; also local dev91 12/91=13.2%",
+  "protocol": "val32+ext16, 24/24/3min/30s (sampling unchanged 0.1/0.4)",
+  "budgets": {
+    "max_time_minutes": 3.0,
+    "max_tool_calls": 24,
+    "max_turns": 24,
+    "timeout_seconds": 30
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "budgets": {
+    "max_time_minutes": 3.0,
+    "max_tool_calls": 24,
+    "max_turns": 24,
+    "timeout_seconds": 30
+  },
+  "g001_submission": "submissions/exp_G001_e4b_sft82_kaggle",
+  "g001_eval_config_sha256": "75d8ac5af54504499c3cdf61323a3c390f69c21028e42cee7d2ba6428e5c2721",
+  "prompt_bytes_unchanged": true,
+  "ADK_VALIDATION": "OK",
+  "v2b_submission": "submissions/exp_G003_crossrepo_rft",
+  "v2b_eval_config_sha256": "75d8ac5af54504499c3cdf61323a3c390f69c21028e42cee7d2ba6428e5c2721"
+}

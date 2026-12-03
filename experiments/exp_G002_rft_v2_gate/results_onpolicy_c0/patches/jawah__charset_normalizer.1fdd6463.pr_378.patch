@@ -1,0 +1,13 @@
+diff --git a/charset_normalizer/models.py b/charset_normalizer/models.py
+index 09492a9..8b3c206 100644
+--- a/charset_normalizer/models.py
++++ b/charset_normalizer/models.py
+@@ -75,7 +75,7 @@ class CharsetMatch:
+     def __str__(self) -> str:
+         # Lazy Str Loading
+         if self._string is None:
+-            self._string = str(self._payload, self._encoding, "strict")
++            self._string = str(self._payload, iana_name(self._encoding), "strict")
+         return self._string
+ 
+     def __repr__(self) -> str:

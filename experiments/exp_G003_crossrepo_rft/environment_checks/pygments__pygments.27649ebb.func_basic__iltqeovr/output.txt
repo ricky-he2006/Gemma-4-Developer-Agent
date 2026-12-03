@@ -1,0 +1,81 @@
+STDOUT:
+........................................................................ [  2%]
+........................................................................ [  5%]
+........................................................................ [  8%]
+........................................................................ [ 11%]
+........................................................................ [ 14%]
+........................................................................ [ 17%]
+........................................................................ [ 20%]
+........................................................................ [ 23%]
+........................................................................ [ 26%]
+........................................................................ [ 29%]
+........................................................................ [ 32%]
+........................................................................ [ 35%]
+.....................F.................................................. [ 38%]
+........................................................................ [ 41%]
+........................................................................ [ 44%]
+........................................................................ [ 47%]
+........................................................................ [ 50%]
+........................................................................ [ 53%]
+........................................................................ [ 56%]
+........................................................................ [ 59%]
+........................................................................ [ 62%]
+........................................................................ [ 65%]
+........................................................................ [ 68%]
+........................................................................ [ 71%]
+........................................................................ [ 74%]
+........................................................................ [ 77%]
+........................................................................ [ 80%]
+........................................................................ [ 83%]
+........................................................................ [ 86%]
+........................................................................ [ 89%]
+........................................................................ [ 92%]
+........................................................................ [ 95%]
+.......................................................ss...ss.......... [ 98%]
+..ss...ss....................                                            [100%]
+=================================== FAILURES ===================================
+____________________ test_lexer_classes[MSDOSSessionLexer] _____________________
+
+cls = <class 'pygments.lexers.shell.MSDOSSessionLexer'>
+
+    @pytest.mark.parametrize('cls', lexers._iter_lexerclasses(plugins=False))
+    def test_lexer_classes(cls):
+        # test that every lexer class has the correct public API
+        assert isinstance(cls.name, str)
+        for attr in 'aliases', 'filenames', 'alias_filenames', 'mimetypes':
+            assert hasattr(cls, attr)
+            assert isinstance(getattr(cls, attr), list), \
+                f"{cls}: {attr} attribute wrong"
+        assert isinstance(cls.url, str), \
+            (f"Lexer class {cls.__name__} is missing the `url` attribute. "
+             "Please add it to provide a link to the language's homepage "
+             "for the Pygments documentation (or set it to an empty "
+             "string if this doesn't make sense for the lexer).")
+        assert isinstance(cls.version_added, str), \
+            (f"Lexer class {cls.__name__} is missing the `version_added` attribute. "
+             f"Please add `version_added = '{major}.{minor+1}'` to the class definition.")
+        if cls.version_added:
+            assert re.fullmatch(r"\d+\.\d+", cls.version_added), \
+                (f"Lexer class {cls.__name__} has a wrong version_added attribute. "
+                 "It should be a version number like <major>.<minor> (but not "
+                 "<major>.<minor>.<micro>).")
+        if cls._example is not None:
+            assert isinstance(cls._example, str)
+            p = (
+                pathlib.Path(inspect.getabsfile(pygments)).parent.parent
+                / "tests"
+                / "examplefiles"
+                / cls._example
+            )
+>           assert p.is_file(), f"Example file {p} not found"
+E           AssertionError: Example file /workspace/tests/examplefiles/doscon/session not found
+E           assert False
+E            +  where False = is_file()
+E            +    where is_file = PosixPath('/workspace/tests/examplefiles/doscon/session').is_file
+
+tests/test_basic_api.py:71: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_basic_api.py::test_lexer_classes[MSDOSSessionLexer] - Asser...
+1 failed, 2396 passed, 8 skipped in 2.77s
+
+STDERR:

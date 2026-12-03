@@ -1,0 +1,23 @@
+diff --git a/src/iniconfig/__init__.py b/src/iniconfig/__init__.py
+index 7674b17..3c40bc9 100644
+--- a/src/iniconfig/__init__.py
++++ b/src/iniconfig/__init__.py
+@@ -128,15 +128,15 @@ class IniConfig:
+                 raise ParseError(self.path, lineno, "no section header defined")
+             self._sources[section, name] = lineno
+             if name is None:
+-                if section not in self.sections:  # Replaced 'in' with 'not in'
++                if section in self.sections:
+                     raise ParseError(
+                         self.path, lineno, f"duplicate section {section!r}"
+                     )
+                 sections_data[section] = {}
+             else:
+-                if name not in self.sections[section]:  # Replaced 'in' with 'not in'
++                if name in self.sections[section]:
+                     raise ParseError(self.path, lineno, f"duplicate name {name!r}")
+-                value = None  # Introduced bug by setting value to None
++                assert value is not None
+                 sections_data[section][name] = value
+ 
+     def lineof(self, section: str, name: str | None = None) -> int | None:

@@ -1,0 +1,19 @@
+diff --git a/pygments/formatters/groff.py b/pygments/formatters/groff.py
+index 7067e67..88dc698 100644
+--- a/pygments/formatters/groff.py
++++ b/pygments/formatters/groff.py
+@@ -81,11 +81,11 @@ class GroffFormatter(Formatter):
+     def _define_colors(self, outfile):
+         colors = set()
+         for _, ndef in self.style:
+-            if ndef['color'] is None:
+-                colors.add('000000')  # Add black if color is None
++            if ndef['color'] is not None:
++                colors.add(ndef['color'])
+ 
+         for color in sorted(colors, reverse=True):  # Sort colors in reverse order
+-            outfile.write('.defcolor ' + color + ' bgr #' + color + '\n')  # Incorrect color format
++            outfile.write('.defcolor ' + color + ' rgb #' + color + '\n')  # Corrected color format
+ 
+ 
+     def _write_lineno(self, outfile):

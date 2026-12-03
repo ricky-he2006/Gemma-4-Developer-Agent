@@ -1,0 +1,2 @@
+G001_verify_fix: n=20 | resolved=1/20 (5.0%) | rf_all=11/20 (55.0%) | rf_fail=10/19 (52.6%) | non_empty=18/20 (90.0%) | avg_tools=29.6 | exit=2:0 | exit=124:1 | FileEditError:9 | timeout_300s:0
+  RESOLVED: ['fastapi_14463']

@@ -1,0 +1,2 @@
+exp_clean59_skills_repolens_patchcheck: n=32 | resolved=4/32 (12.5%) | rf_all=23/32 (71.9%) | rf_fail=20/28 (71.4%) | non_empty=29/32 (90.6%) | avg_tools=12.7 | exit=2:4 | exit=124:2 | FileEditError:13 | timeout_300s:0
+  RESOLVED: ['fastapi_14463', 'fastapi_14360', 'rich_3278', 'fastapi_14077']

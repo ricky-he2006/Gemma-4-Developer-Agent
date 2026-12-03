@@ -1,0 +1,17 @@
+diff --git a/pygments/lexer.py b/pygments/lexer.py
+index 3061964..7813327 100644
+--- a/pygments/lexer.py
++++ b/pygments/lexer.py
+@@ -133,10 +133,10 @@ class Lexer(metaclass=LexerMeta):
+ 
+     #: URL of the language specification/definition. Used in the Pygments
+     #: documentation. Set to an empty string to disable.
+-    url = None
++    url = ""
+ 
+     #: Version of Pygments in which the lexer was added.
+-    version_added = None
++    version_added = ""
+ 
+     #: Example file name. Relative to the ``tests/examplefiles`` directory.
+     #: This is used by the documentation generator to show an example.

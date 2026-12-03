@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/data.py b/pygments/lexers/data.py
+index ff3663d..911782a 100644
+--- a/pygments/lexers/data.py
++++ b/pygments/lexers/data.py
+@@ -387,7 +387,7 @@ class YamlLexer(ExtendedRegexLexer):
+             # line breaks
+             (r'\n+', Whitespace),
+             # document start and document end indicators
+-            (r'^(?=---|\.\.\.)', something(Name.Namespace), '#pop:3'),
++            (r'^(?=---|\.\.\.)', Token.DocumentStart, '#pop:3'),
+             # indentation spaces (we may leave the block line state here)
+             (r'^[ ]*', parse_plain_scalar_indent(Whitespace), '#pop'),
+         ],

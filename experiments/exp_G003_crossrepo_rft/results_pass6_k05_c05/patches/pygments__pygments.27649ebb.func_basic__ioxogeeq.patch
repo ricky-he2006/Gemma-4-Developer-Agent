@@ -1,0 +1,23 @@
+diff --git a/pygments/formatters/html.py b/pygments/formatters/html.py
+index 38c10fa..e80376b 100644
+--- a/pygments/formatters/html.py
++++ b/pygments/formatters/html.py
+@@ -579,12 +579,13 @@ class HtmlFormatter(Formatter):
+             args = list(arg)
+ 
+         def prefix(cls):
+-            if cls:
+-                cls = cls + '.'
+-            tmp = []
++            # cls is the base token class, e.g., 'hll'
++            selectors = []
+             for arg in args:
+-                tmp.append((arg and ' ' + arg or '') + cls)
+-            return ' '.join(tmp)
++                # arg is a user-provided prefix, e.g., '.foo'
++                # We construct 'arg + ' + cls' to form selectors like '.foo .hll'
++                selectors.append(f'{arg} {cls}')
++            return ", ".join(selectors)
+ 
+         return prefix
+ 

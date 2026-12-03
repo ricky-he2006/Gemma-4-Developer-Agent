@@ -1,0 +1,27 @@
+# Patcher sub-agent (Stage 2 of the E4B TTC pipeline).
+#
+# Fresh context (include_contents: none) on EVERY call: it sees only the issue
+# and the localization (templated from session.state), never prior candidates
+# or the parent's history. This makes K sequential calls independent
+# best-of-K samples at temperature 0.5. It reads and edits only; it never
+# runs commands or tests, so a patcher call cannot loop.
+
+name: patcher
+
+model: gemma-4-e4b-it-qat-w4a16-ct
+
+description: >
+  Patch stage. Call it up to 4 times with request "fix now", each time from
+  a CLEAN workspace (after `git checkout -- . && git clean -fd`). It reads the localized
+  target region and makes exactly ONE minimal edit_file. It never runs
+  commands or tests. Reply "done" when finished.
+
+instruction: !include ../prompts/patcher.md
+
+include_contents: none
+
+tools:
+  - read_file
+  - edit_file
+
+generate_content_config: !include ../configs/sampling_patcher.yaml

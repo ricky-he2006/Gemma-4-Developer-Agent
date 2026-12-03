@@ -1,0 +1,9 @@
+{
+  "after": "frozen_g001_ladder (budget28 + G005)",
+  "target": "e4b_ttc_arm4_2_clean59 + adapters/e4b_clean59_v1",
+  "kaggle_ref_note": "submission that scored 0.08 public (arm4_3_clean59 message); local dir is arm4_2_clean59",
+  "eval": "full val32 (32 tasks) under Kaggle-safe 24/24/3min/30s AND optionally original 60/5min for comparison",
+  "ext16": "also run ext16 for /48 combined vs G001 7/48",
+  "protected": "will NOT modify submission.zip / challenger / onpolicy / G001 adapters",
+  "queued_at": "2026-11-30T19:00:06.107349+00:00"
+}

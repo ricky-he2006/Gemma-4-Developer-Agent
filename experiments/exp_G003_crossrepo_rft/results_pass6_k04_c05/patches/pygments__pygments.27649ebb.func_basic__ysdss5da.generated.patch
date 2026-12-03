@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/prql.py b/pygments/lexers/prql.py
+index f4643bf..c9d26b8 100644
+--- a/pygments/lexers/prql.py
++++ b/pygments/lexers/prql.py
+@@ -52,7 +52,7 @@ class PrqlLexer(RegexLexer):
+ 
+     def fstring_rules(ttype):
+         return [
+-            (r'\{', String.Interpol),
++            (r'\{', Punctuation),
+             (r'\}', String.Interpol, 'expr-inside-fstring'),
+             (r'[^\\\'"{}\n]+', ttype),
+             (r'[\'"\\]', ttype),

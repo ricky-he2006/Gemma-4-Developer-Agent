@@ -1,0 +1,8 @@
+name: gemma4_e4b_sb008_ladder
+agent_class: SequentialAgent
+description: >
+  3-stage ladder: locked Stage1 v2@0.1 → G001 clean@0.5 → v2 rescue@0.3.
+sub_agents:
+  - config_path: sub_agents/baseline_solver.yaml
+  - config_path: sub_agents/fresh_escalation_solver.yaml
+  - config_path: sub_agents/rescue_solver.yaml

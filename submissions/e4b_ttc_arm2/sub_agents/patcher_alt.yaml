@@ -1,0 +1,11 @@
+name: patcher_alt
+agent_class: LlmAgent
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: "Stage 2 Patcher 3: alternate root cause."
+instruction: !include ../prompts/patcher_alt.md
+output_key: patch_3
+include_contents: none
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+tools: []
+generate_content_config: !include ../configs/sampling_patcher.yaml

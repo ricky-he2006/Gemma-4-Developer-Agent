@@ -1,0 +1,8 @@
+name: gemma4_e4b_sb019_v2_clean_then_g001
+agent_class: SequentialAgent
+description: >
+  Stage1 locked v2; Stage2 v2 clean-tree escalation; Stage3 G001 clean-tree last chance.
+sub_agents:
+  - config_path: sub_agents/baseline_solver.yaml
+  - config_path: sub_agents/clean_v2_escalation.yaml
+  - config_path: sub_agents/fresh_escalation_solver.yaml

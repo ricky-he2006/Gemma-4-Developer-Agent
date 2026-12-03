@@ -1,0 +1,15 @@
+diff --git a/pygments/lexers/data.py b/pygments/lexers/data.py
+index ff3663d..6b1230a 100644
+--- a/pygments/lexers/data.py
++++ b/pygments/lexers/data.py
+@@ -118,6 +118,10 @@ class YamlLexer(ExtendedRegexLexer):
+         """Process an empty line in a block scalar."""
+         def callback(lexer, match, context):
+             text = match.group()
++            if text == '---':
++                yield match.start(), Text.DASH_DASH_DASH, text
++                context.pos = match.end()
++                return
+             if (context.block_scalar_indent is None or
+                     len(text) <= context.block_scalar_indent):
+                 if text:

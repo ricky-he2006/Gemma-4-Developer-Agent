@@ -1,0 +1,12 @@
+# Per-task budgets — e4b_ttc_v3.
+# Same 4.5-minute ceiling as the E4B baseline (public evidence: ~4.5 min is
+# the sweet spot; longer budgets blow the global 12-hour cap over ~120
+# hidden tasks). v3 stage targets: locate <=3s, read <=10s, edit <=45s,
+# verify <=30s, submit immediately on pass; repair <=60s max 2 rounds.
+# A timeout still yields the working-tree diff via the harness fallback
+# extraction.
+evaluation:
+  max_time_minutes: 4.5
+  max_tool_calls: 60
+  max_turns: 100
+  timeout_seconds: 120

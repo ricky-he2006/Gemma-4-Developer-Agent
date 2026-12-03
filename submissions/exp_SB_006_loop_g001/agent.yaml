@@ -1,0 +1,7 @@
+name: gemma4_e4b_sb006_loop_g001
+agent_class: SequentialAgent
+description: >
+  Stage1 locked v2; Stage2 LoopAgent(max 2) with G001 clean-tree repair.
+sub_agents:
+  - config_path: sub_agents/baseline_solver.yaml
+  - config_path: sub_agents/escalation_loop.yaml

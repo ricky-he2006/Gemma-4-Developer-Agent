@@ -1,0 +1,2 @@
+exp_SB_004_t2: n=10 | resolved=2/10 (20.0%) | rf_all=6/10 (60.0%) | rf_fail=4/8 (50.0%) | non_empty=7/10 (70.0%) | avg_tools=29.0 | exit=2:1 | exit=124:0 | FileEditError:5 | timeout_300s:0
+  RESOLVED: ['fastapi_14463', 'fastapi_14077']

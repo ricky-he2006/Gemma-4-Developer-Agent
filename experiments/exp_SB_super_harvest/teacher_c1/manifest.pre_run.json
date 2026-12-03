@@ -1,0 +1,135 @@
+{
+  "experiment_id": "exp_SB_super_harvest_dev91_c1",
+  "pre_run": true,
+  "cloud_provider": "NVIDIA NIM",
+  "cloud_model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "base_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "checkpoint_sha256": null,
+  "cloud_weights_accessible": false,
+  "prompt_sha256": "2e8d5d4bfb0994b451ef9fa3f65aa61a39086e655dc71b14fd54df0e5bfa06ea",
+  "agent_config_sha256": "66e6930bcb2f666531e94328031cebe4dfad351119a530445e3e0a3305eb80b7",
+  "evaluation_config_sha256": "eeb2ee288e397c722341a05615b5476ab0745bc9eade8ac597751eff75d2ff26",
+  "task_ids": [
+    "fastapi_12942",
+    "fastapi_14186",
+    "fastapi_14349",
+    "fastapi_14448",
+    "fastapi_14492",
+    "fastapi_14794",
+    "fastapi_15030",
+    "fastapi_5077",
+    "requests_6629",
+    "requests_7433",
+    "rich_3063",
+    "rich_3454",
+    "rich_3518",
+    "rich_3782",
+    "rich_3944"
+  ],
+  "task_snapshots": {
+    "fastapi_12942": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_12942.tgz",
+      "sha256": "68f9786237a6b5cc811190e95f8d45045d850aa09f77cb8be71e6bfd8e900a2a",
+      "size": 218214164
+    },
+    "fastapi_14186": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_14186.tgz",
+      "sha256": "520fd9eefa0dd456b5890060a0c81233a00e4265a40bb7ad59c27353265ddb73",
+      "size": 219855457
+    },
+    "fastapi_14349": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_14349.tgz",
+      "sha256": "e72bbdf63c215f098c4292b9a86a2fe51ffcc5620822c0fa0405d02086b3dd21",
+      "size": 223856841
+    },
+    "fastapi_14448": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_14448.tgz",
+      "sha256": "e55e18bfe8898bc48d5d4bef142df124ffeb8177195794065504d125b63b4ce6",
+      "size": 228973594
+    },
+    "fastapi_14492": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_14492.tgz",
+      "sha256": "fa019abdb1ebb5197112f89b193c63d6989b9c2194ff4aefecd44325ac611ec1",
+      "size": 243895110
+    },
+    "fastapi_14794": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_14794.tgz",
+      "sha256": "2c884208305059c5b6954d0a8a270c725fa5ec088a19abc6ee0e26b9379288ce",
+      "size": 254845131
+    },
+    "fastapi_15030": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_15030.tgz",
+      "sha256": "56e1f1719bb8b5562bafdb114e6b923c9f129adcfae1c99b219a060867b95755",
+      "size": 276171027
+    },
+    "fastapi_5077": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_5077.tgz",
+      "sha256": "3dd1240032ef7253cb3de857a68167eebfae91ae573f30d5366ee3d52c78a2cc",
+      "size": 228535317
+    },
+    "requests_6629": {
+      "path": "gemma-4-developer-agent/snapshots/requests_6629.tgz",
+      "sha256": "053f2ea73cb7b604f535ee2eabe596dae9df9d7ff54a365d62b4ff0bebab7115",
+      "size": 36361445
+    },
+    "requests_7433": {
+      "path": "gemma-4-developer-agent/snapshots/requests_7433.tgz",
+      "sha256": "96292b6471c5f428feedcbf65a013c234ac9e2a0ced8b802d7450720ba9d22f3",
+      "size": 37233814
+    },
+    "rich_3063": {
+      "path": "gemma-4-developer-agent/snapshots/rich_3063.tgz",
+      "sha256": "fcf1bc1b3e7399bd71c14981d31b776a12ecdd3c3d8312a655e1777eb587d5d7",
+      "size": 90756400
+    },
+    "rich_3454": {
+      "path": "gemma-4-developer-agent/snapshots/rich_3454.tgz",
+      "sha256": "d1e26515fa5256e5489098336a276832fa98a2bb23f3e0191adb384159310cc7",
+      "size": 92751017
+    },
+    "rich_3518": {
+      "path": "gemma-4-developer-agent/snapshots/rich_3518.tgz",
+      "sha256": "5d06230e466c59188b4d99275ea5a0546124e66ac2a050253ebf038dec5ad70d",
+      "size": 94172517
+    },
+    "rich_3782": {
+      "path": "gemma-4-developer-agent/snapshots/rich_3782.tgz",
+      "sha256": "7bf98038a7fc6ea522b38d840c1a0e56b5f528f30fe6565cf52247af9afa97f1",
+      "size": 95297176
+    },
+    "rich_3944": {
+      "path": "gemma-4-developer-agent/snapshots/rich_3944.tgz",
+      "sha256": "d11cc9819e39a7c9297ef338c3ae4890e62160318cc06cbd4e79e9ce1cde34ee",
+      "size": 96523552
+    }
+  },
+  "tool_policy_guard": null,
+  "context_compaction": {
+    "compaction_interval": 15,
+    "token_threshold": 14336,
+    "event_retention_size": 5,
+    "overlap_size": 2
+  },
+  "configuration_sha256": {
+    "eval_config.yaml": "eeb2ee288e397c722341a05615b5476ab0745bc9eade8ac597751eff75d2ff26",
+    "agent.yaml": "66e6930bcb2f666531e94328031cebe4dfad351119a530445e3e0a3305eb80b7",
+    "sub_agents/baseline_solver.yaml": "20b39ee8b3118d64ce953119e75fe1f726cc5affacef3c07a2ae53574ea5f092",
+    "sub_agents/fresh_escalation_solver.yaml": "e552760977560cbe4640a58f22636abc7ebbaad0e10880b0244baef8697e97aa",
+    "prompts/system.md": "2e8d5d4bfb0994b451ef9fa3f65aa61a39086e655dc71b14fd54df0e5bfa06ea",
+    "prompts/escalation_solver.md": "d396713a11ae05ae3f11eb3a5fc22f9a799468d581670df57b6cf6dfe1a8dbad",
+    "prompts/baseline_solver.md": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f",
+    "configs/sampling.yaml": "26c8439e45219f59fd502010ec59cd1371dba2fa1d6f321067c9c901d6e3ef3f",
+    "configs/sampling_escalation.yaml": "8ed12c61bff0eccf5b902c8a14b3265e64e1b2dbd028326c4ce29ffa587c9685"
+  },
+  "runner_sha256": "6724db5e12728acb9badfd86e8673f030655e9a0163ae60c4b43b1fe729a9eca",
+  "split": "DEVELOPMENT",
+  "gold_exposed_to_agent": false,
+  "harvest_knobs": {
+    "max_turns": 24,
+    "max_tool_calls": 24,
+    "max_tokens": 8192,
+    "reasoning_effort": "low",
+    "baseline_only": true,
+    "arm4_3_prompts_untouched": true
+  }
+}

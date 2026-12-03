@@ -1,0 +1,28 @@
+diff --git a/pygments/lexers/business.py b/pygments/lexers/business.py
+index f93e2ae..f1d9dff 100644
+--- a/pygments/lexers/business.py
++++ b/pygments/lexers/business.py
+@@ -501,19 +501,10 @@ class OpenEdgeLexer(RegexLexer):
+     }
+ 
+     def analyse_text(text):
+-        """Try to identify OpenEdge ABL based on a few common constructs."""
+-        result = 0
+-
+-        if 'END.' in text:
+-            result -= 0.05
+-
+-        if 'END PROCEDURE.' not in text:
+-            result += 0.05
+-
+-        if 'ELSE DO:' in text:
+-            result -= 0.05
+-
+-        return result + 1
++        """Try to identify OpenEdge ABL based on a few strong constructs."""
++        if 'END.' in text or 'END PROCEDURE.' in text or 'DEFINE' in text:
++            return 1.0
++        return 0.0
+ 
+ 
+ class GoodDataCLLexer(RegexLexer):

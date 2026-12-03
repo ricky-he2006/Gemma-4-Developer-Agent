@@ -1,0 +1,12 @@
+{
+  "prompt_sha256": {
+    "prompts/system.md": "2e8d5d4bfb0994b451ef9fa3f65aa61a39086e655dc71b14fd54df0e5bfa06ea",
+    "prompts/baseline_solver.md": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f"
+  },
+  "arm4_3_prompt_match": true,
+  "model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "max_turns": 24,
+  "max_tokens": 8192,
+  "reasoning_effort": "low",
+  "baseline_only": true
+}

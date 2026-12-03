@@ -1,0 +1,35 @@
+# Root agent — paired91 Arm A (BASE 31B, no LoRA).
+#
+# Paired 91-task DEV benchmark, 2026-11-22. Identical scaffold to Arm B
+# (paired91_lora_v1) except the `adapter:` line and the adapters/ dir.
+#
+# vs candidate_C scaffold (repro_baseline_v1_candidate_C_20261112):
+#   - get_code_subgraph REMOVED from the tool list (vLLM list-arg tool-call
+#     hang risk; prompt never references it, so no prompt change needed)
+#   - 8 tools, otherwise unchanged
+#
+# Contract (gemma-4-developer-agent/HARNESS_README.md):
+#   - single base model: gemma-4-31b-it-qat-w4a16-ct
+#   - !include paths relative to the including file
+
+name: gemma4_swe_v2
+
+model: gemma-4-31b-it-qat-w4a16-ct
+
+description: >
+  Fast autonomous SWE agent: triage, minimal edit, targeted test, submit —
+  within a 4.5 minute budget.
+
+instruction: !include prompts/system.md
+
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - search_similar_code
+  - get_code_neighbors
+
+generate_content_config: !include configs/sampling.yaml

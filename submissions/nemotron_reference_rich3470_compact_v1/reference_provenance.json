@@ -1,0 +1,7 @@
+{
+  "task_id": "rich_3470",
+  "reference_patch_sha256": "635423327ca5ce8084ec64c6645aaeaf84cba64ffb2fd25fca311106345a7db4",
+  "data_role": "ORACLE_REFERENCE_SUPERVISED_TEACHER",
+  "gold_exposed": true,
+  "private_tests_supplied": false
+}

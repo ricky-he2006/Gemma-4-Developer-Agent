@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "name": "exp_clean59_skills_t02",
+    "card_file": "exp_clean59_skills_t02.md",
+    "kaggle_public": "\u2014 (local ablation; no auto-upload)",
+    "expected_kaggle": "\u2014",
+    "status": "no-LoRA ablation; ADK_OK; 120h=SAFE",
+    "package": "/home/rickyhe2006/Documents/Gemma-4-Developer-Agent/submissions/exp_clean59_skills_t02",
+    "notes": "single-variable ablation vs Step4 skills control"
+  },
+  "val32": {
+    "panel": "val32",
+    "n": 32,
+    "resolved": 2,
+    "resolved_ids": [
+      "fastapi_14463",
+      "fastapi_14077"
+    ],
+    "right_file_pct": 65.625,
+    "nonempty_pct": 90.625,
+    "file_edit_error": 16,
+    "timeout_or_bad_exit": 12,
+    "avg_tools": 15.0,
+    "mean_sec_task": 177.12209210544825,
+    "mean_sec_n": 32,
+    "proj_120_hours": 5.904069736848275,
+    "proj_flag": "SAFE"
+  },
+  "ext16": {
+    "panel": "ext16",
+    "n": 16,
+    "resolved": 3,
+    "resolved_ids": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": null,
+    "nonempty_pct": 87.5,
+    "file_edit_error": 6,
+    "timeout_or_bad_exit": 7,
+    "avg_tools": 13.1875,
+    "mean_sec_task": 177.68541841208935,
+    "mean_sec_n": 16,
+    "proj_120_hours": 5.922847280402978,
+    "proj_flag": "SAFE"
+  },
+  "combined": {
+    "panel": "combined48",
+    "n": 48,
+    "resolved": 5,
+    "resolved_ids_val32": [
+      "fastapi_14463",
+      "fastapi_14077"
+    ],
+    "resolved_ids_ext16": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": 65.625,
+    "nonempty_pct": 89.58333333333333,
+    "file_edit_error": 22,
+    "timeout_or_bad_exit": 19,
+    "avg_tools": 14.395833333333334,
+    "mean_sec_task": 177.30986754099527,
+    "proj_120_hours": 5.910328918033176,
+    "proj_flag": "SAFE"
+  }
+}

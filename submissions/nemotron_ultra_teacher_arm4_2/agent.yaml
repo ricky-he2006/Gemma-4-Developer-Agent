@@ -1,0 +1,14 @@
+name: nemotron_ultra_teacher_arm4_2
+agent_class: LlmAgent
+model: nvidia/nemotron-3-ultra-550b-a55b
+description: >
+  Diff-guided on-policy teacher rollout using e4b_ttc_arm4_2 Stage 1
+  baseline_solver prompt and 4-tool schema via NVIDIA NIM
+  nvidia/nemotron-3-ultra-550b-a55b.
+instruction: !include prompts/baseline_solver.md
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - submit_patch
+generate_content_config: !include configs/sampling.yaml

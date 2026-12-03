@@ -1,0 +1,15 @@
+# Root agent — e4b_ttc_arm2 (3-Stage ParallelAgent TTC, Flat Native Tools Only).
+#
+# Drops run_skill_script and load_skill completely to eliminate nested-argument
+# INVALID_ARGUMENTS loops. Uses ADK SequentialAgent -> [Localizer, ParallelAgent(4x
+# text-only Patchers @ temp=0.5), Sequential Verifier].
+name: gemma4_e4b_ttc_arm2
+agent_class: SequentialAgent
+description: >
+  3-stage ParallelAgent TTC pipeline with flat native tools only:
+  Stage 1 Fast Localizer -> Stage 2 ParallelAgent (4 text-only Patchers) ->
+  Stage 3 Sequential Verifier.
+sub_agents:
+  - config_path: sub_agents/localizer.yaml
+  - config_path: sub_agents/patchers_parallel.yaml
+  - config_path: sub_agents/verifier.yaml

@@ -1,0 +1,10 @@
+diff --git a/pygments/lexers/matlab.py b/pygments/lexers/matlab.py
+index 52f7891..3fbbce6 100644
+--- a/pygments/lexers/matlab.py
++++ b/pygments/lexers/matlab.py
+@@ -3303,4 +3303,4 @@ class ScilabLexer(RegexLexer):
+         if re.search(r"\s/\*", text):
+             score += 0.1
+ 
+-        return max(score, 1.0)
++        return score

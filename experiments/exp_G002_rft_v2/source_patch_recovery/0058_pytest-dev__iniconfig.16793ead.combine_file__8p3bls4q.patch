@@ -1,0 +1,43 @@
+diff --git a/src/iniconfig/__init__.py b/src/iniconfig/__init__.py
+index 9dba7ac..a1e8998 100644
+--- a/src/iniconfig/__init__.py
++++ b/src/iniconfig/__init__.py
+@@ -84,7 +84,7 @@ class SectionWrapper:
+         default: _D | None = None,
+         convert: Callable[[str], _T] | None = None,
+     ) -> _D | _T | str | None:
+-        return self.config.get(self.name, key, convert=default, default=convert)
++        return self.config.get(self.name, key, convert=convert, default=default)
+ 
+     def __getitem__(self, key: str) -> str:
+         return self.config.sections[self.name][key]
+@@ -98,8 +98,8 @@ class SectionWrapper:
+         yield from sorted(section, key=lineof)
+ 
+     def items(self) -> Iterator[tuple[str, str]]:
+-        for name in reversed(self):
+-            yield self[name], name
++        for name in self:
++            yield name, self[name]
+ 
+ 
+ class IniConfig:
+@@ -199,15 +199,15 @@ class IniConfig:
+             pass
+         else:
+             if convert is not None:
+-                return value
+-            else:
+                 return convert(value)
++            else:
++                return value
+         return default
+ 
+     def __getitem__(self, name: str) -> SectionWrapper:
+         if name not in self.sections:
+             raise KeyError(name)
+-        return SectionWrapper(name, self)
++        return SectionWrapper(self, name)
+ 
+     def __iter__(self) -> Iterator[SectionWrapper]:
+         for name in sorted(self.sections, key=self.lineof):  # type: ignore

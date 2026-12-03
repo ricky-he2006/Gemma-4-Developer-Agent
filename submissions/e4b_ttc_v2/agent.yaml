@@ -1,0 +1,59 @@
+# Root agent — e4b_ttc_v2 (E4B Agentless + Test-Time-Compute pipeline).
+#
+# Design (2026-11-23): v2 rebuild after the v1 smoke run (4/4 Stage-1
+# failures: E4B skipped the /tmp/locate.py heredoc and Stage 2 hallucinated
+# paths). Root-cause fixes:
+#   - Stage 1 localize: `localizer` sub-agent (fresh context, output_key
+#     ttc_localization) runs the deterministic locate script through the
+#     ADK skill `locate` (see sub_agents/localizer.yaml). Targets come
+#     back as verified repo-relative paths from the script output.
+#   - Stage 2 best-of-4: `patcher` sub-agent called up to 4x from a clean
+#     workspace (temperature 0.5, include_contents none => independent
+#     samples); each candidate is verified through the ADK skill `verify`
+#     (deterministic py_compile + targeted pytest, in-sandbox).
+#   - Stage 3 repair: root applies the best candidate (or edits directly
+#     if none), then up to 2 focused repairs from the pytest tail.
+#   - Stage 4: scratch cleanup + submit_patch.
+#
+# Harness notes (verified against THIS repo's local harness):
+#   - single base model: gemma-4-e4b-it-qat-w4a16-ct
+#   - `skills:` IS supported locally (SandboxedLlmAgentConfig.skills,
+#     adk_submission/schema.py); skill paths resolve against the
+#     submission root. Root owns `verify`; localizer owns `locate`.
+#   - run_skill_script executes INSIDE the sandbox: swegemma hands the
+#     SkillToolset an AdkSandboxCodeExecutor, so skill scripts run in
+#     /workspace with the script embedded in the wrapper code.
+#   - search_similar_code / get_code_neighbors are declared here because
+#     the tool registry provides them; the v1 "Tool 'search_similar_code'
+#     not found" schema error came from E4B calling an undeclared tool.
+#   - get_code_subgraph stays removed (vLLM list-arg tool-call hang risk).
+
+name: gemma4_e4b_ttc_v2
+
+model: gemma-4-e4b-it-qat-w4a16-ct
+
+description: >
+  Three-stage test-time-compute SWE pipeline: localize once, best-of-4
+  candidate patches verified deterministically, one repair round, submit.
+
+instruction: !include prompts/system.md
+
+skills:
+  - skills/verify
+
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - get_status
+  - search_similar_code
+  - get_code_neighbors
+  - submit_patch
+  - agent_tool:
+      config_path: sub_agents/localizer.yaml
+      skip_summarization: true
+  - agent_tool:
+      config_path: sub_agents/patcher.yaml
+      skip_summarization: true
+
+generate_content_config: !include configs/sampling.yaml

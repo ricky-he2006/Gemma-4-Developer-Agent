@@ -1,0 +1,17 @@
+{
+  "file": "submission_e4b_challenger.zip",
+  "candidate": "exp_clean59_skills_repolens_patchcheck",
+  "sha256": "ba0ba4c6b1349937f1eb29cad9baa10c7a738acc5a82f093494aeaec98223ff4",
+  "bytes": 11399,
+  "val32": "4/32",
+  "ext16": "4/16",
+  "combined": "8/48",
+  "file_edit_error": 22,
+  "mean_sec_task": 179.72628278533617,
+  "proj_120_hours": 5.990876092844539,
+  "proj_flag": "SAFE",
+  "ADK_VALIDATION": "OK",
+  "lora": false,
+  "kaggle_upload": false,
+  "banked_utc": "2026-12-01T13:34:28.108334+00:00"
+}

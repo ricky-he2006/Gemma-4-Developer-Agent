@@ -1,0 +1,15 @@
+diff --git a/pygments/lexers/robotframework.py b/pygments/lexers/robotframework.py
+index a96ae3c..7ece90c 100644
+--- a/pygments/lexers/robotframework.py
++++ b/pygments/lexers/robotframework.py
+@@ -143,8 +143,9 @@ class RowTokenizer:
+         return self._tables.get(name, UnknownTable())
+ 
+     def _tokenize(self, value, index, commented, separator, heading):
++        if not value.strip() and not separator:
++            return # Skip empty or whitespace-only values that aren't separators
+         if commented:
+-            yield value, COMMENT
+         elif separator:
+             yield value, SEPARATOR
+         elif heading:

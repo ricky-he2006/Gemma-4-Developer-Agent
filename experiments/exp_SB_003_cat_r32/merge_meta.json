@@ -1,0 +1,6 @@
+{
+  "type": "cat",
+  "r": 32,
+  "lora_alpha": 64,
+  "note": "concat v2\u2295g001 along rank; alpha=64 to keep alpha/r=2"
+}

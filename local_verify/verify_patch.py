@@ -99,18 +99,18 @@ def run_one(task_id: str, mode: str, patch_text: str) -> dict | None:
     data.mkdir(parents=True)
     (data / "patch.diff").write_text(patch_text, encoding="utf-8")
 
-    env = f"-e VERIFY_MODE={mode}"
-    mounts = [
-        f"-v {PKG / 'wheels'}:/wheels:ro",
-        f"-v {PKG / 'tasks.jsonl'}:/data/tasks.jsonl:ro",
-        f"-v {PKG / 'sandbox' / 'setup.py'}:/sandbox/setup.py:ro",
-        f"-v {snap}:/data/snapshot.tgz:ro",
-        f"-v {data / 'patch.diff'}:/data/patch.diff:ro",
-        f"-v {HERE / 'in_container.py'}:/opt/verify/in_container.py:ro",
-        f"-v {outdir}:/out",
+    cmd = [
+        "run", "--rm", "--name", f"g4v_{task_id}",
+        "-e", f"VERIFY_MODE={mode}",
+        "-v", f"{PKG / 'wheels'}:/wheels:ro",
+        "-v", f"{PKG / 'tasks.jsonl'}:/data/tasks.jsonl:ro",
+        "-v", f"{PKG / 'sandbox' / 'setup.py'}:/sandbox/setup.py:ro",
+        "-v", f"{snap}:/data/snapshot.tgz:ro",
+        "-v", f"{data / 'patch.diff'}:/data/patch.diff:ro",
+        "-v", f"{HERE / 'in_container.py'}:/opt/verify/in_container.py:ro",
+        "-v", f"{outdir}:/out",
+        IMAGE, "python3", "/opt/verify/in_container.py", task_id,
     ]
-    cmd = ["run", "--rm", "--name", f"g4v_{task_id}", env, *mounts,
-           IMAGE, "python3", "/opt/verify/in_container.py", task_id]
     print(f"  {task_id} ({mode}) running...", flush=True)
     rc, out, err = docker(*cmd)
 

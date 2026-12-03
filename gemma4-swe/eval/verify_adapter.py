@@ -99,10 +99,20 @@ def live_check(base_url, base_model, adapter_model):
                      "served_model_name 'swe_lora').")
         ta = a["choices"][0]["text"].strip()
         tb = b["choices"][0]["text"].strip()
-        la = [d["token_logprob"] for d in a["choices"][0].get(
-            "logprobs", {}).get("token_logprobs", [])]
-        lb = [d["token_logprob"] for d in b["choices"][0].get(
-            "logprobs", {}).get("token_logprobs", [])]
+        def _token_lps(choice):
+            raw = (choice.get("logprobs") or {}).get("token_logprobs") or []
+            out = []
+            for d in raw:
+                if d is None:
+                    continue
+                if isinstance(d, (int, float)):
+                    out.append(float(d))
+                elif isinstance(d, dict):
+                    out.append(float(d.get("token_logprob", d.get("logprob", 0.0))))
+            return out
+
+        la = _token_lps(a["choices"][0])
+        lb = _token_lps(b["choices"][0])
         m = min(len(la), len(lb))
         delta = sum(abs(la[i] - lb[i]) for i in range(m)) / max(1, m)
         total_logprob_delta += delta

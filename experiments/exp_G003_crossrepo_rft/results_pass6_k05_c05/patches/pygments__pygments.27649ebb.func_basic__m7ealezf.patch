@@ -1,0 +1,18 @@
+diff --git a/pygments/formatters/rtf.py b/pygments/formatters/rtf.py
+index 1fbe807..05aa208 100644
+--- a/pygments/formatters/rtf.py
++++ b/pygments/formatters/rtf.py
+@@ -203,10 +203,11 @@ class RtfFormatter(Formatter):
+                 yield (ttype, value)
+             elif "\n" in value:
+                 lines = value.split("\n")
+-                for line in lines[1:]:
+-                    yield (ttype, line+"\n")
+                 if lines[0]:
+                     yield (ttype, lines[0])
++                for line in lines[1:]:
++                    yield (ttype, line+"
++")
+             else:
+                 yield (ttype, value)
+ 

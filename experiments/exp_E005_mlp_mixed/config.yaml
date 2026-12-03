@@ -1,0 +1,27 @@
+# E005: Full-Linear LoRA (MLP + Attention) on mixed-pacing curriculum (111 traces).
+rank: 16
+alpha: 32
+dropout: 0.05
+target_modules: [q_proj, k_proj, v_proj, o_proj, gate_proj, up_proj, down_proj]
+lr: 0.00002
+epochs: 2
+batch: 1
+grad_accum: 4
+warmup_ratio: 0.05
+scheduler: cosine
+weight_decay: 0.01
+max_grad_norm: 0.5
+grad_abort: 40.0
+step_loss_factor: 1.5
+seed: 1337
+bf16: true
+grad_checkpointing: true
+materialize_weights: true
+attn: sdpa
+qat: true
+max_len: 8192
+decision_windows: false
+train_sampling: random
+require_sanity: false
+include_runtime_tool_schemas: true
+strip_runtime_tool_descriptions: true

@@ -1,0 +1,12 @@
+diff --git a/pygments/lexers/graphics.py b/pygments/lexers/graphics.py
+index 284c63f..2dbce64 100644
+--- a/pygments/lexers/graphics.py
++++ b/pygments/lexers/graphics.py
+@@ -533,6 +533,7 @@ class GnuplotLexer(RegexLexer):
+     aliases = ['gnuplot']
+     filenames = ['*.plot', '*.plt']
+     mimetypes = ['text/x-gnuplot']
++    token = r'\S+'
+     version_added = '0.11'
+ 
+     tokens = {

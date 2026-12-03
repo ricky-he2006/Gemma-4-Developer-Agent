@@ -1,0 +1,2456 @@
+[
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c00:pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c00:pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 7,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "2caa9fb000d9ba5dff0781339077c60210b9b87eaddb3b706b995b502f6dec54",
+    "submit_patch_present": false,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k00_c00__pygments__pygments.27649ebb.func_basic__h1zyueux.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c00:pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "resolved": true,
+    "accepted": false,
+    "total_tools": 20,
+    "FileEditError": 7,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "c05d52bee756f77cccd0df8ac41cbce6ed6f333783a59c1a32f54fdd4deece06",
+    "submit_patch_present": false,
+    "rejection_reason": "filter"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c00:pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "resolved": true,
+    "accepted": false,
+    "total_tools": 16,
+    "FileEditError": 4,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "f1776fddfecd09d66c8cff330c07e8ee7199c9cb1e8fbef10dd02147a3079e1d",
+    "submit_patch_present": false,
+    "rejection_reason": "filter"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c00:pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 9,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "e26e50a1b7f53b5016b5df3fc658f9b3d21ad95b4369e93b091d90307a059b77",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k00_c00__pygments__pygments.27649ebb.func_basic__ubfjp4zw.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c00:pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c00:pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c00:pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c01:pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__jm8976si",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c01:pygments__pygments.27649ebb.func_basic__jm8976si",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c01:pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c01:pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c01:pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c01:pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c01:pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c01:pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c02:pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c02:pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__svysr13r",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c02:pygments__pygments.27649ebb.func_basic__svysr13r",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c02:pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__olussduu",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c02:pygments__pygments.27649ebb.func_basic__olussduu",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c02:pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__37yscb22",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c02:pygments__pygments.27649ebb.func_basic__37yscb22",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c02:pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c03:pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c03:pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 13,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "a25ceb14736a0ffab098bda39a0e77a3ee83ddc070494fc862904f2a9beb4af9",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k00_c03__pygments__pygments.27649ebb.func_basic__c9gssmqx.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c03:pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c03:pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c03:pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c03:pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c03:pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c03:pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c04:pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c04:pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c04:pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c04:pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c04:pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c04:pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 13,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "58a4ee2031762fa0f18615754623d13e4eadb6b726a260baadf941f635de7db4",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k00_c04__pygments__pygments.27649ebb.func_basic__cmo8h33f.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c04:pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c04:pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c05:pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c05:pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c05:pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c05:pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c05:pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c05:pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c05:pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "rollout": 0,
+    "attempt_id": "results_pass6_k00_c05:pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c00:pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c00:pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c00:pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c00:pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c00:pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c00:pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c00:pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c00:pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c01:pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c01:pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c01:pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c01:pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c01:pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c01:pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c01:pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c01:pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c02:pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c02:pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c02:pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c02:pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__svysr13r",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c02:pygments__pygments.27649ebb.func_basic__svysr13r",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c02:pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c02:pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c02:pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c03:pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c03:pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "resolved": true,
+    "accepted": false,
+    "total_tools": 23,
+    "FileEditError": 1,
+    "malformed_tool_calls": 2,
+    "patch_sha256": "88c2e57cecaeb993bb7c96f8cbdddcf8287e035c79185fb616925d413b0d08ba",
+    "submit_patch_present": false,
+    "rejection_reason": "filter"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c03:pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c03:pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c03:pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__olussduu",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c03:pygments__pygments.27649ebb.func_basic__olussduu",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c03:pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c03:pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c04:pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c04:pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c04:pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c04:pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c04:pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c04:pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 10,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "e26e50a1b7f53b5016b5df3fc658f9b3d21ad95b4369e93b091d90307a059b77",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k01_c04__pygments__pygments.27649ebb.func_basic__ubfjp4zw.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c04:pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c04:pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__jm8976si",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c05:pygments__pygments.27649ebb.func_basic__jm8976si",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c05:pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c05:pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c05:pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c05:pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c05:pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c05:pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__37yscb22",
+    "rollout": 1,
+    "attempt_id": "results_pass6_k01_c05:pygments__pygments.27649ebb.func_basic__37yscb22",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__svysr13r",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c00:pygments__pygments.27649ebb.func_basic__svysr13r",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c00:pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c00:pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c00:pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c00:pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c00:pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c00:pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c00:pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c01:pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c01:pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c01:pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c01:pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c01:pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c01:pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__37yscb22",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c01:pygments__pygments.27649ebb.func_basic__37yscb22",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c01:pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c02:pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c02:pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c02:pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c02:pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c02:pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 7,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "0f9a51e63b5e13665ebd3e2f3660b8da8e78edc7ea287fea56e514f15e8bc51a",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k02_c02__pygments__pygments.27649ebb.func_basic__ubfjp4zw.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c02:pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c02:pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c02:pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c03:pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c03:pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c03:pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c03:pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c03:pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c03:pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c03:pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c03:pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c04:pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__jm8976si",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c04:pygments__pygments.27649ebb.func_basic__jm8976si",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c04:pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c04:pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c04:pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 10,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "58a4ee2031762fa0f18615754623d13e4eadb6b726a260baadf941f635de7db4",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k02_c04__pygments__pygments.27649ebb.func_basic__cmo8h33f.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c04:pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c04:pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c04:pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c05:pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c05:pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c05:pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c05:pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c05:pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c05:pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c05:pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__olussduu",
+    "rollout": 2,
+    "attempt_id": "results_pass6_k02_c05:pygments__pygments.27649ebb.func_basic__olussduu",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c00:pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 14,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "a25ceb14736a0ffab098bda39a0e77a3ee83ddc070494fc862904f2a9beb4af9",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k03_c00__pygments__pygments.27649ebb.func_basic__c9gssmqx.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__jm8976si",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c00:pygments__pygments.27649ebb.func_basic__jm8976si",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c00:pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c00:pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c00:pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c00:pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c00:pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__37yscb22",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c00:pygments__pygments.27649ebb.func_basic__37yscb22",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c01:pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c01:pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c01:pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c01:pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c01:pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c01:pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c01:pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c01:pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c02:pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c02:pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "resolved": true,
+    "accepted": false,
+    "total_tools": 14,
+    "FileEditError": 4,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "2535ad9c9bc6dfc4d0cfbccd826563fa15eb1d0215fc0e862cd450d011c69db2",
+    "submit_patch_present": false,
+    "rejection_reason": "filter"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c02:pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c02:pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c02:pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 10,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "e26e50a1b7f53b5016b5df3fc658f9b3d21ad95b4369e93b091d90307a059b77",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k03_c02__pygments__pygments.27649ebb.func_basic__ubfjp4zw.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c02:pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c02:pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 9,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "58a4ee2031762fa0f18615754623d13e4eadb6b726a260baadf941f635de7db4",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k03_c02__pygments__pygments.27649ebb.func_basic__cmo8h33f.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c02:pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "resolved": true,
+    "accepted": false,
+    "total_tools": 14,
+    "FileEditError": 0,
+    "malformed_tool_calls": 1,
+    "patch_sha256": "0ba1d328515adcf9db9ed6d967fe26b840463dd37063eb21b185f72d0316e182",
+    "submit_patch_present": true,
+    "rejection_reason": "filter"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c03:pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c03:pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c03:pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c03:pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c03:pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c03:pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c03:pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c03:pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c04:pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c04:pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 7,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "c6e7b29d514bf1412c9aea230244d0785355feb2453af802367990a1d93d7456",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k03_c04__pygments__pygments.27649ebb.func_basic__h1zyueux.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c04:pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c04:pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c04:pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c04:pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c04:pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c04:pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c05:pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c05:pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c05:pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c05:pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__svysr13r",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c05:pygments__pygments.27649ebb.func_basic__svysr13r",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c05:pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__olussduu",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c05:pygments__pygments.27649ebb.func_basic__olussduu",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 11,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "488ef550fe4bdf5de153efc26b171e90d66c1c7f249858aefcb5f97a29bb7203",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k03_c05__pygments__pygments.27649ebb.func_basic__olussduu.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "rollout": 3,
+    "attempt_id": "results_pass6_k03_c05:pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c00:pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c00:pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c00:pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c00:pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c00:pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c00:pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c00:pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__37yscb22",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c00:pygments__pygments.27649ebb.func_basic__37yscb22",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c01:pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c01:pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 14,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "7c7a87cb63b92d340418bbddb3ef685e447b6f4838bc36946f77d16d23ed19d9",
+    "submit_patch_present": false,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k04_c01__pygments__pygments.27649ebb.func_basic__hxl0o3el.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c01:pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c01:pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c01:pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "resolved": true,
+    "accepted": false,
+    "total_tools": 16,
+    "FileEditError": 1,
+    "malformed_tool_calls": 2,
+    "patch_sha256": "36c3997a11af45d2ce739fea7c260f1bdcf1b1d75205e00cbf22498740d2ffb9",
+    "submit_patch_present": true,
+    "rejection_reason": "filter"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c01:pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c01:pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c01:pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 15,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "58a4ee2031762fa0f18615754623d13e4eadb6b726a260baadf941f635de7db4",
+    "submit_patch_present": false,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k04_c01__pygments__pygments.27649ebb.func_basic__cmo8h33f.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c02:pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c02:pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c02:pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c02:pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c02:pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__olussduu",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c02:pygments__pygments.27649ebb.func_basic__olussduu",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 19,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "3cd0fa02a5c33ea1e9c784b9216b13feddc1b8c5577fe0fd0349b5f2aee51217",
+    "submit_patch_present": false,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k04_c02__pygments__pygments.27649ebb.func_basic__olussduu.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c02:pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 14,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "0ba1d328515adcf9db9ed6d967fe26b840463dd37063eb21b185f72d0316e182",
+    "submit_patch_present": false,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k04_c02__pygments__pygments.27649ebb.func_basic__lg1i7y7o.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c02:pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c03:pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c03:pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__jm8976si",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c03:pygments__pygments.27649ebb.func_basic__jm8976si",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c03:pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c03:pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c03:pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c03:pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c03:pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c04:pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c04:pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__svysr13r",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c04:pygments__pygments.27649ebb.func_basic__svysr13r",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 11,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "5b8657c58b080e3f53c5c020dcdc11320661634fd125db3ecc5f4af979e61a3f",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k04_c04__pygments__pygments.27649ebb.func_basic__svysr13r.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c04:pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 10,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "e26e50a1b7f53b5016b5df3fc658f9b3d21ad95b4369e93b091d90307a059b77",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k04_c04__pygments__pygments.27649ebb.func_basic__ubfjp4zw.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c04:pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c04:pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c04:pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c04:pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c05:pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c05:pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 13,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "9311d949744a4a16cd85b923b57f78c773cd73af4c2aec6952b71ea918e105d1",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k04_c05__pygments__pygments.27649ebb.func_basic__pyt9indw.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c05:pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c05:pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c05:pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c05:pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c05:pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "rollout": 4,
+    "attempt_id": "results_pass6_k04_c05:pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c00:pygments__pygments.27649ebb.func_basic__dbs4scnm",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c00:pygments__pygments.27649ebb.func_basic__kt1h322s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c00:pygments__pygments.27649ebb.func_basic__pyt9indw",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 14,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "f98f257545762c207d4eb659eaf30fb2a2913351f0e72ba7d13e5f8c723ab4c5",
+    "submit_patch_present": false,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k05_c00__pygments__pygments.27649ebb.func_basic__pyt9indw.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c00:pygments__pygments.27649ebb.func_basic__zv8z6c16",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__olussduu",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c00:pygments__pygments.27649ebb.func_basic__olussduu",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 13,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "488ef550fe4bdf5de153efc26b171e90d66c1c7f249858aefcb5f97a29bb7203",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k05_c00__pygments__pygments.27649ebb.func_basic__olussduu.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__37yscb22",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c00:pygments__pygments.27649ebb.func_basic__37yscb22",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c00:pygments__pygments.27649ebb.func_basic__gtm1a8g0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c00:pygments__pygments.27649ebb.func_basic__cbyqqom5",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c01:pygments__pygments.27649ebb.func_basic__c9gssmqx",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c01:pygments__pygments.27649ebb.func_basic__kyyqymqa",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c01:pygments__pygments.27649ebb.func_basic__ngpyaof0",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c01:pygments__pygments.27649ebb.func_basic__own7zwwb",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c01:pygments__pygments.27649ebb.func_basic__ssjd4cwt",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c01:pygments__pygments.27649ebb.func_basic__zv3xejv3",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c01:pygments__pygments.27649ebb.func_basic__41wp4xsz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c01:pygments__pygments.27649ebb.func_basic__lg1i7y7o",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 14,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "0ba1d328515adcf9db9ed6d967fe26b840463dd37063eb21b185f72d0316e182",
+    "submit_patch_present": true,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k05_c01__pygments__pygments.27649ebb.func_basic__lg1i7y7o.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c02:pygments__pygments.27649ebb.combine_file__4tfaw0zk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c02:pygments__pygments.27649ebb.combine_file__7b730xp8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c02:pygments__pygments.27649ebb.func_basic__hxl0o3el",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c02:pygments__pygments.27649ebb.func_basic__vvpi7cj1",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c02:pygments__pygments.27649ebb.func_basic__ysdss5da",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c02:pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c02:pygments__pygments.27649ebb.func_basic__b853a5fv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c02:pygments__pygments.27649ebb.func_basic__0blb5ikz",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c03:pygments__pygments.27649ebb.combine_file__j60bd0rc",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c03:pygments__pygments.27649ebb.func_basic__h1zyueux",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__jm8976si",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c03:pygments__pygments.27649ebb.func_basic__jm8976si",
+    "resolved": true,
+    "accepted": true,
+    "total_tools": 18,
+    "FileEditError": 0,
+    "malformed_tool_calls": 0,
+    "patch_sha256": "4bd986ef20687b30d5487088134a37d359ccf89db658bea5185725ae729aebb3",
+    "submit_patch_present": false,
+    "record_path": "experiments/exp_G003_crossrepo_rft/pass6_accepted_records/results_pass6_k05_c03__pygments__pygments.27649ebb.func_basic__jm8976si.json"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c03:pygments__pygments.27649ebb.func_basic__sc7l0n7n",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c03:pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "resolved": true,
+    "accepted": false,
+    "total_tools": 12,
+    "FileEditError": 0,
+    "malformed_tool_calls": 2,
+    "patch_sha256": "e26e50a1b7f53b5016b5df3fc658f9b3d21ad95b4369e93b091d90307a059b77",
+    "submit_patch_present": true,
+    "rejection_reason": "filter"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c03:pygments__pygments.27649ebb.func_basic__txx9ruxk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c03:pygments__pygments.27649ebb.func_basic__doydwqq8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c03:pygments__pygments.27649ebb.func_basic__bmhfwqav",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c04:pygments__pygments.27649ebb.combine_file__l7iangd4",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c04:pygments__pygments.27649ebb.func_basic__c5f6wjwv",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c04:pygments__pygments.27649ebb.func_basic__r47uefc8",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c04:pygments__pygments.27649ebb.func_basic__rgt9in4j",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__svysr13r",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c04:pygments__pygments.27649ebb.func_basic__svysr13r",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c04:pygments__pygments.27649ebb.func_basic__ul2a474w",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c04:pygments__pygments.27649ebb.func_basic__cmo8h33f",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c04:pygments__pygments.27649ebb.func_basic__3y5mcn4k",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c05:pygments__pygments.27649ebb.combine_file__mcdbephk",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c05:pygments__pygments.27649ebb.func_basic__ioxogeeq",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c05:pygments__pygments.27649ebb.func_basic__k8ilywlo",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c05:pygments__pygments.27649ebb.func_basic__lha2lfx4",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c05:pygments__pygments.27649ebb.func_basic__thlpw4dj",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c05:pygments__pygments.27649ebb.combine_file__wdoeb89s",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c05:pygments__pygments.27649ebb.func_basic__p8t2tu6i",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "rollout": 5,
+    "attempt_id": "results_pass6_k05_c05:pygments__pygments.27649ebb.func_basic__m7ealezf",
+    "resolved": false,
+    "accepted": false,
+    "rejection_reason": "not_resolved"
+  }
+]

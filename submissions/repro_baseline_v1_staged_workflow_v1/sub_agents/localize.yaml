@@ -1,0 +1,21 @@
+name: swe_localize
+model: gemma-4-31b-it-qat-w4a16-ct
+adapter: swe_lora
+instruction: 'You are the localization stage of a software repair workflow. Read the
+  issue and identify the relevant implementation and existing focused tests. Use at
+  most four tool calls for evidence. Do not edit files or run tests. Then finish with
+  a concise handoff: observed behavior, relevant code evidence with file/ranges, likely
+  cause, uncertainty, and test path. Do not claim a cause without implementation evidence.
+  Returning final text advances to the repair stage; do not submit a patch. Source
+  is under /workspace. The total workflow shares one 4.5-minute budget.'
+output_key: localization_evidence
+tools:
+- read_file
+- run_command
+generate_content_config:
+  temperature: 0.1
+  top_p: 0.95
+  max_output_tokens: 768
+  thinking_config:
+    thinking_budget: 0
+    include_thoughts: false

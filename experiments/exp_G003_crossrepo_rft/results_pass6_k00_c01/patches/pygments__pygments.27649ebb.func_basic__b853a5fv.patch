@@ -1,0 +1,22 @@
+diff --git a/pygments/formatters/html.py b/pygments/formatters/html.py
+index 3330c1d..5fd8401 100644
+--- a/pygments/formatters/html.py
++++ b/pygments/formatters/html.py
+@@ -23,7 +23,7 @@ try:
+ except ImportError:
+     ctags = None
+ 
+-__all__ = ['HtmlFormatter']
++__all__ = ['HtmlFormatter', 'escape_html']
+ 
+ 
+ _escape_html_table = {
+@@ -37,7 +37,7 @@ _escape_html_table = {
+ 
+ def escape_html(text, table=_escape_html_table):
+     """Escape &, <, > as well as single and double quotes for HTML."""
+-    return text.translate(table)
++    return str(text).translate(table)
+ 
+ 
+ def webify(color):

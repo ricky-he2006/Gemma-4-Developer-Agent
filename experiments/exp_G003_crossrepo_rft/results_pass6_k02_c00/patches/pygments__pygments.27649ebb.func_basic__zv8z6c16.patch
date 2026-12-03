@@ -1,0 +1,14 @@
+diff --git a/pygments/lexers/robotframework.py b/pygments/lexers/robotframework.py
+index 2d9b90e..c9ba02d 100644
+--- a/pygments/lexers/robotframework.py
++++ b/pygments/lexers/robotframework.py
+@@ -96,6 +96,9 @@ class VariableTokenizer:
+     def _tokenize(self, var, string, orig_token):
+         before = string[:var.start]
+         yield before, orig_token
++        if '=' in string[var.start:]:
++            yield '=', SYNTAX
++            string = string[string.find('=', var.start) + 1:]
+         yield var.identifier + '{', SYNTAX
+         yield from self.tokenize(var.base, VARIABLE)
+         yield '}', SYNTAX

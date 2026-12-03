@@ -1,0 +1,11 @@
+{
+  "rows": [
+    {
+      "adapter": "exp_G001_e4b_sft82",
+      "max_abs_delta": 0.375,
+      "passed": true
+    }
+  ],
+  "max_abs_delta_logit": 0.375,
+  "activation_passed": true
+}

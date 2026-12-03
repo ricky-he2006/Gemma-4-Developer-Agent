@@ -1,0 +1,6 @@
+{
+  "input_traces": 87,
+  "usable_training_traces": 48,
+  "usable_unique_tasks": 35,
+  "max_len": 8192
+}

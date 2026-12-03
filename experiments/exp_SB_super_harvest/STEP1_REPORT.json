@@ -1,0 +1,45 @@
+{
+  "step1": "COMPLETE",
+  "n_super_traces": 11,
+  "revocation_overlap": 0,
+  "heldout_overlap_val32_val38_clean_heldout": 0,
+  "unique_patch_hashes": 11,
+  "system_prompt_identical_to_g001": true,
+  "role_structure": "assistant(tc=1)/tool alternating matches G001",
+  "reasoning_content": 0,
+  "raw_precheck_schema_issues": [
+    {
+      "task_id": "fastapi_14430",
+      "issues": [
+        {
+          "message_index": 32,
+          "call_index": 0,
+          "tool": "grep",
+          "error": "unknown tool name: 'grep'"
+        }
+      ]
+    },
+    {
+      "task_id": "requests_7205",
+      "issues": [
+        {
+          "message_index": 14,
+          "call_index": 0,
+          "tool": "read_file",
+          "error": "unknown argument fields: ['start_date']"
+        }
+      ]
+    }
+  ],
+  "sanitized_g001compat_kept": 11,
+  "sanitized_path": "experiments/exp_SB_super_harvest/clean_teacher_g001compat.jsonl",
+  "sanitization_notes": [
+    "rewrote grep -> run_command(grep -RIn ...)",
+    "fixed read_file start_date typo -> start_line",
+    "parallel batches sequentialized with duplicated real obs (no stub tool msgs)",
+    "system prompt forced to untouched G001 baseline_solver.md"
+  ],
+  "blend_hooks_ready": true,
+  "prepare_data_includes_super": true,
+  "note_historical_g001_data_prompt": "Historical G001 sft82 jsonl system msgs are shorter (2437); prepare_data rewrites all rows to current untouched G001 prompt file (3534)."
+}

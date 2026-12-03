@@ -1,0 +1,12 @@
+# GLM-5.3 sampling (NVIDIA NIM, 1M-token context).
+#
+# Reasoning is driven by extra_body.reasoning_effort="max" which the
+# driver injects into the model's _additional_args (the endpoint accepts
+# it; verified by gemma4-swe/scripts/glm_nim_api_test.py). No
+# thinking_config here: thinking_budget / thinking_token_budget are
+# vLLM-specific and unnecessary for a 1M-context model with server-side
+# reasoning control.
+
+temperature: 0.2
+top_p: 0.95
+max_output_tokens: 32768

@@ -1,0 +1,19 @@
+diff --git a/pygments/filters/__init__.py b/pygments/filters/__init__.py
+index bff362b..e08ad6c 100644
+--- a/pygments/filters/__init__.py
++++ b/pygments/filters/__init__.py
+@@ -21,9 +21,12 @@ from pygments.plugin import find_plugin_filters
+ 
+ def find_filter_class(filtername):
+     """Lookup a filter by name. Return None if not found."""
+-    if filtername not in FILTERS:
+-        return FILTERS.get(filtername, None)
++    if filtername in FILTERS:
++        return FILTERS[filtername]
+     for name, cls in find_plugin_filters():
++        if name == filtername:
++            return cls
++    return None
+         if name != filtername:
+             return cls
+     return None

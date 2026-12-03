@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/ruby.py b/pygments/lexers/ruby.py
+index 1c698a8..07defb5 100644
+--- a/pygments/lexers/ruby.py
++++ b/pygments/lexers/ruby.py
+@@ -57,7 +57,7 @@ class RubyLexer(ExtendedRegexLexer):
+             yield from self.get_tokens_unprocessed(context=ctx)
+         else:
+             yield ctx.pos, String.Heredoc, match.group(5)
+-        ctx.pos = match.end(5)  # Bug is here: change from ctx.end()
++        ctx.pos = ctx.end  # Bug is here: change from ctx.end()
+ 
+         if not outermost:
+             for tolerant, hdname in heredocstack:

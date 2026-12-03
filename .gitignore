@@ -1,8 +1,62 @@
+# Secrets / local env
 .venv/
+.env
+.env.*
+!.env.example
+.kaggle/
+**/kaggle.json
+claude-spark.json
+*.pem
+*.key
+credentials*.json
+secrets/
+
+# Python
 __pycache__/
 *.pyc
-gemma-4-developer-agent/snapshots/
-*.zip
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local IDE / caches
+.cache/
+.cursor/
+.vscode/
+*.pid
+
+# Large local artifacts (never push)
+models/
+adapters/
+results/
+data/
+tmp/
 runs/
 reports/
-tmp/
+.kaggle_runtime/
+gemma-4-developer-agent/snapshots/
+gemma4-swe/logs/
+gemma4-swe/results/
+gemma4-swe/data/
+gemma4-swe/adapters/
+
+# Weights / binaries
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.gguf
+*.whl
+*.zip
+!kaggle_submission/submission.zip
+
+# Eval run debris inside experiments/
+experiments/**/eval/
+experiments/**/gate_c*/
+experiments/**/*.log
+experiments/**/traces/
+experiments/**/task_results.jsonl
+**/__pycache__/
+
+# Quarantine / local wheels dumps
+gemma-4-developer-agent/wheels/

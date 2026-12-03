@@ -1,0 +1,226 @@
+[
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 23.83
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__qjbbq1no",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 24.83
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__3cy6f464",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 27.55
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__d07lvn63",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 28.0
+  },
+  {
+    "task_id": "pallets__click.fde47b4b.pr_2555",
+    "repo": "pallets/click",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 7.14
+  },
+  {
+    "task_id": "jawah__charset_normalizer.1fdd6463.pr_378",
+    "repo": "jawah/charset_normalizer",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 8.09
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__av4fggvx",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 23.39
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__i3d5fuml",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 24.44
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__bvcaqo4u",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 23.46
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__5xyqjwea",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 27.18
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 24.02
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__7z1dwaqp",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 24.15
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__gmjqtq8y",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 23.41
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__hsvifuvs",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 27.28
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__0bvd1xox",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 124,
+    "error": null,
+    "seconds": 52.7
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__uv24jeqg",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 23.27
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__l0w8mf0u",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 26.44
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__fudwob9i",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 23.74
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__vuw4nygb",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_guess.py::test_filename_matching[python/unicodedoc.py]",
+    "seconds": 24.02
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__ubfjp4zw",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 23.3
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__nfh8hqwm",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 26.91
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__p3ja3fnh",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 124,
+    "error": null,
+    "seconds": 52.72
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_pm_class_rm_base__2jtfbb0j",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_public_api[TerminalTrueColorFormatter]",
+    "seconds": 26.83
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__yt0zqoqh",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 23.07
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__plfenvp1",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": true,
+    "exit": 0,
+    "error": null,
+    "seconds": 25.65
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_pm_class_rm_base__8ntyot7g",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_public_api[RawTokenFormatter]",
+    "seconds": 25.73
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__pif6r3vz",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 2,
+    "error": null,
+    "seconds": 22.33
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_pm_class_rm_base__ly8lzfeb",
+    "repo": "pygments/pygments",
+    "gold_patch_passed": false,
+    "exit": 0,
+    "error": "Required test node did not pass: tests/test_basic_api.py::test_formatter_unicode_handling[IRCFormatter]",
+    "seconds": 25.14
+  }
+]

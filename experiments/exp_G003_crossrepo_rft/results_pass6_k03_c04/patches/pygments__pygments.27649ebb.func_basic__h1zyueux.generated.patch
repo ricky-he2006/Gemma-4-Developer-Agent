@@ -1,0 +1,22 @@
+diff --git a/pygments/lexers/bibtex.py b/pygments/lexers/bibtex.py
+index 9a1c8f2..81358a4 100644
+--- a/pygments/lexers/bibtex.py
++++ b/pygments/lexers/bibtex.py
+@@ -42,10 +42,13 @@ class BibTeXLexer(ExtendedRegexLexer):
+ 
+     def close_brace_callback(self, match, ctx):
+         closing_brace = match.group()
+-        if (
+-            ctx.opening_brace == '(' and closing_brace != ')' or
+-            ctx.opening_brace == '{' and closing_brace != '}'
+-        ):
++        opening_brace = ctx.opening_brace
++        
++        is_match = (opening_brace == '(' and closing_brace == ')') or \
++                   (opening_brace == '{' and closing_brace == '}') or \
++                   (opening_brace == '[' and closing_brace == ']')
++
++        if is_match:
+             yield match.start(), Punctuation, closing_brace
+         else:
+             yield match.start(), Error, closing_brace

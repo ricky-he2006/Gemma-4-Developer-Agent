@@ -1,0 +1,57 @@
+{
+  "experiment_id": "nim_smoke_nvidia__nemotron-3_5-super-vl-120b-a12b",
+  "pre_run": true,
+  "cloud_provider": "NVIDIA NIM",
+  "cloud_model_id": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "base_model": "nvidia/nemotron-3.5-super-vl-120b-a12b",
+  "checkpoint_sha256": null,
+  "cloud_weights_accessible": false,
+  "prompt_sha256": "2e8d5d4bfb0994b451ef9fa3f65aa61a39086e655dc71b14fd54df0e5bfa06ea",
+  "agent_config_sha256": "4204275f8d3f55854083910f10ecbc9cf76601dacf6d00391490fd9da6e842fc",
+  "evaluation_config_sha256": "7c7737e9fac103eb1eafebe6a1f6b76b2d9fd66749cd94691a78bf1fe309f1de",
+  "task_ids": [
+    "fastapi_15661",
+    "requests_7433",
+    "rich_4075"
+  ],
+  "task_snapshots": {
+    "fastapi_15661": {
+      "path": "gemma-4-developer-agent/snapshots/fastapi_15661.tgz",
+      "sha256": "765e6af89ca3388c17d70f6b00edf02598cb708e8f62d6d6d4ef4d6f8bc471e6",
+      "size": 319678174
+    },
+    "requests_7433": {
+      "path": "gemma-4-developer-agent/snapshots/requests_7433.tgz",
+      "sha256": "96292b6471c5f428feedcbf65a013c234ac9e2a0ced8b802d7450720ba9d22f3",
+      "size": 37233814
+    },
+    "rich_4075": {
+      "path": "gemma-4-developer-agent/snapshots/rich_4075.tgz",
+      "sha256": "ade6cb3881a303e23bb2bd605ed636799101d42ddeba5d655e60f04d5b592fde",
+      "size": 96979228
+    }
+  },
+  "tool_policy_guard": null,
+  "context_compaction": {
+    "compaction_interval": 15,
+    "token_threshold": 14336,
+    "event_retention_size": 5,
+    "overlap_size": 2
+  },
+  "configuration_sha256": {
+    "eval_config.yaml": "7c7737e9fac103eb1eafebe6a1f6b76b2d9fd66749cd94691a78bf1fe309f1de",
+    "agent.yaml": "4204275f8d3f55854083910f10ecbc9cf76601dacf6d00391490fd9da6e842fc",
+    "sub_agents/baseline_solver.yaml": "20b39ee8b3118d64ce953119e75fe1f726cc5affacef3c07a2ae53574ea5f092",
+    "sub_agents/fresh_escalation_solver.yaml": "e552760977560cbe4640a58f22636abc7ebbaad0e10880b0244baef8697e97aa",
+    "prompts/system.md": "2e8d5d4bfb0994b451ef9fa3f65aa61a39086e655dc71b14fd54df0e5bfa06ea",
+    "prompts/escalation_solver.md": "d396713a11ae05ae3f11eb3a5fc22f9a799468d581670df57b6cf6dfe1a8dbad",
+    "prompts/baseline_solver.md": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f",
+    "configs/sampling.yaml": "c23e6f6f1f77d109b91655766a9cb2f519d1e7674abf59df384d0871e7f341f8",
+    "configs/sampling_escalation.yaml": "74b9a513973008535e47dd16a8c5e9584a6d64137571bc55ad11e8ac38f683b2"
+  },
+  "runner_sha256": "6d9fa1653f87c164d29b7be0fcddffd4adadbad540f64845216c7ec12af3268d",
+  "split": "DEVELOPMENT",
+  "gold_exposed_to_agent": false,
+  "selection_basis": "nim_smoke_3task_failed_ultra_subset",
+  "notes": "arm4_3 prompts untouched conceptually; experiment-only copy; max_output_tokens=16384; thinking enabled"
+}

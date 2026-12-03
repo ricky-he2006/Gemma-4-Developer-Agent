@@ -1,0 +1,11 @@
+name: patcher_guard
+agent_class: LlmAgent
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: "Stage 2 Patcher 2: edge-case / type guard."
+instruction: !include ../prompts/patcher_guard.md
+output_key: patch_2
+include_contents: none
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+tools: []
+generate_content_config: !include ../configs/sampling_patcher.yaml

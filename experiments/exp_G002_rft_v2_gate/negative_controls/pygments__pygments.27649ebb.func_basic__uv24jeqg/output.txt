@@ -1,0 +1,34 @@
+STDOUT:
+...........FF....                                                        [100%]
+=================================== FAILURES ===================================
+______________________ test_duplicates_removed_seq_types _______________________
+
+    def test_duplicates_removed_seq_types():
+        # tuple
+        x = util.duplicates_removed(('a', 'a', 'b'))
+>       assert ['a', 'b'] == x
+E       AssertionError: assert ['a', 'b'] == ['a', 'a', 'b']
+E         
+E         At index 1 diff: 'b' != 'a'
+E         Right contains one more item: 'b'
+E         Use -v to get more diff
+
+tests/test_util.py:139: AssertionError
+____________________ test_duplicates_removed_nonconsecutive ____________________
+
+    def test_duplicates_removed_nonconsecutive():
+        # keeps first
+        x = util.duplicates_removed(('a', 'b', 'a'))
+>       assert ['a', 'b'] == x
+E       AssertionError: assert ['a', 'b'] == ['a', 'b', 'a']
+E         
+E         Right contains one more item: 'a'
+E         Use -v to get more diff
+
+tests/test_util.py:151: AssertionError
+=========================== short test summary info ============================
+FAILED tests/test_util.py::test_duplicates_removed_seq_types - AssertionError...
+FAILED tests/test_util.py::test_duplicates_removed_nonconsecutive - Assertion...
+2 failed, 15 passed in 0.06s
+
+STDERR:

@@ -1,0 +1,21 @@
+diff --git a/pygments/lexers/configs.py b/pygments/lexers/configs.py
+index f59ea36..2577ae6 100644
+--- a/pygments/lexers/configs.py
++++ b/pygments/lexers/configs.py
+@@ -71,12 +71,12 @@ class IniLexer(RegexLexer):
+     }
+ 
+     def analyse_text(text):
+-        npos = text.find('\n')
+-        if npos <= 3:
++        if not text:
+             return False
+-        if text[0] == '}' and text[npos-1] == '[':
++        # Check for a simple key=value or key: value pattern, which is characteristic of INI
++        if re.search(r'^[a-zA-Z0-9_-]+[ 	]*[:=][ 	]*.*$', text.strip()):
+             return 0.8
+-        return True
++        return False
+ 
+ 
+ class DesktopLexer(RegexLexer):

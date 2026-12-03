@@ -1,0 +1,28 @@
+diff --git a/pygments/formatters/irc.py b/pygments/formatters/irc.py
+index 0332fb3..6df6c0f 100644
+--- a/pygments/formatters/irc.py
++++ b/pygments/formatters/irc.py
+@@ -135,19 +135,21 @@ class IRCFormatter(Formatter):
+     def format_unencoded(self, tokensource, outfile):
+         self._write_lineno(outfile)
+ 
+-        for ttype, value in reversed(list(tokensource)):
++        for ttype, value in tokensource:
+             color = self.colorscheme.get(ttype)
++            while color is None and ttype:
+             while color is None and ttype:
+                 ttype = ttype[:-1]
+                 color = self.colorscheme.get(ttype)
+             if color:
+                 color = color[int(not self.darkbg)]
+                 spl = value.split('\n')
++                spl = value.split('\n')
+                 for line in spl[:-1]:
++                    self._write_lineno(outfile)
+                     if line:
+                         outfile.write(ircformat(color, line))
+                     outfile.write('\n')
+-                self._write_lineno(outfile)
+                 if spl[-1]:
+                     outfile.write(ircformat(color, spl[-1]))
+             else:

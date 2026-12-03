@@ -1,0 +1,44 @@
+#!/usr/bin/env python3
+"""Convert verified legacy patches to complete sets of short localized edits.
+
+Each example is a component, not a fabricated agent trajectory or a claim
+that one component alone fixes the task. All components must reproduce the
+whole original final file state before the task enters this next-data bank.
+"""
+import ast,difflib,hashlib,importlib.util,json,subprocess,sys,tarfile,time,tempfile
+from pathlib import Path,PurePosixPath
+R=Path(__file__).resolve().parents[2];D=R/'gemma4-swe/data/improvement_program_v1';O=D/'e4b_patch_components_wave1';RUN=R/'results/improvement_program_v1/e4b_patch_components_wave1';sys.path.insert(0,str(R/'gemma4-swe/scripts'));sys.path.insert(0,str(R/'local_verify'))
+from sanitize_sft_tool_schema import process_record
+from replay_training_patch_pair_v1 import replay,prepare_wheels,sha
+from transformers import AutoTokenizer
+TARGETS=['fastapi_13207','fastapi_13537','fastapi_14458','fastapi_5077','fastapi_9753','requests_7205','fastapi_14430','fastapi_14482']
+def main():
+ assert not O.exists() and not RUN.exists();O.mkdir();(O/'train').mkdir();RUN.mkdir();wheels=prepare_wheels(RUN/'wheels');base=json.loads((D/'e4b_full_development_baseline_v1_result.json').read_text());pre=json.loads((R/base['run']/'manifest.pre_run.json').read_text());audit={r['task_id']:r for r in json.loads((D/'existing_teaching_for_e4b_v1.json').read_text())['rows']};protected=set(json.loads((D/'e4b_mixed_curriculum_v1/dataset_manifest.json').read_text())['protected_task_ids']);issues={r['instance_id']:r['problem_statement'] for line in (R/'gemma-4-developer-agent/tasks.jsonl').read_text().splitlines() if line.strip() for r in [json.loads(line)]};spec=importlib.util.spec_from_file_location('tr',R/'gemma4-swe/train/train_lora.py');tr=importlib.util.module_from_spec(spec);spec.loader.exec_module(tr);tok=AutoTokenizer.from_pretrained(R/'models/gemma-4-E4B-it-qat-w4a16-ct',local_files_only=True);schemas=[x for x in tr._strip_tool_descriptions(tr._runtime_tool_schemas()) if x['function']['name']=='edit_file'];rows=[];tasks=[];excluded=[]
+ (RUN/'manifest.pre_run.json').write_text(json.dumps({'script_sha256':sha(Path(__file__)),'task_ids':TARGETS,'gold_used':False,'current_training_data_modified':False,'goal':'complete component sets from existing genuine patches only'},indent=2)+'\n')
+ for tid in TARGETS:
+  assert tid not in protected;row=audit[tid];raw=R/'gemma4-swe/data/teacher_acquisition_v1/teacher_acquisition_raw_v1'/tid;patch=raw/'final.diff';snapshot=R/pre['task_snapshots'][tid]['path'];replaypath=R/'results/improvement_program_v1/teacher_patch_exact_revalidation_v1'/f'{tid}.json';oldreplay=json.loads(replaypath.read_text());taskdir=RUN/tid;taskdir.mkdir()
+  try:
+   assert row['canonical_no_gold'] is True and row['canonical_oracle_exposed'] is False;assert row['private_replay_pass_same_patch'] and sha(patch)==oldreplay['teacher_patch_sha256'] and sha(snapshot)==oldreplay['task_snapshot_sha256'];text=patch.read_text();oldpaths=[l[6:] for l in text.splitlines() if l.startswith('--- a/')];newpaths=[l[6:] for l in text.splitlines() if l.startswith('+++ b/')];assert oldpaths==newpaths and oldpaths;assert not any(s in text for s in ['rename from ','GIT binary patch','--- /dev/null','+++ /dev/null']);assert all(not PurePosixPath(p).is_absolute() and '..' not in PurePosixPath(p).parts for p in oldpaths);candidates=[];reconstructed=[];filehashes={}
+   with tarfile.open(snapshot) as archive,tempfile.TemporaryDirectory() as temporary:
+    sources={}
+    for path in dict.fromkeys(oldpaths):
+     members=[m for m in archive.getmembers() if m.isfile() and m.name.endswith('/'+path)];assert len(members)==1;s=archive.extractfile(members[0]).read().decode();sources[path]=s;p=Path(temporary)/path;p.parent.mkdir(parents=True,exist_ok=True);p.write_text(s)
+    subprocess.run(['patch','--batch','--fuzz=0','-p1','-i',str(patch)],cwd=temporary,check=True,capture_output=True)
+    for file_index,path in enumerate(sources):
+     original=sources[path];after=(Path(temporary)/path).read_text();a=original.splitlines(keepends=True);b=after.splitlines(keepends=True);groups=list(difflib.SequenceMatcher(a=a,b=b,autojunk=False).get_grouped_opcodes(2));assert groups
+     if path.endswith('.py'):ast.parse(after)
+     rebuilt=original;components=[]
+     for group_index,group in enumerate(groups):
+      start,end=group[0][1],group[-1][2];bs,be=group[0][3],group[-1][4];old=''.join(a[start:end]);new=''.join(b[bs:be]);assert old and original.count(old)==1,'ambiguous component';components.append((old,new));context=''.join(a[max(0,start-25):min(len(a),end+25)]);example_id=f'{tid}:file_{file_index}:component_{group_index}'
+      messages=[{'role':'system','content':'Apply the issue-related correction within the supplied actual source excerpt using one edit_file call. This excerpt may be one component of a multi-file or multi-edit fix. Return filepath, old_string and new_string. Do not claim investigation, tests, or submission.'},{'role':'user','content':f'Issue:\n{issues[tid]}\n\nRelevant file: {path}\nActual before-source excerpt:\n```python\n{context}\n```'},{'role':'assistant','content':'','tool_calls':[{'id':f'edit_{file_index}_{group_index}','type':'function','function':{'name':'edit_file','arguments':{'filepath':path,'old_string':old,'new_string':new}}}]}]
+      record={'task_id':tid,'example_id':example_id,'split':'train','objective':'localized_teacher_patch','messages':messages,'provenance':{'source':'component_of_genuine_teacher_verified_patch','source_patch_path':str(patch.relative_to(R)),'source_patch_sha256':sha(patch),'canonical_metadata_path':str((raw/'meta.json').relative_to(R)),'canonical_metadata_sha256':sha(raw/'meta.json'),'evaluator_replay_path':str(replaypath.relative_to(R)),'snapshot_sha256':sha(snapshot),'gold_exposed':False,'localization_supplied':True,'target_informed_context_selection':True,'autonomous_agent_trajectory':False,'synthetic_tool_results':False,'old_holdout_protected':False,'training_eligible_for_localized_patch_objective':True,'component_only':True,'component_index_in_file':group_index,'file_component_count':len(groups),'individual_component_private_PASS_claimed':False,'complete_component_set_required':True,'baseline_role':'preservation' if tid in base['solved_task_ids'] else 'acquisition','original_file_sha256':hashlib.sha256(original.encode()).hexdigest(),'expected_whole_file_sha256':hashlib.sha256(after.encode()).hexdigest()}}
+      _,errors,_=process_record(record,normalize=False);assert not errors,errors;ids,mask=tr.render_messages(tok,messages,False,schemas);assert len(ids)<=8192 and 0<sum(mask)<=768,('budget',file_index,group_index,len(ids),sum(mask));candidates.append((record,{'task_id':tid,'example_id':example_id,'path':f'train/{tid}__file_{file_index}__component_{group_index}.json','tokens':len(ids),'supervised_tokens':sum(mask)}))
+     for old,new in reversed(components):assert rebuilt.count(old)==1;rebuilt=rebuilt.replace(old,new,1)
+     assert rebuilt==after,'component set does not reproduce exact teacher final file';filehashes[path]={'before':hashlib.sha256(original.encode()).hexdigest(),'after':hashlib.sha256(after.encode()).hexdigest(),'components':len(components)};reconstructed.append(''.join(difflib.unified_diff(original.splitlines(keepends=True),rebuilt.splitlines(keepends=True),fromfile='a/'+path,tofile='b/'+path)))
+   rp=taskdir/'reconstructed.diff';rp.write_text(''.join(reconstructed));verified=replay(tid,rp,snapshot,taskdir/'fresh_replay',wheels,{'teacher_patch_path':str(patch.relative_to(R)),'teacher_patch_sha256':sha(patch),'whole_file_state_identity_verified':True,'no_fake_agent_trace':True});assert verified['resolved'],'fresh component-reconstructed patch did not PASS'
+   for record,item in candidates:
+    record['provenance']['component_set_fresh_replay_path']=str((taskdir/'fresh_replay/result.json').relative_to(R));p=O/item['path'];p.write_text(json.dumps(record,indent=2)+'\n');item['sha256']=sha(p);rows.append(item)
+   tasks.append({'task_id':tid,'component_examples':len(candidates),'complete_teacher_file_state_reconstructed':True,'fresh_private_PASS':True,'files':filehashes,'source_patch_sha256':sha(patch),'reconstructed_patch_sha256':sha(rp)});print(json.dumps(tasks[-1]),flush=True)
+  except (AssertionError,subprocess.CalledProcessError,SyntaxError,UnicodeError) as e:excluded.append({'task_id':tid,'reason':str(e)});print('EXCLUDED',tid,str(e),flush=True)
+  manifest={'dataset':'e4b_patch_components_wave1','scope':'next data bank only; not appended to running SFT','rows':rows,'tasks':tasks,'excluded':excluded,'train_task_ids':[t['task_id'] for t in tasks],'gold_oracle_examples':0,'protected_tasks_used':False,'full_agent_trajectories_claimed':False,'complete':tid==TARGETS[-1]};(O/'manifest.json').write_text(json.dumps(manifest,indent=2)+'\n')
+if __name__=='__main__':main()

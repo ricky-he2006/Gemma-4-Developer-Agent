@@ -1,0 +1,13 @@
+diff --git a/src/iniconfig/__init__.py b/src/iniconfig/__init__.py
+index 17e4a5e..3c40bc9 100644
+--- a/src/iniconfig/__init__.py
++++ b/src/iniconfig/__init__.py
+@@ -41,7 +41,7 @@ class SectionWrapper:
+         self.name = name
+ 
+     def lineof(self, name: str) -> int | None:
+-        return self.config.lineof(self.name[::-1], name)
++        return self.config.lineof(self.name, name)
+ 
+     @overload
+     def get(self, key: str) -> str | None:

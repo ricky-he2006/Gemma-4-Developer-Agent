@@ -1,0 +1,7 @@
+name: gemma4_e4b_sb004_parallel_probe
+agent_class: SequentialAgent
+description: Stage1 locked v2 then parallel dual patchers then verifier.
+sub_agents:
+  - config_path: sub_agents/baseline_solver.yaml
+  - config_path: sub_agents/parallel_escalation.yaml
+  - config_path: sub_agents/verifier.yaml

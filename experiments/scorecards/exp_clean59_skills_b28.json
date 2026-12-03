@@ -1,0 +1,70 @@
+{
+  "meta": {
+    "name": "exp_clean59_skills_b28",
+    "card_file": "exp_clean59_skills_b28.md",
+    "kaggle_public": "\u2014 (local ablation; no auto-upload)",
+    "expected_kaggle": "\u2014",
+    "status": "no-LoRA ablation; ADK_OK; 120h=SAFE",
+    "package": "/home/rickyhe2006/Documents/Gemma-4-Developer-Agent/submissions/exp_clean59_skills_b28",
+    "notes": "single-variable ablation vs Step4 skills control"
+  },
+  "val32": {
+    "panel": "val32",
+    "n": 32,
+    "resolved": 1,
+    "resolved_ids": [
+      "fastapi_14463"
+    ],
+    "right_file_pct": 62.5,
+    "nonempty_pct": 81.25,
+    "file_edit_error": 13,
+    "timeout_or_bad_exit": 18,
+    "avg_tools": 12.5625,
+    "mean_sec_task": 163.53673198074102,
+    "mean_sec_n": 32,
+    "proj_120_hours": 5.4512243993580345,
+    "proj_flag": "SAFE"
+  },
+  "ext16": {
+    "panel": "ext16",
+    "n": 16,
+    "resolved": 4,
+    "resolved_ids": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": null,
+    "nonempty_pct": 87.5,
+    "file_edit_error": 7,
+    "timeout_or_bad_exit": 8,
+    "avg_tools": 12.25,
+    "mean_sec_task": 172.94015054404736,
+    "mean_sec_n": 16,
+    "proj_120_hours": 5.764671684801579,
+    "proj_flag": "SAFE"
+  },
+  "combined": {
+    "panel": "combined48",
+    "n": 48,
+    "resolved": 5,
+    "resolved_ids_val32": [
+      "fastapi_14463"
+    ],
+    "resolved_ids_ext16": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": 62.5,
+    "nonempty_pct": 83.33333333333333,
+    "file_edit_error": 20,
+    "timeout_or_bad_exit": 26,
+    "avg_tools": 12.458333333333334,
+    "mean_sec_task": 166.67120483517647,
+    "proj_120_hours": 5.555706827839216,
+    "proj_flag": "SAFE"
+  }
+}

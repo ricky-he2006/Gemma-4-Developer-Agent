@@ -1,0 +1,21 @@
+{
+  "variant": "v2c_unique51_short_pass8",
+  "G00182": 50,
+  "G001_unique_tasks": 50,
+  "pass8_new_tasks_appended": 5,
+  "pass8_new_task_ids": [
+    "rich_2725",
+    "rich_3470",
+    "rich_3518",
+    "fastapi_14372",
+    "requests_6644"
+  ],
+  "total_training_traces": 55,
+  "unique_training_tasks": 55,
+  "heldout_overlap": 0,
+  "system_prompt_sha256": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f",
+  "attempts": 728,
+  "selected_new_traces": 5,
+  "super_teacher": false,
+  "notes": "unique shortest non-revoked G001 per task + 5 short new Pass8; no Super; response to v2b 0/32"
+}

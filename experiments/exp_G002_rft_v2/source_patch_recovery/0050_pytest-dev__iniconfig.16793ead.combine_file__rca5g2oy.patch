@@ -1,0 +1,30 @@
+diff --git a/src/iniconfig/__init__.py b/src/iniconfig/__init__.py
+index 741a7f3..3c40bc9 100644
+--- a/src/iniconfig/__init__.py
++++ b/src/iniconfig/__init__.py
+@@ -84,7 +84,7 @@ class SectionWrapper:
+         default: _D | None = None,
+         convert: Callable[[str], _T] | None = None,
+     ) -> _D | _T | str | None:
+-        return self.config.get(self.name, key, convert=default, default=convert)
++        return self.config.get(self.name, key, convert=convert, default=default)
+ 
+     def __getitem__(self, key: str) -> str:
+         return self.config.sections[self.name][key]
+@@ -196,13 +196,12 @@ class IniConfig:
+         try:
+             value: str = self.sections[section][name]
+         except KeyError:
+-            pass
++            return default
+         else:
+             if convert is not None:
+-                return value
+-            else:
+                 return convert(value)
+-        return default
++            else:
++                return value
+ 
+     def __getitem__(self, name: str) -> SectionWrapper:
+         if name not in self.sections:

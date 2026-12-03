@@ -1,0 +1,70 @@
+{
+  "G001_training_repos": [
+    "Textualize/rich",
+    "encode/httpx",
+    "fastapi/fastapi",
+    "psf/requests",
+    "pytest-dev/iniconfig"
+  ],
+  "official_repos_all_in_training": true,
+  "repo_disjoint_repos": {
+    "pygments/pygments": 14,
+    "jawah/charset_normalizer": 1,
+    "pallets/click": 1
+  },
+  "repo_disjoint_task_ids": [
+    "jawah__charset_normalizer.1fdd6463.pr_378",
+    "pallets__click.fde47b4b.pr_2555",
+    "pygments__pygments.27649ebb.combine_file__3cy6f464",
+    "pygments__pygments.27649ebb.combine_file__5xyqjwea",
+    "pygments__pygments.27649ebb.combine_file__7z1dwaqp",
+    "pygments__pygments.27649ebb.combine_file__av4fggvx",
+    "pygments__pygments.27649ebb.combine_file__gmjqtq8y",
+    "pygments__pygments.27649ebb.combine_file__hsvifuvs",
+    "pygments__pygments.27649ebb.combine_file__i3d5fuml",
+    "pygments__pygments.27649ebb.func_basic__bvcaqo4u",
+    "pygments__pygments.27649ebb.func_basic__d07lvn63",
+    "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+    "pygments__pygments.27649ebb.func_basic__l0w8mf0u",
+    "pygments__pygments.27649ebb.func_basic__qjbbq1no",
+    "pygments__pygments.27649ebb.func_basic__uv24jeqg",
+    "pygments__pygments.27649ebb.func_basic__y2fy7fb3"
+  ],
+  "repo_overlap": [],
+  "selection_seed": 2941,
+  "task_selection_outcome_blind": true,
+  "FAIL_TO_PASS": "all preserved",
+  "PASS_TO_PASS_cap": 20,
+  "budgets": {
+    "evaluation": {
+      "max_time_minutes": 3.0,
+      "max_tool_calls": 24,
+      "max_turns": 24,
+      "timeout_seconds": 30
+    }
+  },
+  "ADK_VALIDATION": "OK",
+  "prompt_bytes_unchanged": true,
+  "RFT_training_repos": [
+    "Textualize/rich",
+    "encode/httpx",
+    "fastapi/fastapi",
+    "psf/requests",
+    "pytest-dev/iniconfig"
+  ],
+  "RFT_repo_overlap": [],
+  "repo_disjoint_n": 16,
+  "corpus": "cached SWE-smith, not Verified/Lite",
+  "PASS_TO_PASS": "up to20 nodes in selected test files; all FAIL_TO_PASS preserved",
+  "tools": [
+    "run_command",
+    "read_file",
+    "edit_file",
+    "write_file",
+    "get_status",
+    "submit_patch"
+  ],
+  "teacher_solution_hints_removed": true,
+  "Right_File": "overlap with public gold repair patch files; gold never passed to model",
+  "selection": "fixed seed, filtered on gold-repair environment validity before any evaluated model output"
+}

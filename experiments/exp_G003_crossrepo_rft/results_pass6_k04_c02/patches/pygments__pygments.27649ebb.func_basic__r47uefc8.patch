@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/markup.py b/pygments/lexers/markup.py
+index 970efea..e4a9907 100644
+--- a/pygments/lexers/markup.py
++++ b/pygments/lexers/markup.py
+@@ -907,7 +907,7 @@ class WikitextLexer(RegexLexer):
+             (rf'(?i)(</)({tag_name})(\s*)(>)', bygroups(Punctuation,
+              Name.Tag, Whitespace, Punctuation), '#pop'),
+             include('entity'),
+-            include('text'),
++            text_rules(Text),
+         ]
+ 
+     def plaintext_tag_rules(tag_name):

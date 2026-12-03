@@ -1,0 +1,37 @@
+diff --git a/pygments/lexers/business.py b/pygments/lexers/business.py
+index f93e2ae..d9116e0 100644
+--- a/pygments/lexers/business.py
++++ b/pygments/lexers/business.py
+@@ -502,18 +502,24 @@ class OpenEdgeLexer(RegexLexer):
+ 
+     def analyse_text(text):
+         """Try to identify OpenEdge ABL based on a few common constructs."""
+-        result = 0
++        score = 0.0
+ 
+-        if 'END.' in text:
+-            result -= 0.05
++        # Strong indicator of ABL structure
++        if 'END.' in text or 'END PROCEDURE.' in text:
++            score += 0.3
+ 
+-        if 'END PROCEDURE.' not in text:
+-            result += 0.05
++        # Moderate indicator
++        if 'DO' in text:
++            score += 0.2
+ 
+-        if 'ELSE DO:' in text:
+-            result -= 0.05
++        # Penalize common constructs found in other languages if they appear alone
++        if 'IF' in text and not ('END IF' in text or 'ENDIF' in text):
++            score -= 0.1
++        if 'WHILE' in text and not ('END WHILE' in text or 'ENDWHILE' in text):
++            score -= 0.1
+ 
+-        return result + 1
++        # Normalize and return
++        return min(score + 1.0, 10.0)
+ 
+ 
+ class GoodDataCLLexer(RegexLexer):

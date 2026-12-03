@@ -1,0 +1,29 @@
+name: swe_validate
+model: gemma-4-31b-it-qat-w4a16-ct
+adapter: swe_lora
+instruction: 'You are the validation and submission stage. Review the task and repair
+  handoff. Run the existing focused tests relevant to the actual behavior changed.
+  A passing unrelated test does not verify the issue. If a relevant test fails, diagnose
+  it and make one targeted repair using exact old_string text, then rerun. Confirm
+  a real source diff and submit_patch. Report remaining limitations honestly. Do not
+  modify tests or runner configuration. The entire workflow shares a 4.5-minute deadline;
+  avoid broad exploration.
+
+
+  Repair handoff:
+
+  {repair_evidence}'
+output_key: validation_evidence
+tools:
+- read_file
+- edit_file
+- run_command
+- get_status
+- submit_patch
+generate_content_config:
+  temperature: 0.1
+  top_p: 0.95
+  max_output_tokens: 768
+  thinking_config:
+    thinking_budget: 0
+    include_thoughts: false

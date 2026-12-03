@@ -1,0 +1,16 @@
+name: rescue_solver
+agent_class: LlmAgent
+model: gemma-4-e4b-it-qat-w4a16-ct
+adapter: e4b_onpolicy_v2
+description: >
+  Stage 3 medium-temp v2 rescue on clean tree after Stage1+Stage2 miss.
+instruction: !include ../prompts/rescue_solver.md
+include_contents: none
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - submit_patch
+generate_content_config: !include ../configs/sampling_rescue.yaml

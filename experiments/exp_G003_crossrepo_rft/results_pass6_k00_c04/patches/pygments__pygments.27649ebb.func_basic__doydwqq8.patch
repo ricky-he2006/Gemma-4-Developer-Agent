@@ -1,0 +1,13 @@
+diff --git a/pygments/scanner.py b/pygments/scanner.py
+index 112da34..54f79d7 100644
+--- a/pygments/scanner.py
++++ b/pygments/scanner.py
+@@ -89,7 +89,7 @@ class Scanner:
+             return False
+         self.start_pos = m.start()
+         self.pos = m.end()
+-        self.match = m.group()
++        self.match = m.group(0)
+         return True
+ 
+     def get_char(self):

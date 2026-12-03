@@ -1,0 +1,34 @@
+{
+  "completed_tasks": 91,
+  "resolved": 19,
+  "eligible": 11,
+  "eligible_task_ids": [
+    "fastapi_13537",
+    "fastapi_14303",
+    "fastapi_14372",
+    "fastapi_14430",
+    "fastapi_14492",
+    "fastapi_5077",
+    "requests_7205",
+    "requests_7315",
+    "rich_3006",
+    "rich_3718",
+    "rich_3777"
+  ],
+  "eligible_turn_stats": {
+    "min": 14,
+    "max": 21,
+    "mean": 17.82
+  },
+  "filter": {
+    "resolved": true,
+    "malformed_tool_calls": 0,
+    "FileEditError_max": 1,
+    "total_turns_max": 22,
+    "parallel_batches_normalized": true
+  },
+  "val32_overlap": 0,
+  "blend_hint": "~30% Super eligible + ~70% G001 Pass@8 for G001_rft_v2",
+  "eligible_dir": "experiments/exp_SB_super_harvest/eligible_traces",
+  "resolved_dir": "experiments/exp_SB_super_harvest/resolved_traces"
+}

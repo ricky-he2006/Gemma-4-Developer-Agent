@@ -1,0 +1,2 @@
+exp_SB_018_val32: n=32 | resolved=3/32 (9.4%) | rf_all=16/32 (50.0%) | rf_fail=13/29 (44.8%) | non_empty=23/32 (71.9%) | avg_tools=31.2 | exit=2:4 | exit=124:3 | FileEditError:10 | timeout_300s:0
+  RESOLVED: ['rich_3882', 'rich_4077', 'fastapi_14077']

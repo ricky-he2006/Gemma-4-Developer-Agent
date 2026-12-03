@@ -1,0 +1,10 @@
+# Root agent — e4b_ttc_arm4 (Baseline-First 2-Stage Escalation, Flat Native Tools Only).
+name: gemma4_e4b_sb001_v2_then_g001
+agent_class: SequentialAgent
+description: >
+  Baseline-First 2-Stage Escalation: Stage 1 (Nov 17 baseline solver, temp 0.1)
+  early-exits via submit_patch on pytest pass, or hands off a compact failure
+  summary with active edit to Stage 2 (fresh escalation solver, temp 0.4).
+sub_agents:
+  - config_path: sub_agents/baseline_solver.yaml
+  - config_path: sub_agents/fresh_escalation_solver.yaml

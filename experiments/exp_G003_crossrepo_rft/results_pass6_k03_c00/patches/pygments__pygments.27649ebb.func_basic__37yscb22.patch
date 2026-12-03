@@ -1,0 +1,13 @@
+diff --git a/pygments/scanner.py b/pygments/scanner.py
+index 112da34..b9c661a 100644
+--- a/pygments/scanner.py
++++ b/pygments/scanner.py
+@@ -84,7 +84,7 @@ class Scanner:
+         if pattern not in self._re_cache:
+             self._re_cache[pattern] = re.compile(pattern, self.flags)
+         self.last = self.match
+-        m = self._re_cache[pattern].match(self.data, self.pos)
++        m = self._re_cache[pattern].search(self.data, self.pos)
+         if m is None:
+             return False
+         self.start_pos = m.start()

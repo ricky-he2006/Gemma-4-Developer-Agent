@@ -1,0 +1,40 @@
+{
+  "experiment_id": "exp_clean59_skills_repolens_tests_gate_c1",
+  "pre_run": true,
+  "created_utc": "2026-12-01T18:01:02.635606+00:00",
+  "base_model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "checkpoint_sha256": "19d89d2a4b3e401a3eae75ec08ab112810421a036c91d8c8226b686be7fe0c5d",
+  "prompt_sha256": {
+    "prompts/system.md": "ae39a132d92603ea853935dd8dd48bcb91095feba625a719ca7943ad4b9a83f3",
+    "prompts/escalation_solver.md": "f94059a164d087c4d8d86d1057a17454d3c83844ab4562d4d4200520cc3f2e03",
+    "prompts/baseline_solver.md": "85e4c3bac36a36fbad13eba664e9fb2dd9092e0faccdb212595d132a5dc9ad69"
+  },
+  "agent_config_sha256": "c176b1a4a446c60280e53a6d89695112f18a45b5a988c379d4418731bbe3a57a",
+  "evaluation_config_sha256": "b17d4f9ae803f9e267864f98370865f9c4251f2e66e7a59600d669b2a9b896c4",
+  "task_ids": [
+    "pygments__pygments.27649ebb.func_basic__d07lvn63",
+    "pygments__pygments.27649ebb.combine_file__i3d5fuml",
+    "pallets__click.fde47b4b.pr_2555",
+    "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+    "pygments__pygments.27649ebb.combine_file__hsvifuvs"
+  ],
+  "task_snapshots": {
+    "pygments__pygments.27649ebb.func_basic__d07lvn63": {
+      "sha256": "0f7b3bc4bdc3b4ea2d33d7738691fd8266da75573e92b8122ecc3fae3a58785a"
+    },
+    "pygments__pygments.27649ebb.combine_file__i3d5fuml": {
+      "sha256": "e27e4c5fc459308c94ce1d4f8b450dd15e4f1edf88a318d2780dfbd6c4b7fa40"
+    },
+    "pallets__click.fde47b4b.pr_2555": {
+      "sha256": "2582f95ef187a8208e344c0d40467923b89b92eb558fa8675d9179be390d737f"
+    },
+    "pygments__pygments.27649ebb.func_basic__hhmo7irk": {
+      "sha256": "d9fa2e10072cd64c3888885fd2160950af94998dd533e2a41049efcbd2a0a657"
+    },
+    "pygments__pygments.27649ebb.combine_file__hsvifuvs": {
+      "sha256": "0fa266baf52d787ba13270cd90f3280e9bc159ed859f8ad3bbb49a2003c1379a"
+    }
+  },
+  "runner_sha256": "b9abf1f33fd77db7bd910484cb906bdebadc83aa39434c782335f462b289871a",
+  "corpus": "SWE-smith ext16"
+}

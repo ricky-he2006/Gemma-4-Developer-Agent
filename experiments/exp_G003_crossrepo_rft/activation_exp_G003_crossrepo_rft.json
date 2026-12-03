@@ -1,0 +1,32 @@
+{
+  "mode": "raw_logits via vLLM --logprobs-mode raw_logits",
+  "adapter": "exp_G003_crossrepo_rft",
+  "rows": [
+    {
+      "adapter": "exp_G003_crossrepo_rft",
+      "raw_logit_max_abs_delta_on_common_top_tokens": 0.375,
+      "tokens_compared": 124,
+      "base_repeat_noise": 0.0,
+      "active_above_repeat_noise": true,
+      "latency_seconds": 0.038
+    },
+    {
+      "adapter": "exp_G003_crossrepo_rft",
+      "raw_logit_max_abs_delta_on_common_top_tokens": 0.5,
+      "tokens_compared": 126,
+      "base_repeat_noise": 0.0,
+      "active_above_repeat_noise": true,
+      "latency_seconds": 0.036
+    },
+    {
+      "adapter": "exp_G003_crossrepo_rft",
+      "raw_logit_max_abs_delta_on_common_top_tokens": 0.5625,
+      "tokens_compared": 119,
+      "base_repeat_noise": 0.0,
+      "active_above_repeat_noise": true,
+      "latency_seconds": 0.036
+    }
+  ],
+  "max_abs_delta_logit": 0.5625,
+  "activation_passed": true
+}

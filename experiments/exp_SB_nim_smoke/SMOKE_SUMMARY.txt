@@ -1,0 +1,39 @@
+NIM 3-task smoke (arm4_3 prompts untouched; max_tokens=16384; thinking kwargs)
+Tasks: fastapi_15661, requests_7433, rich_4075
+
+## ultra
+  resolved=0/3
+  fastapi_15661: resolved=False exit=-1 tools=60 dur=305.7s patch=0 err='Agent exceeded session timeout (5.0 min)'
+  requests_7433: resolved=False exit=1 tools=55 dur=315.4s patch=739 err=''
+  rich_4075: resolved=False exit=-1 tools=60 dur=305.0s patch=0 err='Agent exceeded session timeout (5.0 min)'
+
+## super
+  resolved=0/3
+  fastapi_15661: resolved=False exit=-1 tools=60 dur=305.8s patch=0 err='Agent exceeded session timeout (5.0 min)'
+  requests_7433: resolved=False exit=1 tools=8 dur=82.6s patch=739 err=''
+  rich_4075: resolved=False exit=1 tools=38 dur=307.4s patch=511 err=''
+
+## minimax_thinking
+  resolved=0/3
+  fastapi_15661: resolved=False exit=-1 tools=0 dur=67.7s patch=0 err="Sandbox execution error: 'NoneType' object has no attribute 'get'"
+  requests_7433: resolved=False exit=-1 tools=0 dur=45.7s patch=0 err="Sandbox execution error: 'NoneType' object has no attribute 'get'"
+  rich_4075: resolved=False exit=-1 tools=0 dur=43.1s patch=0 err="Sandbox execution error: 'NoneType' object has no attribute 'get'"
+
+## minimax_nothink
+  resolved=0/3
+  fastapi_15661: resolved=False exit=-1 tools=0 dur=23.9s patch=0 err="Sandbox execution error: 'NoneType' object has no attribute 'get'"
+  requests_7433: resolved=False exit=-1 tools=0 dur=51.8s patch=0 err="Sandbox execution error: 'NoneType' object has no attribute 'get'"
+  rich_4075: resolved=False exit=-1 tools=0 dur=35.5s patch=0 err="Sandbox execution error: 'NoneType' object has no attribute 'get'"
+
+## minimax_nothinkcfg
+  resolved=0/3
+  fastapi_15661: resolved=False exit=-1 tools=0 dur=77.6s patch=0 err="Sandbox execution error: 'NoneType' object has no attribute 'get'"
+  requests_7433: resolved=False exit=-1 tools=0 dur=83.0s patch=0 err="Sandbox execution error: 'NoneType' object has no attribute 'get'"
+  rich_4075: resolved=False exit=-1 tools=0 dur=72.0s patch=0 err="Sandbox execution error: 'NoneType' object has no attribute 'get'"
+
+VERDICT:
+- Ultra: still dominated by 5.0min session timeout; requests_7433 produced a patch but failed tests (exit=1).
+- Super: fastest among working NIMs (requests_7433 in ~83s) but 0/3 resolved; fastapi timeout; other two wrong patches.
+- MiniMax: ADK LiteLlm path returns None response (AttributeError) even with thinking off / thinking_config stripped; raw OpenAI/LiteLLM completion works. Not usable via current harness without adapter fix.
+- Condition note: original Ultra fails were NOT finish_reason=length and NOT raw <TOOLCALL>; 14/15 were agent_session_timeout_5min (fastapi_14258 also logged timed out). Smoke still run per request.
+PROTECTED: submissions/adapters/GPU untouched.

@@ -1,0 +1,58 @@
+diff --git a/fastapi/_compat/v2.py b/fastapi/_compat/v2.py
+index acd23d84..25a6f0d8 100644
+--- a/fastapi/_compat/v2.py
++++ b/fastapi/_compat/v2.py
+@@ -64,6 +64,7 @@ class ModelField:
+     field_info: FieldInfo
+     name: str
+     mode: Literal["validation", "serialization"] = "validation"
++    arbitrary_types_allowed: bool = False
+ 
+     @property
+     def alias(self) -> str:
+@@ -94,9 +95,16 @@ class ModelField:
+                 warnings.simplefilter(
+                     "ignore", category=UnsupportedFieldAttributeWarning
+                 )
+-            self._type_adapter: TypeAdapter[Any] = TypeAdapter(
+-                Annotated[self.field_info.annotation, self.field_info]
+-            )
++            try:
++                self._type_adapter: TypeAdapter[Any] = TypeAdapter(
++                    Annotated[self.field_info.annotation, self.field_info]
++                )
++            except PydanticSchemaGenerationError:
++                if self.arbitrary_types_allowed:
++                    # For arbitrary types allowed, fall back to Any type adapter
++                    self._type_adapter = TypeAdapter(Any)
++                else:
++                    raise
+ 
+     def get_default(self) -> Any:
+         if self.field_info.is_required():
+@@ -194,6 +202,10 @@ def get_schema_from_model_field(
+     )
+     # This expects that GenerateJsonSchema was already used to generate the definitions
+     json_schema = field_mapping[(field, override_mode or field.mode)]
++    # Handle arbitrary types: when arbitrary_types_allowed=True and the schema is empty
++    # (which happens for types that fall back to TypeAdapter(Any)), return {"type": "any"}
++    if not json_schema and getattr(field, "arbitrary_types_allowed", False):
++        json_schema = {"type": "any"}
+     if "$ref" not in json_schema:
+         # TODO remove when deprecating Pydantic v1
+         # Ref: https://github.com/pydantic/pydantic/blob/d61792cc42c80b13b23e3ffa74bc37ec7c77f7d1/pydantic/schema.py#L207
+@@ -412,8 +424,13 @@ def create_body_model(
+ 
+ 
+ def get_model_fields(model: Type[BaseModel]) -> List[ModelField]:
++    arbitrary_types_allowed = model.model_config.get("arbitrary_types_allowed", False)
+     return [
+-        ModelField(field_info=field_info, name=name)
++        ModelField(
++            field_info=field_info,
++            name=name,
++            arbitrary_types_allowed=arbitrary_types_allowed,
++        )
+         for name, field_info in model.model_fields.items()
+     ]
+ 

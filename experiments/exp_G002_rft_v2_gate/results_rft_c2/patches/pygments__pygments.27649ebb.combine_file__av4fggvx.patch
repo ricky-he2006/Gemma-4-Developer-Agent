@@ -1,0 +1,19 @@
+diff --git a/pygments/style.py b/pygments/style.py
+index 449522c..3951265 100644
+--- a/pygments/style.py
++++ b/pygments/style.py
+@@ -64,10 +64,14 @@ class StyleMeta(type):
+                 obj.styles[token] = ''
+ 
+         def colorformat(text):
++            if text in _deprecated_ansicolors:
++                return _deprecated_ansicolors[text]
+             if text in ansicolors:
+                 return text
+             if text[0:1] == '#':
+                 col = text[1:]
++                if col.startswith('ansi'):
++                    col = col[5:]
+                 if len(col) == 6:
+                     return col
+                 elif len(col) == 3:

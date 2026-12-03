@@ -1,0 +1,38 @@
+# Root agent — submission_2 (single-agent aggressive policy).
+#
+# Design (vs submission_1 control):
+#   - NO analyzer sub-agent (public evidence: same solved count, extra latency)
+#   - NO skills/ directory. A skill on the root agent made the scorer return
+#     0.00 with no error and almost no patches (Kaggle discussion 750350).
+#     Triage stays inlined in prompts/system.md and runs via run_command.
+#   - 4.5 min hard ceiling per task, 120 s command timeout, low thinking
+#
+# Contract (gemma-4-developer-agent/HARNESS_README.md):
+#   - single base model: gemma-4-e4b-it-qat-w4a16-ct
+adapter: swe_lora
+#   - 9 built-in tools by name
+#   - !include paths relative to the including file
+
+name: gemma4_swe_v2
+
+model: gemma-4-e4b-it-qat-w4a16-ct
+adapter: swe_lora
+
+description: >
+  Fast autonomous SWE agent: triage, minimal edit, targeted test, submit —
+  within a 4.5 minute budget.
+
+instruction: !include prompts/system.md
+
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - search_similar_code
+  - get_code_neighbors
+  - get_code_subgraph
+
+generate_content_config: !include configs/sampling.yaml

@@ -1,0 +1,14 @@
+diff --git a/pygments/lexer.py b/pygments/lexer.py
+index 3061964..9ea803d 100644
+--- a/pygments/lexer.py
++++ b/pygments/lexer.py
+@@ -167,7 +167,8 @@ class Lexer(metaclass=LexerMeta):
+         self.ensurenl = get_bool_opt(options, 'ensurenl', True)
+         self.tabsize = get_int_opt(options, 'tabsize', 0)
+         self.encoding = options.get('encoding', 'guess')
+-        self.encoding = options.get('inencoding') or self.encoding
++        if 'inencoding' in options:
++            self.encoding = options['inencoding']
+         self.filters = []
+         for filter_ in get_list_opt(options, 'filters', ()):
+             self.add_filter(filter_)

@@ -1,0 +1,14 @@
+diff --git a/pygments/util.py b/pygments/util.py
+index 16a363a..ecc11be 100644
+--- a/pygments/util.py
++++ b/pygments/util.py
+@@ -101,7 +101,8 @@ def get_list_opt(options, optname, default=None):
+     if isinstance(val, str):
+         return val.split()
+     elif isinstance(val, (list, tuple)):
+-        return list(val)
++        return val
++    else:
+     else:
+         raise OptionError(f'Invalid type {val!r} for option {optname}; you '
+                           'must give a list value')

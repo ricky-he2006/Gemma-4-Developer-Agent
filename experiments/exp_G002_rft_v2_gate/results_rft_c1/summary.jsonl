@@ -1,0 +1,5 @@
+{"instance_id": "pygments__pygments.27649ebb.func_basic__d07lvn63", "resolved": false, "exit_code": -1, "patch_chars": 0, "tool_calls": 23, "duration_seconds": 83.5, "error": "Agent exceeded turns budget (24 turns)"}
+{"instance_id": "pygments__pygments.27649ebb.combine_file__i3d5fuml", "resolved": false, "exit_code": 1, "patch_chars": 646, "tool_calls": 22, "duration_seconds": 178.4, "error": ""}
+{"instance_id": "pallets__click.fde47b4b.pr_2555", "resolved": true, "exit_code": 0, "patch_chars": 452, "tool_calls": 9, "duration_seconds": 86.7, "error": ""}
+{"instance_id": "pygments__pygments.27649ebb.func_basic__hhmo7irk", "resolved": false, "exit_code": -1, "patch_chars": 0, "tool_calls": 22, "duration_seconds": 104.9, "error": "Agent exceeded turns budget (24 turns)"}
+{"instance_id": "pygments__pygments.27649ebb.combine_file__hsvifuvs", "resolved": false, "exit_code": 1, "patch_chars": 575, "tool_calls": 22, "duration_seconds": 172.7, "error": "Agent exceeded turns budget (24 turns)"}

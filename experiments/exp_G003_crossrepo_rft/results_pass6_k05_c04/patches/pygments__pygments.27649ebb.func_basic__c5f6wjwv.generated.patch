@@ -1,0 +1,34 @@
+diff --git a/pygments/util.py b/pygments/util.py
+index 16a363a..b54bac0 100644
+--- a/pygments/util.py
++++ b/pygments/util.py
+@@ -235,7 +235,7 @@ def format_lines(var_name, seq, raw=False, indent_level=0):
+     lines.append(base_indent + var_name + ' = (')
+     if not raw:
+         for i in seq:
+-            lines.append(inner_indent + i + ',')
++            lines.append(inner_indent + repr(i) + ',')
+     else:
+         for i in seq:
+             r = repr(i + "'")
+diff --git a/repro.py b/repro.py
+new file mode 100644
+index 0000000..6409d83
+--- /dev/null
++++ b/repro.py
+@@ -0,0 +1,15 @@
++from pygments import util
++import sys
++
++try:
++    lst = ['cat', 'dog']
++    output = util.format_lines('var', lst)
++    print(output)
++
++    # Try to execute the generated code
++    d = {}
++    exec(output, d)
++    print("Execution successful.")
++except Exception as e:
++    print(f"Execution failed: {e}")
++    sys.exit(1)

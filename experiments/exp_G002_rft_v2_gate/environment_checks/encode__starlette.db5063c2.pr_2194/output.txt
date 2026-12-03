@@ -1,0 +1,325 @@
+STDOUT:
+EEEEEEFFFEEEEEEEEFEEFFE.FFF                                              [100%]
+==================================== ERRORS ====================================
+___________________ ERROR at setup of test_custom_middleware ___________________
+file /workspace/tests/middleware/test_base.py, line 86
+  def test_custom_middleware(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+________ ERROR at setup of test_state_data_across_multiple_middlewares _________
+file /workspace/tests/middleware/test_base.py, line 107
+  def test_state_data_across_multiple_middlewares(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+________________ ERROR at setup of test_app_middleware_argument ________________
+file /workspace/tests/middleware/test_base.py, line 163
+  def test_app_middleware_argument(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_______________ ERROR at setup of test_fully_evaluated_response ________________
+file /workspace/tests/middleware/test_base.py, line 174
+  def test_fully_evaluated_response(test_client_factory: TestClientFactory) -> None:
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_contextvars[CustomMiddlewareWithoutBaseHTTPMiddleware] _
+file /workspace/tests/middleware/test_base.py, line 217
+  @pytest.mark.parametrize(
+      "middleware_cls",
+      [
+          CustomMiddlewareWithoutBaseHTTPMiddleware,
+          pytest.param(
+              CustomMiddlewareUsingBaseHTTPMiddleware,
+              marks=pytest.mark.xfail(
+                  reason=(
+                      "BaseHTTPMiddleware creates a TaskGroup which copies the context"
+                      "and erases any changes to it made within the TaskGroup"
+                  ),
+                  raises=AssertionError,
+              ),
+          ),
+      ],
+  )
+  def test_contextvars(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_contextvars[CustomMiddlewareUsingBaseHTTPMiddleware] __
+file /workspace/tests/middleware/test_base.py, line 217
+  @pytest.mark.parametrize(
+      "middleware_cls",
+      [
+          CustomMiddlewareWithoutBaseHTTPMiddleware,
+          pytest.param(
+              CustomMiddlewareUsingBaseHTTPMiddleware,
+              marks=pytest.mark.xfail(
+                  reason=(
+                      "BaseHTTPMiddleware creates a TaskGroup which copies the context"
+                      "and erases any changes to it made within the TaskGroup"
+                  ),
+                  raises=AssertionError,
+              ),
+          ),
+      ],
+  )
+  def test_contextvars(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_app_receives_http_disconnect_while_sending_if_discarded _
+file /workspace/tests/middleware/test_base.py, line 413
+  def test_app_receives_http_disconnect_while_sending_if_discarded(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_app_receives_http_disconnect_after_sending_if_discarded _
+file /workspace/tests/middleware/test_base.py, line 489
+  def test_app_receives_http_disconnect_after_sending_if_discarded(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_read_request_stream_in_app_after_middleware_calls_stream _
+file /workspace/tests/middleware/test_base.py, line 539
+  def test_read_request_stream_in_app_after_middleware_calls_stream(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_read_request_stream_in_app_after_middleware_calls_body _
+file /workspace/tests/middleware/test_base.py, line 571
+  def test_read_request_stream_in_app_after_middleware_calls_body(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_read_request_body_in_app_after_middleware_calls_stream _
+file /workspace/tests/middleware/test_base.py, line 600
+  def test_read_request_body_in_app_after_middleware_calls_stream(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_read_request_body_in_app_after_middleware_calls_body __
+file /workspace/tests/middleware/test_base.py, line 629
+  def test_read_request_body_in_app_after_middleware_calls_body(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_read_request_stream_in_dispatch_after_app_calls_stream _
+file /workspace/tests/middleware/test_base.py, line 655
+  def test_read_request_stream_in_dispatch_after_app_calls_stream(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_read_request_stream_in_dispatch_after_app_calls_body __
+file /workspace/tests/middleware/test_base.py, line 687
+  def test_read_request_stream_in_dispatch_after_app_calls_body(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_read_request_stream_in_dispatch_after_app_calls_body_with_middleware_calling_body_before_call_next _
+file /workspace/tests/middleware/test_base.py, line 775
+  def test_read_request_stream_in_dispatch_after_app_calls_body_with_middleware_calling_body_before_call_next(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+_ ERROR at setup of test_read_request_body_in_dispatch_after_app_calls_body_with_middleware_calling_body_before_call_next _
+file /workspace/tests/middleware/test_base.py, line 805
+  def test_read_request_body_in_dispatch_after_app_calls_body_with_middleware_calling_body_before_call_next(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+________ ERROR at setup of test_downstream_middleware_modifies_receive _________
+file /workspace/tests/middleware/test_base.py, line 919
+  def test_downstream_middleware_modifies_receive(
+file /workspace/tests/conftest.py, line 12
+  @pytest.fixture
+  def test_client_factory(
+E       fixture 'anyio_backend_name' not found
+>       available fixtures: _syrupy_apply_ide_patches, cache, capfd, capfdbinary, caplog, capsys, capsysbinary, capteesys, doctest_namespace, monkeypatch, pytestconfig, record_property, record_testsuite_property, record_xml_attribute, recwarn, snapshot, snapshot_check, subtests, test_client_factory, tmp_path, tmp_path_factory, tmpdir, tmpdir_factory
+>       use 'pytest --fixtures [testpath]' for help on them.
+
+/workspace/tests/conftest.py:12
+=================================== FAILURES ===================================
+_____________ test_run_background_tasks_even_if_client_disconnects _____________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+____________________ test_do_not_block_on_background_tasks _____________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+___________ test_run_context_manager_exit_even_if_client_disconnects ___________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+_________ test_read_request_stream_in_dispatch_wrapping_app_calls_body _________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+____________________ test_read_request_disconnected_client _____________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+_____________ test_read_request_disconnected_after_consuming_steam _____________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+____________ test_multiple_middlewares_stacked_client_disconnected _____________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+___________________ test_poll_for_disconnect_repeated[True] ____________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+___________________ test_poll_for_disconnect_repeated[False] ___________________
+async def functions are not natively supported.
+You need to install a suitable plugin for your async framework, for example:
+  - anyio
+  - pytest-asyncio
+  - pytest-tornasync
+  - pytest-trio
+  - pytest-twisted
+=========================== short test summary info ============================
+FAILED tests/middleware/test_base.py::test_run_background_tasks_even_if_client_disconnects
+FAILED tests/middleware/test_base.py::test_do_not_block_on_background_tasks
+FAILED tests/middleware/test_base.py::test_run_context_manager_exit_even_if_client_disconnects
+FAILED tests/middleware/test_base.py::test_read_request_stream_in_dispatch_wrapping_app_calls_body
+FAILED tests/middleware/test_base.py::test_read_request_disconnected_client
+FAILED tests/middleware/test_base.py::test_read_request_disconnected_after_consuming_steam
+FAILED tests/middleware/test_base.py::test_multiple_middlewares_stacked_client_disconnected
+FAILED tests/middleware/test_base.py::test_poll_for_disconnect_repeated[True]
+FAILED tests/middleware/test_base.py::test_poll_for_disconnect_repeated[False]
+ERROR tests/middleware/test_base.py::test_custom_middleware
+ERROR tests/middleware/test_base.py::test_state_data_across_multiple_middlewares
+ERROR tests/middleware/test_base.py::test_app_middleware_argument
+ERROR tests/middleware/test_base.py::test_fully_evaluated_response
+ERROR tests/middleware/test_base.py::test_contextvars[CustomMiddlewareWithoutBaseHTTPMiddleware]
+ERROR tests/middleware/test_base.py::test_contextvars[CustomMiddlewareUsingBaseHTTPMiddleware]
+ERROR tests/middleware/test_base.py::test_app_receives_http_disconnect_while_sending_if_discarded
+ERROR tests/middleware/test_base.py::test_app_receives_http_disconnect_after_sending_if_discarded
+ERROR tests/middleware/test_base.py::test_read_request_stream_in_app_after_middleware_calls_stream
+ERROR tests/middleware/test_base.py::test_read_request_stream_in_app_after_middleware_calls_body
+ERROR tests/middleware/test_base.py::test_read_request_body_in_app_after_middleware_calls_stream
+ERROR tests/middleware/test_base.py::test_read_request_body_in_app_after_middleware_calls_body
+ERROR tests/middleware/test_base.py::test_read_request_stream_in_dispatch_after_app_calls_stream
+ERROR tests/middleware/test_base.py::test_read_request_stream_in_dispatch_after_app_calls_body
+ERROR tests/middleware/test_base.py::test_read_request_stream_in_dispatch_after_app_calls_body_with_middleware_calling_body_before_call_next
+ERROR tests/middleware/test_base.py::test_read_request_body_in_dispatch_after_app_calls_body_with_middleware_calling_body_before_call_next
+ERROR tests/middleware/test_base.py::test_downstream_middleware_modifies_receive
+9 failed, 1 passed, 17 errors in 0.10s
+
+STDERR:

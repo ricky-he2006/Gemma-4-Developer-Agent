@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/asn1.py b/pygments/lexers/asn1.py
+index 83070b6..876d76e 100644
+--- a/pygments/lexers/asn1.py
++++ b/pygments/lexers/asn1.py
+@@ -111,7 +111,7 @@ SINGLE_WORD_TYPES = [
+ 
+ 
+ def word_sequences(tokens):
+-    return "(" + '|'.join(token.replace(' ', r'\s*') for token in reversed(tokens)) + r')\B'
++    return "(" + '|'.join(token.replace(' ', r'\s+') for token in reversed(tokens)) + r')\B'
+ 
+ 
+ class Asn1Lexer(RegexLexer):

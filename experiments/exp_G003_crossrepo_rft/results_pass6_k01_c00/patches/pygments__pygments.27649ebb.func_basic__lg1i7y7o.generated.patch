@@ -1,0 +1,82 @@
+diff --git a/pygments/lexers/_mapping.py b/pygments/lexers/_mapping.py
+index 69a1cb1..0189a04 100644
+--- a/pygments/lexers/_mapping.py
++++ b/pygments/lexers/_mapping.py
+@@ -296,7 +296,7 @@ LEXERS = {
+     'MCFunctionLexer': ('pygments.lexers.minecraft', 'MCFunction', ('mcfunction', 'mcf'), ('*.mcfunction',), ('text/mcfunction',)),
+     'MCSchemaLexer': ('pygments.lexers.minecraft', 'MCSchema', ('mcschema',), ('*.mcschema',), ('text/mcschema',)),
+     'MIMELexer': ('pygments.lexers.mime', 'MIME', ('mime',), (), ('multipart/mixed', 'multipart/related', 'multipart/alternative')),
+-    'MIPSLexer': ('pygments.lexers.mips', 'MIPS', ('mips',), ('*.mips', '*.MIPS'), ()),
++    'ColdFusionLexer': ('pygments.lexers.coldfusion', 'ColdFusion', ('coldfusion', 'cfc'), ('*.cfc',), ('text/x-coldfusion', 'application/x-coldfusion')),
+     'MOOCodeLexer': ('pygments.lexers.scripting', 'MOOCode', ('moocode', 'moo'), ('*.moo',), ('text/x-moocode',)),
+     'MSDOSSessionLexer': ('pygments.lexers.shell', 'MSDOS Session', ('doscon',), (), ()),
+     'Macaulay2Lexer': ('pygments.lexers.macaulay2', 'Macaulay2', ('macaulay2',), ('*.m2',), ()),
+diff --git a/pygments/lexers/coldfusion.py b/pygments/lexers/coldfusion.py
+new file mode 100644
+index 0000000..9df159c
+--- /dev/null
++++ b/pygments/lexers/coldfusion.py
+@@ -0,0 +1,63 @@
++from pygments.lexer import ExtendedRegexLexer
++from pygments.token import (
++    Class, Function, Keyword, String, Comment, Punctuation,
++    Name, Literal, Token, Debug, Attribute
++)
++import re
++
++class ColdFusionLexer(ExtendedRegexLexer):
++    """
++    Lexer for ColdFusion Component (.cfc) files.
++    """
++    name = 'coldfusion'
++    aliases = ['cfc']
++    filenames = ['*.cfc']
++
++    # Tokens regex map: (regex, token_type)
++    # Priority is determined by order: more specific/longer matches first.
++    tokens = [
++        # Comments
++        (r'//.*', Comment),
++        (r'/*[\s\S]*?(?<!\\)*/', Comment),
++
++        # CF Tags (Highest priority)
++        # Matches <cfcomponent>, </cfcomponent>, <cffunction>, </cffunction>, etc.
++        (r'</?cfcomponent>', Keyword),
++        (r'</?cffunction>', Keyword),
++        (r'</?cfreturn>', Keyword),
++        (r'<cfcomponent', Keyword),
++        (r'<cffunction', Keyword),
++        (r'<cfreturn', Keyword),
++        
++        # CF Attributes and Names
++        (r'(name|access|returntype|other)=["\']?[a-zA-Z0-9_]+["\']?', Attribute),
++        (r'(name|access|returntype|other)', Keyword), # For standalone keywords
++
++        # Strings (Handles quoted strings)
++        (r'"([^"\\]*(?:\\.[^"\\]*)*)"', String),
++        (r"'([^'\\]*(?:\\.[^'\\]*)*)'", String),
++        
++        # Numbers
++        (r'\d+(\.\d+)?', Literal),
++
++        # Keywords/Built-ins (e.g., public, string)
++        (r'\b(public|private|protected|string|integer|boolean)\b', Keyword),
++
++        # Standard Punctuation and structure
++        (r'[<>!=*/+-*/%=.:]', Punctuation),
++        (r'\s+', Token), # Whitespace is usually ignored or treated as Token
++        (r'[a-zA-Z_][a-zA-Z0-9_]*', Name), # Identifiers (variables, function names)
++    ]
++
++    # If the input contains HTML tags that are NOT CF tags, they might fall through to Name/Punctuation.
++    # We rely on the regex order to prioritize CF tags. Generic HTML tags like <div> will be matched by Name/Punctuation
++    # if they are not prefixed with 'cf' or part of the recognized CF structure.
++    # For the example provided:
++    # <div >Some HTML content</div >
++    # The opening tag '<div' will likely be matched by the Name regex or Punctuation regex if we don't specifically exclude it.
++    # Since the problem states HTML tags are highlighted *incorrectly* (i.e., as primary content when they should be CF code),
++    # we must ensure CF code gets priority. If HTML tags are mixed in, we might need to refine the CF tag matching
++    # to be less greedy on the tag name itself, but for now, this prioritized list should solve the specific conflict.
++    
++    def line_number(self, line):
++        return line.count('\\n') + 1

@@ -1,0 +1,44 @@
+{
+  "experiment_id": "exp_G001_budget_28_gate_c0",
+  "pre_run": true,
+  "created_utc": "2026-11-30T19:09:28.409120+00:00",
+  "base_model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "adapter_sha256": "1bf07440c7e06997e3a64d76e892c1f362b2cdfe11416d9eed83d5d9251a6d37",
+  "prompt_sha256": {
+    "prompts/system.md": "2e8d5d4bfb0994b451ef9fa3f65aa61a39086e655dc71b14fd54df0e5bfa06ea",
+    "prompts/escalation_solver.md": "d396713a11ae05ae3f11eb3a5fc22f9a799468d581670df57b6cf6dfe1a8dbad",
+    "prompts/baseline_solver.md": "41220ceaa8200c008608c20a2c3a67c3d7c84dab300edaecc582acbae8f6630f"
+  },
+  "agent_config_sha256": "7c71cd2bcc6cd98aa6453d8b9c4feb2c6ed564fd7c1947389f0a7335ffa16659",
+  "evaluation_config_sha256": "fae246afbb13b498ea9abf532d2ab29fafba2c8abb03df278f6466772798db0e",
+  "task_ids": [
+    "pygments__pygments.27649ebb.func_basic__qjbbq1no",
+    "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+    "jawah__charset_normalizer.1fdd6463.pr_378",
+    "pygments__pygments.27649ebb.func_basic__bvcaqo4u",
+    "pygments__pygments.27649ebb.combine_file__gmjqtq8y",
+    "pygments__pygments.27649ebb.func_basic__l0w8mf0u"
+  ],
+  "task_snapshots": {
+    "pygments__pygments.27649ebb.func_basic__qjbbq1no": {
+      "sha256": "2093564d01a58117cfa584d739488e07d918887b7951b52cbb3b68d7b67afc4f"
+    },
+    "pygments__pygments.27649ebb.func_basic__y2fy7fb3": {
+      "sha256": "36e45d8775df98bcf516fe38167ce223575c5ee68cf04d6ef7dc37465ebe5d30"
+    },
+    "jawah__charset_normalizer.1fdd6463.pr_378": {
+      "sha256": "88b4e1b2c26d9bdb71d1b214d1465a79bcd4226bede5aac37a6f49ad501ee41f"
+    },
+    "pygments__pygments.27649ebb.func_basic__bvcaqo4u": {
+      "sha256": "1451e49695602595bd9eef1b70d962116af69d45e91a3db7445502e61237c8f5"
+    },
+    "pygments__pygments.27649ebb.combine_file__gmjqtq8y": {
+      "sha256": "868e9edb4018896bae38a936d6f39eafd4186ae9bc5354b186f20e13275fde02"
+    },
+    "pygments__pygments.27649ebb.func_basic__l0w8mf0u": {
+      "sha256": "e8d99e8a46ffb28531f8e90953ca27ff4c5d3dcc07e726b57387c0071fa7167a"
+    }
+  },
+  "runner_sha256": "b9abf1f33fd77db7bd910484cb906bdebadc83aa39434c782335f462b289871a",
+  "corpus": "SWE-smith ext16"
+}

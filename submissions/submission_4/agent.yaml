@@ -1,0 +1,33 @@
+# Adapter agent. Trained to open the grep hit that matches the issue.
+# Earlier adapters: swe_lora_v4 (0/38), swe_lora_v5 (1/4), swe_lora_v7 (0/7).
+# Do not upload until a holdout beats submission 2 (4/38).
+#
+# Contract (gemma-4-developer-agent/HARNESS_README.md):
+#   - single base model, the Gemma 4 31B QAT checkpoint
+#   - 9 built-in tools by name
+#   - no skills/ directory
+#   - !include paths relative to the including file
+
+name: gemma4_swe_v3
+
+model: gemma-4-31b-it-qat-w4a16-ct
+adapter: swe_lora
+
+description: >
+  Fast autonomous SWE agent: one search, one minimal edit, one test, submit —
+  within a 4.5 minute budget.
+
+instruction: !include prompts/system.md
+
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+  - submit_patch
+  - search_similar_code
+  - get_code_neighbors
+  - get_code_subgraph
+
+generate_content_config: !include configs/sampling.yaml

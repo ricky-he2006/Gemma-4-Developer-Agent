@@ -1,0 +1,12 @@
+{
+  "tasks": [
+    "fastapi_15661",
+    "requests_7433",
+    "rich_4075"
+  ],
+  "models": [
+    "nvidia/nemotron-3-ultra-550b-a55b",
+    "nvidia/nemotron-3.5-super-vl-120b-a12b",
+    "minimaxai/minimax-m3.1-flash"
+  ]
+}

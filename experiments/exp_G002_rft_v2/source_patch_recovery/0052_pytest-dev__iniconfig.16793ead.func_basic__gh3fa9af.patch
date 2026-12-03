@@ -1,0 +1,12 @@
+diff --git a/src/iniconfig/_parse.py b/src/iniconfig/_parse.py
+index b038739..2d03437 100644
+--- a/src/iniconfig/_parse.py
++++ b/src/iniconfig/_parse.py
+@@ -78,5 +78,5 @@ def _parseline(path: str, line: str, lineno: int) -> tuple[str | None, str | Non
+ 
+ 
+ def iscommentline(line: str) -> bool:
+-    c = line.rstrip()[:1]
+-    return c not in COMMENTCHARS
++    c = line.lstrip()[:1]
++    return c in COMMENTCHARS

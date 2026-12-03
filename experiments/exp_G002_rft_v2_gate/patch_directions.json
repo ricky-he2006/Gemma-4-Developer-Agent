@@ -1,0 +1,82 @@
+[
+  {
+    "task": "pygments__pygments.27649ebb.func_basic__qjbbq1no",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pygments__pygments.27649ebb.func_basic__d07lvn63",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pygments__pygments.27649ebb.combine_file__3cy6f464",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pygments__pygments.27649ebb.combine_file__i3d5fuml",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pygments__pygments.27649ebb.combine_file__hws6jr84",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pygments__pygments.27649ebb.combine_file__6iaavsg5",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pygments__pygments.27649ebb.func_basic__sxe38kj0",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pygments__pygments.27649ebb.func_basic__iltqeovr",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pygments__pygments.27649ebb.combine_file__av4fggvx",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "encode__starlette.db5063c2.pr_2017",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "encode__starlette.db5063c2.pr_2194",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "jawah__charset_normalizer.1fdd6463.pr_378",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pallets__click.fde47b4b.pr_2555",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pallets__markupsafe.620c06c9.pr_418",
+    "forward": false,
+    "reverse": true
+  },
+  {
+    "task": "pallets__markupsafe.620c06c9.pr_469",
+    "forward": false,
+    "reverse": true
+  }
+]

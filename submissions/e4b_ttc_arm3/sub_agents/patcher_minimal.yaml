@@ -1,0 +1,11 @@
+name: patcher_minimal
+agent_class: LlmAgent
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: "Stage 2 Patcher 1: minimal surgical fix."
+instruction: !include ../prompts/patcher_minimal.md
+output_key: patch_1
+include_contents: none
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+tools: []
+generate_content_config: !include ../configs/sampling_patcher.yaml

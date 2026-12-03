@@ -1,0 +1,28 @@
+# Exploratory teacher-to-E4B patch learning; exact audited scoped dataset only.
+rank: 4
+alpha: 8
+dropout: 0.0
+target_modules: [q_proj, k_proj, v_proj, o_proj]
+lr: 0.000002
+epochs: 1
+batch: 1
+grad_accum: 1
+warmup_ratio: 0.05
+scheduler: cosine
+weight_decay: 0.0
+max_grad_norm: 0.5
+grad_abort: 40.0
+step_loss_factor: 1.5
+seed: 1337
+bf16: true
+grad_checkpointing: false
+materialize_weights: true
+attn: sdpa
+qat: true
+max_len: 8192
+decision_windows: true
+train_sampling: sequential
+require_sanity: true
+sanity_report: /home/rickyhe2006/Documents/Gemma-4-Developer-Agent/results/improvement_program_v1/e4b_patch_decision_pilot_v2_sanity.json
+include_runtime_tool_schemas: true
+strip_runtime_tool_descriptions: true

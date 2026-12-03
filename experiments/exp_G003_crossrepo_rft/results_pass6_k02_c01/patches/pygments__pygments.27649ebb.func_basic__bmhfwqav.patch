@@ -1,0 +1,16 @@
+diff --git a/pygments/token.py b/pygments/token.py
+index 2ff7b99..24a8ca3 100644
+--- a/pygments/token.py
++++ b/pygments/token.py
+@@ -26,10 +26,7 @@ class _TokenType(tuple):
+         self.subtypes = set()
+ 
+     def __contains__(self, val):
+-        return self is val or (
+-            type(val) is self.__class__ and
+-            val[:len(self)] == self
+-        )
++        return isinstance(val, self)
+ 
+     def __getattr__(self, val):
+         if not val or not val[0].isupper():

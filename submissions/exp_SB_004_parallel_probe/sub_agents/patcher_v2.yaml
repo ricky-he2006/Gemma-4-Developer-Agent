@@ -1,0 +1,12 @@
+name: patcher_v2
+agent_class: LlmAgent
+model: gemma-4-e4b-it-qat-w4a16-ct
+adapter: e4b_onpolicy_v2
+description: Tool-less v2 patch proposer.
+instruction: !include ../prompts/patcher.md
+output_key: patch_v2
+include_contents: none
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+tools: []
+generate_content_config: !include ../configs/sampling_escalation.yaml

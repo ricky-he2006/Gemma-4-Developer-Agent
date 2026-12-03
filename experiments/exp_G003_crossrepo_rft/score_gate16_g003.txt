@@ -1,0 +1,2 @@
+3/16
+solved=['pygments__pygments.27649ebb.func_basic__l0w8mf0u', 'pygments__pygments.27649ebb.func_basic__hhmo7irk', 'pygments__pygments.27649ebb.func_basic__uv24jeqg']

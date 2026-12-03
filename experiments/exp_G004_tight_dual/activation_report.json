@@ -1,0 +1,12 @@
+{
+  "exp_G001_e4b_sft82": {
+    "bytes": 36346288,
+    "sha256": "1bf07440c7e06997e3a64d76e892c1f362b2cdfe11416d9eed83d5d9251a6d37",
+    "delta_logit_gate": "weights_nonzero"
+  },
+  "e4b_onpolicy_v2": {
+    "bytes": 36346288,
+    "sha256": "b757b5a47c54ae29f0bc508ae5aced6048a4bd6a2fc7b099e5d5e18d5ce0abc5",
+    "delta_logit_gate": "weights_nonzero"
+  }
+}

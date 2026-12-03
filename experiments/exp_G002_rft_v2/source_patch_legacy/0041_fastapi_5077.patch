@@ -1,0 +1,39 @@
+diff --git a/fastapi/dependencies/utils.py b/fastapi/dependencies/utils.py
+index ef3f5641..f607444b 100644
+--- a/fastapi/dependencies/utils.py
++++ b/fastapi/dependencies/utils.py
+@@ -190,9 +190,24 @@ def get_flat_params(dependant: Dependant) -> List[ModelField]:
+     return path_params + query_params + header_params + cookie_params
+ 
+ 
++def _get_globalns(call: Callable[..., Any]) -> Dict[str, Any]:
++    """
++    Get the global namespace for a callable, following the __wrapped__ chain
++    to find the original function's globals (similar to typing.get_type_hints).
++    """
++    nsobj = call
++    seen = {id(nsobj)}
++    while hasattr(nsobj, "__wrapped__"):
++        nsobj = nsobj.__wrapped__
++        if id(nsobj) in seen:
++            raise ValueError(f"wrapper loop when unwrapping {call!r}")
++        seen.add(id(nsobj))
++    return getattr(nsobj, "__globals__", {})
++
++
+ def get_typed_signature(call: Callable[..., Any]) -> inspect.Signature:
+     signature = inspect.signature(call)
+-    globalns = getattr(call, "__globals__", {})
++    globalns = _get_globalns(call)
+     typed_params = [
+         inspect.Parameter(
+             name=param.name,
+@@ -222,7 +237,7 @@ def get_typed_return_annotation(call: Callable[..., Any]) -> Any:
+     if annotation is inspect.Signature.empty:
+         return None
+ 
+-    globalns = getattr(call, "__globals__", {})
++    globalns = _get_globalns(call)
+     return get_typed_annotation(annotation, globalns)
+ 
+ 

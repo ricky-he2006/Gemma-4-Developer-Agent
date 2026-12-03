@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "name": "exp_clean59_skills_7checks_smartlocate",
+    "card_file": "exp_clean59_skills_7checks_smartlocate.md",
+    "kaggle_public": "\u2014 (local 7checks overnight; no upload)",
+    "expected_kaggle": "\u2014",
+    "status": "skills-only no-LoRA; ADK_OK; 120h=SAFE",
+    "package": "/home/rickyhe2006/Documents/Gemma-4-Developer-Agent/submissions/exp_clean59_skills_7checks_smartlocate",
+    "notes": "prompts/agent/sampling untouched vs Step4; skills scripts only (+eval for b40)"
+  },
+  "val32": {
+    "panel": "val32",
+    "n": 32,
+    "resolved": 3,
+    "resolved_ids": [
+      "fastapi_14463",
+      "rich_4077",
+      "fastapi_14297"
+    ],
+    "right_file_pct": 65.625,
+    "nonempty_pct": 96.875,
+    "file_edit_error": 8,
+    "timeout_or_bad_exit": 8,
+    "avg_tools": 14.375,
+    "mean_sec_task": 169.90052424371243,
+    "mean_sec_n": 32,
+    "proj_120_hours": 5.663350808123748,
+    "proj_flag": "SAFE"
+  },
+  "ext16": {
+    "panel": "ext16",
+    "n": 16,
+    "resolved": 4,
+    "resolved_ids": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": null,
+    "nonempty_pct": 81.25,
+    "file_edit_error": 7,
+    "timeout_or_bad_exit": 4,
+    "avg_tools": 16.625,
+    "mean_sec_task": 204.44368351995945,
+    "mean_sec_n": 16,
+    "proj_120_hours": 6.814789450665315,
+    "proj_flag": "SAFE"
+  },
+  "combined": {
+    "panel": "combined48",
+    "n": 48,
+    "resolved": 7,
+    "resolved_ids_val32": [
+      "fastapi_14463",
+      "rich_4077",
+      "fastapi_14297"
+    ],
+    "resolved_ids_ext16": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": 65.625,
+    "nonempty_pct": 91.66666666666667,
+    "file_edit_error": 15,
+    "timeout_or_bad_exit": 12,
+    "avg_tools": 15.125,
+    "mean_sec_task": 181.4149106691281,
+    "proj_120_hours": 6.047163688970937,
+    "proj_flag": "SAFE"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "meta": {
+    "name": "G001 sft82 (submitted challenger)",
+    "card_file": "g001_challenger.md",
+    "kaggle_public": "PENDING (ref 59165460)",
+    "expected_kaggle": "~0.05\u20130.08 (guess vs onpolicy 0.01 / clean59 0.08)",
+    "status": "submitted",
+    "package": "Bounded G001 `exp_G001_e4b_sft82`, 24/24/3min/30s at submit. Current on-disk challenger zip may be budget_28 \u2014 see budget_28 card.",
+    "notes": "Phase0 locked bar 7/48 under Kaggle budgets."
+  },
+  "val32": {
+    "panel": "val32",
+    "n": 32,
+    "resolved": 3,
+    "resolved_ids": [
+      "rich_4077",
+      "fastapi_14077",
+      "rich_3067"
+    ],
+    "right_file_pct": 59.375,
+    "nonempty_pct": 81.25,
+    "file_edit_error": 6,
+    "timeout_or_bad_exit": 19,
+    "avg_tools": 15.65625,
+    "mean_sec_task": 128.47884856909513,
+    "mean_sec_n": 32,
+    "proj_120_hours": 4.2826282856365046,
+    "proj_flag": "SAFE"
+  },
+  "ext16": {
+    "panel": "ext16",
+    "n": 16,
+    "resolved": 4,
+    "resolved_ids": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": null,
+    "nonempty_pct": 75.0,
+    "file_edit_error": 5,
+    "timeout_or_bad_exit": 8,
+    "avg_tools": 15.0625,
+    "mean_sec_task": 123.48220984637737,
+    "mean_sec_n": 16,
+    "proj_120_hours": 4.116073661545912,
+    "proj_flag": "SAFE"
+  },
+  "combined": {
+    "panel": "combined48",
+    "n": 48,
+    "resolved": 7,
+    "resolved_ids_val32": [
+      "rich_4077",
+      "fastapi_14077",
+      "rich_3067"
+    ],
+    "resolved_ids_ext16": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "right_file_pct": 59.375,
+    "nonempty_pct": 79.16666666666667,
+    "file_edit_error": 11,
+    "timeout_or_bad_exit": 27,
+    "avg_tools": 15.458333333333334,
+    "mean_sec_task": 126.81330232818921,
+    "proj_120_hours": 4.227110077606307,
+    "proj_flag": "SAFE"
+  }
+}

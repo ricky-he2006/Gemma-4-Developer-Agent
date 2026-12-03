@@ -1,0 +1,27 @@
+diff --git a/pygments/lexer.py b/pygments/lexer.py
+index 3061964..5d94bf9 100644
+--- a/pygments/lexer.py
++++ b/pygments/lexer.py
+@@ -145,9 +145,9 @@ class Lexer(metaclass=LexerMeta):
+     def __init__(self, **options):
+         """
+         This constructor takes arbitrary options as keyword arguments.
+-        Every subclass must first process its own options and then call
+-        the `Lexer` constructor, since it processes the basic
+-        options like `stripnl`.
++        Every subclass must process its own options and then call
++        the `Lexer` constructor, as it handles basic options like `stripnl`.
++        """
+ 
+         An example looks like this:
+ 
+@@ -156,8 +156,7 @@ class Lexer(metaclass=LexerMeta):
+            def __init__(self, **options):
+                self.compress = options.get('compress', '')
+                Lexer.__init__(self, **options)
+-
+-        As these options must all be specifiable as strings (due to the
++        # As these options must all be specifiable as strings (due to the
+         command line usage), there are various utility functions
+         available to help with that, see `Utilities`_.
+         """

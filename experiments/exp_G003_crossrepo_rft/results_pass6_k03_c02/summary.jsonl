@@ -1,0 +1,8 @@
+{"instance_id": "pygments__pygments.27649ebb.combine_file__mcdbephk", "resolved": false, "exit_code": 1, "patch_chars": 583, "tool_calls": 10, "duration_seconds": 181.6, "error": ""}
+{"instance_id": "pygments__pygments.27649ebb.func_basic__lha2lfx4", "resolved": true, "exit_code": 0, "patch_chars": 809, "tool_calls": 14, "duration_seconds": 214.4, "error": ""}
+{"instance_id": "pygments__pygments.27649ebb.func_basic__own7zwwb", "resolved": false, "exit_code": -1, "patch_chars": 0, "tool_calls": 7, "duration_seconds": 192.8, "error": "Agent exceeded session timeout (3.0 min)"}
+{"instance_id": "pygments__pygments.27649ebb.func_basic__thlpw4dj", "resolved": false, "exit_code": 1, "patch_chars": 429, "tool_calls": 13, "duration_seconds": 135.2, "error": ""}
+{"instance_id": "pygments__pygments.27649ebb.func_basic__ubfjp4zw", "resolved": true, "exit_code": 0, "patch_chars": 507, "tool_calls": 9, "duration_seconds": 141.0, "error": ""}
+{"instance_id": "pygments__pygments.27649ebb.func_basic__ul2a474w", "resolved": false, "exit_code": 2, "patch_chars": 795, "tool_calls": 10, "duration_seconds": 214.1, "error": "Agent exceeded session timeout (3.0 min)"}
+{"instance_id": "pygments__pygments.27649ebb.func_basic__cmo8h33f", "resolved": true, "exit_code": 0, "patch_chars": 578, "tool_calls": 8, "duration_seconds": 89.5, "error": ""}
+{"instance_id": "pygments__pygments.27649ebb.func_basic__lg1i7y7o", "resolved": true, "exit_code": 0, "patch_chars": 491, "tool_calls": 12, "duration_seconds": 136.2, "error": ""}

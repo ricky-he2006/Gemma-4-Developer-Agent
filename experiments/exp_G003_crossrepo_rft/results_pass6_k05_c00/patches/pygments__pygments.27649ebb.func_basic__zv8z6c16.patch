@@ -1,0 +1,29 @@
+diff --git a/pygments/lexers/robotframework.py b/pygments/lexers/robotframework.py
+index 2d9b90e..206596b 100644
+--- a/pygments/lexers/robotframework.py
++++ b/pygments/lexers/robotframework.py
+@@ -85,6 +85,12 @@ class RobotFrameworkLexer(Lexer):
+ class VariableTokenizer:
+ 
+     def tokenize(self, string, token):
++        if '=' in string and token not in (COMMENT, ERROR):
++            parts = string.split('=', 1)
++            yield parts[0], token
++            yield '=', Token.Punctuation.Assignment
++            yield parts[1], token
++
+         var = VariableSplitter(string, identifiers='$@%&')
+         if var.start < 0 or token in (COMMENT, ERROR):
+             yield string, token
+diff --git a/pygments/token.py b/pygments/token.py
+index f78018a..84a2040 100644
+--- a/pygments/token.py
++++ b/pygments/token.py
+@@ -71,6 +71,7 @@ Number = Literal.Number
+ Punctuation = Token.Punctuation
+ Operator = Token.Operator
+ Comment = Token.Comment
++Assignment = Token.Punctuation.Assignment
+ 
+ # Generic types for non-source code
+ Generic = Token.Generic

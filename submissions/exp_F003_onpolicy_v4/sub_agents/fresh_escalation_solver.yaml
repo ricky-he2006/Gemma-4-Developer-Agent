@@ -1,0 +1,17 @@
+name: fresh_escalation_solver
+agent_class: LlmAgent
+model: gemma-4-e4b-it-qat-w4a16-ct
+adapter: exp_F003_e4b_onpolicy_v4
+description: >
+  Stage 2 Fresh Escalation Solver: inspects /workspace via git diff / read_file,
+  tries an alternate root cause or edge-case fix, verifies, and submits non-empty diff.
+instruction: !include ../prompts/escalation_solver.md
+include_contents: none
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - submit_patch
+generate_content_config: !include ../configs/sampling_escalation.yaml

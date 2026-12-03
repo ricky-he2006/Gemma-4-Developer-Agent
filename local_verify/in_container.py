@@ -210,7 +210,8 @@ def run_pytest(targets: list[str]) -> tuple[int, str]:
     cmd = (
         f"cd {WS} && PYTHONSAFEPATH=1 PYTHONNOUSERSITE=1 python3 -s -m pytest "
         + " ".join(targets)
-        + f" --junitxml={junit} -p no:anyio -o timeout=0 "
+        + f" --junitxml={junit} -p no:anyio -p no:inline-snapshot "
+        + "-p no:inline_snapshot -o timeout=0 "
         + '-o python_classes="Test* *Test" -q'
     )
     rc, out = sh(cmd, timeout=1800)
@@ -264,6 +265,8 @@ def main() -> int:
 
     if agent_patch.strip():
         p = OUT / "agent_patch.diff"
+        if not agent_patch.endswith("\n"):
+            agent_patch += "\n"
         p.write_text(agent_patch, encoding="utf-8")
         if not apply_patch_ladder(p, "agent"):
             report = {"task": task_id, "resolved": False, "mode": mode,
@@ -274,6 +277,8 @@ def main() -> int:
     reset_protected(test_patch_text, agent_patch)
 
     tp = OUT / "test_patch.diff"
+    if test_patch_text and not test_patch_text.endswith("\n"):
+        test_patch_text += "\n"
     tp.write_text(test_patch_text, encoding="utf-8")
     if not apply_patch_ladder(tp, "test"):
         report = {"task": task_id, "resolved": False, "mode": mode,

@@ -1,0 +1,16 @@
+diff --git a/pygments/lexers/robotframework.py b/pygments/lexers/robotframework.py
+index a96ae3c..1593aa7 100644
+--- a/pygments/lexers/robotframework.py
++++ b/pygments/lexers/robotframework.py
+@@ -127,8 +127,11 @@ class RowTokenizer:
+         commented = False
+         heading = False
+         for index, value in enumerate(self._splitter.split(row)):
++            if not value:
++                continue
+             # First value, and every second after that, is a separator.
+             index, separator = divmod(index-1, 2)
++            if value.startswith('#'):
+             if value.startswith('#'):
+                 commented = True
+             elif index == 0 and value.startswith('*'):

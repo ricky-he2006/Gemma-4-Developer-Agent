@@ -1,0 +1,2 @@
+exp_G001_budget_28: n=32 | resolved=4/32 (12.5%) | rf_all=18/32 (56.2%) | rf_fail=14/28 (50.0%) | non_empty=24/32 (75.0%) | avg_tools=18.2 | exit=2:3 | exit=124:1 | FileEditError:11 | timeout_300s:0
+  RESOLVED: ['fastapi_14463', 'fastapi_14360', 'rich_4077', 'fastapi_14077']

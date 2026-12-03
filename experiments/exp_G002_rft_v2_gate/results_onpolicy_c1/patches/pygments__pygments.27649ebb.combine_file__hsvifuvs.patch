@@ -1,0 +1,63 @@
+diff --git a/pygments/lexers/configs.py b/pygments/lexers/configs.py
+index f59ea36..2acacdd 100644
+--- a/pygments/lexers/configs.py
++++ b/pygments/lexers/configs.py
+@@ -71,10 +71,13 @@ class IniLexer(RegexLexer):
+     }
+ 
+     def analyse_text(text):
+-        npos = text.find('\n')
+-        if npos <= 3:
+-            return False
+-        if text[0] == '}' and text[npos-1] == '[':
++        # Check for INI section header [section]
++        if re.search(r'^\[[^\]]+\]', text.splitlines()):
++            return 1.0
++        # Check for key = value or key: value
++        if re.search(r'^\s*[^=:]+\s*[:=]\s*.*', text.splitlines()):
++            return 0.9
++        return 0.0npos-1] == '[':
+             return 0.8
+         return True
+ 
+diff --git a/repro.py b/repro.py
+new file mode 100644
+index 0000000..187e7bc
+--- /dev/null
++++ b/repro.py
+@@ -0,0 +1,35 @@
++from pygments.lexers import guess_lexer
++from pygments.lexers import IniLexer
++import sys
++
++def test_lexer_guessing():
++    # Test case 1: Should be CarbonLexer, but returns IniLexer
++    code1 = """package Sorting api;
++
++abstract class C {
++  var a: i32;
++}
++
++base class B {
++  var value_b: i32;
++}
++
++impl JustX as X {}
++"""
++    lexer1 = guess_lexer(code1)
++    print(f"Test 1: Expected CarbonLexer, Got {lexer1.__class__.__name__}")
++    assert lexer1.__class__.__name__ == "CarbonLexer", f"Test 1 Failed: Got {lexer1.__class__.__name__}"
++
++    # Test case 2: Should be BrainfuckLexer, but returns IniLexer
++    code2 = ">>[-]<<[->>+<<]"
++    lexer2 = guess_lexer(code2)
++    print(f"Test 2: Expected BrainfuckLexer, Got {lexer2.__class__.__name__}")
++    assert lexer2.__class__.__name__ == "BrainfuckLexer", f"Test 2 Failed: Got {lexer2.__class__.__name__}"
++
++if __name__ == "__main__":
++    try:
++        test_lexer_guessing()
++        print("All tests passed.")
++    except AssertionError as e:
++        print(f"Test failed: {e}", file=sys.stderr)
++        sys.exit(1)

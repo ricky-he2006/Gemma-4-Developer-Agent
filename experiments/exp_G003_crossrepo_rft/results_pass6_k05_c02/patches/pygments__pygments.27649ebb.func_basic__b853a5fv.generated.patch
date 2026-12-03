@@ -1,0 +1,13 @@
+diff --git a/pygments/scanner.py b/pygments/scanner.py
+index 112da34..2852fcc 100644
+--- a/pygments/scanner.py
++++ b/pygments/scanner.py
+@@ -94,7 +94,7 @@ class Scanner:
+ 
+     def get_char(self):
+         """Scan exactly one char."""
+-        self.scan('.')
++        self.scan(r'.|\n')
+ 
+     def __repr__(self):
+         return '<%s %d/%d>' % (

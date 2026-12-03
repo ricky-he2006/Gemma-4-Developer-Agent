@@ -1,0 +1,13 @@
+diff --git a/pygments/util.py b/pygments/util.py
+index 16a363a..b54bac0 100644
+--- a/pygments/util.py
++++ b/pygments/util.py
+@@ -235,7 +235,7 @@ def format_lines(var_name, seq, raw=False, indent_level=0):
+     lines.append(base_indent + var_name + ' = (')
+     if not raw:
+         for i in seq:
+-            lines.append(inner_indent + i + ',')
++            lines.append(inner_indent + repr(i) + ',')
+     else:
+         for i in seq:
+             r = repr(i + "'")

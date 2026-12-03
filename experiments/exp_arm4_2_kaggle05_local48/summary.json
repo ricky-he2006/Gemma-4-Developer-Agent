@@ -1,0 +1,27 @@
+{
+  "candidate": "exp_arm4_2_kaggle05_local48",
+  "kaggle_public": 0.05,
+  "val32": "3/32",
+  "ext16": "3/16",
+  "combined": "6/48",
+  "right_file": "65.6%",
+  "nonempty": "93.8%",
+  "avg_tools": "13.7",
+  "solved_val32": [
+    "fastapi_14360",
+    "fastapi_14616",
+    "fastapi_14077"
+  ],
+  "solved_ext16": [
+    "pallets__click.fde47b4b.pr_2555",
+    "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+    "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+  ],
+  "activation": {
+    "base_ok": true,
+    "sample_token": "token_id:568",
+    "activation_passed": true,
+    "note": "no adapter"
+  },
+  "ADK_VALIDATION": "OK"
+}

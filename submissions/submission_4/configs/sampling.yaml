@@ -1,0 +1,11 @@
+# Generation parameters.
+# No thinking_level key. thinking_budget 0 keeps the first tool call inside
+# the output cap. old_string is the last key, so 768 tokens dropped it
+# whenever new_string was long.
+temperature: 0.1
+top_p: 0.95
+frequency_penalty: 0.4
+max_output_tokens: 2048
+thinking_config:
+  thinking_budget: 0
+  include_thoughts: false

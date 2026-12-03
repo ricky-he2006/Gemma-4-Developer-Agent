@@ -1,0 +1,18 @@
+diff --git a/pygments/formatters/html.py b/pygments/formatters/html.py
+index 384be4a..99ba1a4 100644
+--- a/pygments/formatters/html.py
++++ b/pygments/formatters/html.py
+@@ -433,8 +433,12 @@ class HtmlFormatter(Formatter):
+             self._ctags = ctags.CTags(self.tagsfile)
+ 
+         linenos = options.get('linenos', False)
+-        if linenos == 'inline':
++        if linenos is True:
++            self.linenos = 0
++        elif linenos == 'inline':
+             self.linenos = 2
++        elif linenos == 'table':
++            self.linenos = 1
+         elif linenos:
+             # compatibility with <= 0.7
+             self.linenos = 1

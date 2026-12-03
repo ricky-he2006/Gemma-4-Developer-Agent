@@ -1,0 +1,212 @@
+{
+  "finished_utc": "2026-12-01T20:35:57.250602+00:00",
+  "results": {
+    "step4": {
+      "label": "exp_clean59_skills_repolens_patchcheck",
+      "val32": 4,
+      "ext16": 4,
+      "total": 8,
+      "file_edit_error": 22,
+      "mean_sec_task": 179.72628278533617,
+      "proj_120_hours": 5.990876092844539,
+      "proj_flag": "SAFE"
+    },
+    "A": {
+      "label": "exp_clean59_skills_b28",
+      "val32": 1,
+      "ext16": 4,
+      "total": 5,
+      "solved_val32": [
+        "fastapi_14463"
+      ],
+      "solved_ext16": [
+        "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+        "pallets__click.fde47b4b.pr_2555",
+        "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+        "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+      ],
+      "file_edit_error": 20,
+      "mean_sec_task": 166.67120483517647,
+      "proj_flag": "SAFE",
+      "proj_120_hours": 5.555706827839216,
+      "ADK_VALIDATION": "OK",
+      "activation": {
+        "activation_passed": true,
+        "max_abs_delta_logit": null,
+        "note": "base"
+      },
+      "combined_metrics": {
+        "panel": "combined48",
+        "n": 48,
+        "resolved": 5,
+        "resolved_ids_val32": [
+          "fastapi_14463"
+        ],
+        "resolved_ids_ext16": [
+          "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+          "pallets__click.fde47b4b.pr_2555",
+          "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+          "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+        ],
+        "right_file_pct": 62.5,
+        "nonempty_pct": 83.33333333333333,
+        "file_edit_error": 20,
+        "timeout_or_bad_exit": 26,
+        "avg_tools": 12.458333333333334,
+        "mean_sec_task": 166.67120483517647,
+        "proj_120_hours": 5.555706827839216,
+        "proj_flag": "SAFE"
+      }
+    },
+    "B": {
+      "label": "exp_clean59_skills_t02",
+      "val32": 2,
+      "ext16": 3,
+      "total": 5,
+      "solved_val32": [
+        "fastapi_14463",
+        "fastapi_14077"
+      ],
+      "solved_ext16": [
+        "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+        "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+        "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+      ],
+      "file_edit_error": 22,
+      "mean_sec_task": 177.30986754099527,
+      "proj_flag": "SAFE",
+      "proj_120_hours": 5.910328918033176,
+      "ADK_VALIDATION": "OK",
+      "activation": {
+        "activation_passed": true,
+        "max_abs_delta_logit": null,
+        "note": "base"
+      },
+      "combined_metrics": {
+        "panel": "combined48",
+        "n": 48,
+        "resolved": 5,
+        "resolved_ids_val32": [
+          "fastapi_14463",
+          "fastapi_14077"
+        ],
+        "resolved_ids_ext16": [
+          "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+          "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+          "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+        ],
+        "right_file_pct": 65.625,
+        "nonempty_pct": 89.58333333333333,
+        "file_edit_error": 22,
+        "timeout_or_bad_exit": 19,
+        "avg_tools": 14.395833333333334,
+        "mean_sec_task": 177.30986754099527,
+        "proj_120_hours": 5.910328918033176,
+        "proj_flag": "SAFE"
+      }
+    },
+    "C": {
+      "label": "exp_clean59_skills_repolens_tests",
+      "val32": 1,
+      "ext16": 4,
+      "total": 5,
+      "solved_val32": [
+        "fastapi_14463"
+      ],
+      "solved_ext16": [
+        "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+        "pallets__click.fde47b4b.pr_2555",
+        "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+        "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+      ],
+      "file_edit_error": 20,
+      "mean_sec_task": 174.09967178603014,
+      "proj_flag": "SAFE",
+      "proj_120_hours": 5.803322392867671,
+      "ADK_VALIDATION": "OK",
+      "activation": {
+        "activation_passed": true,
+        "max_abs_delta_logit": null,
+        "note": "base"
+      },
+      "combined_metrics": {
+        "panel": "combined48",
+        "n": 48,
+        "resolved": 5,
+        "resolved_ids_val32": [
+          "fastapi_14463"
+        ],
+        "resolved_ids_ext16": [
+          "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+          "pallets__click.fde47b4b.pr_2555",
+          "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+          "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+        ],
+        "right_file_pct": 65.625,
+        "nonempty_pct": 91.66666666666667,
+        "file_edit_error": 20,
+        "timeout_or_bad_exit": 10,
+        "avg_tools": 14.541666666666666,
+        "mean_sec_task": 174.09967178603014,
+        "proj_120_hours": 5.803322392867671,
+        "proj_flag": "SAFE"
+      }
+    },
+    "D": {
+      "label": "exp_clean59_skills_auditor",
+      "val32": 0,
+      "ext16": 3,
+      "total": 3,
+      "solved_val32": [],
+      "solved_ext16": [
+        "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+        "pygments__pygments.27649ebb.func_basic__d07lvn63",
+        "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+      ],
+      "file_edit_error": 21,
+      "mean_sec_task": 190.2139873902003,
+      "proj_flag": "SAFE",
+      "proj_120_hours": 6.34046624634001,
+      "ADK_VALIDATION": "OK",
+      "activation": {
+        "activation_passed": true,
+        "max_abs_delta_logit": null,
+        "note": "base"
+      },
+      "combined_metrics": {
+        "panel": "combined48",
+        "n": 48,
+        "resolved": 3,
+        "resolved_ids_val32": [],
+        "resolved_ids_ext16": [
+          "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+          "pygments__pygments.27649ebb.func_basic__d07lvn63",
+          "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+        ],
+        "right_file_pct": 71.875,
+        "nonempty_pct": 95.83333333333333,
+        "file_edit_error": 21,
+        "timeout_or_bad_exit": 17,
+        "avg_tools": 16.666666666666668,
+        "mean_sec_task": 190.2139873902003,
+        "proj_120_hours": 6.34046624634001,
+        "proj_flag": "SAFE"
+      }
+    }
+  },
+  "best": {
+    "label": "exp_clean59_skills_repolens_patchcheck",
+    "val32": 4,
+    "ext16": 4,
+    "total": 8,
+    "file_edit_error": 22,
+    "mean_sec_task": 179.72628278533617,
+    "proj_120_hours": 5.990876092844539,
+    "proj_flag": "SAFE"
+  },
+  "promoted": false,
+  "sha256": null,
+  "kaggle_upload": false,
+  "test_d_rerun": true,
+  "test_d_fix": "removed literal adapter: none (ADK treats it as named adapter)"
+}

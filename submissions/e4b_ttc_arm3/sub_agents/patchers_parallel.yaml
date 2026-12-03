@@ -1,0 +1,10 @@
+name: patchers_parallel
+agent_class: ParallelAgent
+description: >
+  Stage 2 ParallelAgent: runs 4 text-only Patchers concurrently at temperature 0.5
+  on Stage 1's localized snippet.
+sub_agents:
+  - config_path: patcher_minimal.yaml
+  - config_path: patcher_guard.yaml
+  - config_path: patcher_alt.yaml
+  - config_path: patcher_wildcard.yaml

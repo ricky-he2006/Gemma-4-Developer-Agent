@@ -1,0 +1,20 @@
+name: fixer_b
+agent_class: LlmAgent
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: >
+  No-LoRA E4B attempt agent (fixer_b). Saves candidate patch; does not submit.
+instruction: !include ../prompts/fixer_b.md
+output_key: fixer_b_status
+include_contents: default
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+skills:
+  - skills/repolens
+  - skills/patchcheck
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - write_file
+  - get_status
+generate_content_config: !include ../configs/sampling.yaml

@@ -1,0 +1,2 @@
+exp_G003_crossrepo_rft: n=32 | resolved=2/32 (6.2%) | rf_all=17/32 (53.1%) | rf_fail=15/30 (50.0%) | non_empty=22/32 (68.8%) | avg_tools=20.0 | exit=2:4 | exit=124:2 | FileEditError:9 | timeout_300s:0
+  RESOLVED: ['rich_4077', 'fastapi_14077']

@@ -1,0 +1,13 @@
+diff --git a/pygments/lexer.py b/pygments/lexer.py
+index 3061964..99d5dce 100644
+--- a/pygments/lexer.py
++++ b/pygments/lexer.py
+@@ -41,6 +41,8 @@ class LexerMeta(type):
+     """
+ 
+     def __new__(mcs, name, bases, d):
++        if d is None:
++            raise TypeError('name, bases, and d must be provided to __new__')
+         if 'analyse_text' in d:
+             d['analyse_text'] = make_analysator(d['analyse_text'])
+         return type.__new__(mcs, name, bases, d)

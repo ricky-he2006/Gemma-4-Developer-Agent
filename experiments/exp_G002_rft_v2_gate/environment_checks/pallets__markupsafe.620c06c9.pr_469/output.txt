@@ -1,0 +1,5 @@
+STDOUT:
+............ssssssssssss                                                 [100%]
+12 passed, 12 skipped in 0.02s
+
+STDERR:

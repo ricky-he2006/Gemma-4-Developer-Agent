@@ -1,0 +1,6 @@
+{
+  "formula": "0.85*e4b_onpolicy_v2 + 0.15*exp_G001_e4b_sft82",
+  "combination": "linear",
+  "keys": 264,
+  "bytes": 36346256
+}

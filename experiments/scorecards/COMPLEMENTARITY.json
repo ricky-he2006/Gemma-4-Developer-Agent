@@ -1,0 +1,63 @@
+{
+  "g001_challenger": {
+    "val32": [
+      "rich_4077",
+      "fastapi_14077",
+      "rich_3067"
+    ],
+    "ext16": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "combined_n": 7,
+    "proj_flag": "SAFE",
+    "proj_120_hours": 4.227110077606307
+  },
+  "g001_budget_28": {
+    "val32": [
+      "fastapi_14463",
+      "fastapi_14360",
+      "rich_4077",
+      "fastapi_14077"
+    ],
+    "ext16": [
+      "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "combined_n": 8,
+    "proj_flag": "SAFE",
+    "proj_120_hours": 5.086062405341202
+  },
+  "onpolicy_v2": {
+    "val32": [
+      "fastapi_14616",
+      "rich_3067"
+    ],
+    "ext16": [
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "combined_n": 5,
+    "proj_flag": "SAFE",
+    "proj_120_hours": 4.116791821685102
+  },
+  "clean59": {
+    "val32": [],
+    "ext16": [],
+    "combined_n": 0,
+    "proj_flag": "SAFE",
+    "proj_120_hours": 3.6488931245274014
+  },
+  "arm4_2": {
+    "val32": [],
+    "ext16": [],
+    "combined_n": 0,
+    "proj_flag": "NO_DATA",
+    "proj_120_hours": null
+  }
+}

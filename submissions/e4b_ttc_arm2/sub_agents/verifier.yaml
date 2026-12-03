@@ -1,0 +1,16 @@
+name: sequential_verifier
+agent_class: LlmAgent
+model: gemma-4-e4b-it-qat-w4a16-ct
+description: >
+  Stage 3 Sequential Verifier: applies and tests each of the 4 patch proposals
+  sequentially, submits immediately on first pass, or runs 1 repair turn and submits.
+instruction: !include ../prompts/verifier.md
+include_contents: none
+disallow_transfer_to_parent: true
+disallow_transfer_to_peers: true
+tools:
+  - edit_file
+  - run_command
+  - read_file
+  - submit_patch
+generate_content_config: !include ../configs/sampling.yaml

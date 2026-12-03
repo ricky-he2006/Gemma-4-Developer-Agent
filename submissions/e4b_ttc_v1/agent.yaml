@@ -1,0 +1,46 @@
+# Root agent — e4b_ttc_v1 (E4B Agentless + Test-Time-Compute pipeline).
+#
+# Design (2026-11-22):
+#   - Stage 1 localize: `localizer` sub-agent (fresh context, output_key
+#     ttc_localization) runs the deterministic locate.py in-sandbox.
+#   - Stage 2 best-of-4: `patcher` sub-agent called up to 4x from a clean
+#     workspace (temperature 0.5, include_contents none => independent
+#     samples); each candidate is verified with the deterministic
+#     verify.py; workspace reset between candidates; best kept.
+#   - Stage 3 repair: root agent applies the best candidate (or edits
+#     directly if none), then up to 2 focused repairs from the pytest tail.
+#   - Stage 4: scratch cleanup + submit_patch.
+#
+# Harness notes (gemma-4-developer-agent/HARNESS_README.md):
+#   - single base model: gemma-4-e4b-it-qat-w4a16-ct
+#   - no `skills:` key on the root agent (Kaggle discussion 750350: root
+#     skills once returned 0.00 with no error); skill scripts are delivered
+#     in-sandbox via run_command heredoc (see skills/*/SKILL.md).
+#   - run_skill_script executes on the host, not in /workspace, so it is
+#     not used for repo-local logic.
+#   - get_code_subgraph stays removed (vLLM list-arg tool-call hang risk).
+
+name: gemma4_e4b_ttc
+
+model: gemma-4-e4b-it-qat-w4a16-ct
+
+description: >
+  Three-stage test-time-compute SWE pipeline: localize once, best-of-4
+  candidate patches verified deterministically, one repair round, submit.
+
+instruction: !include prompts/system.md
+
+tools:
+  - run_command
+  - read_file
+  - edit_file
+  - get_status
+  - submit_patch
+  - agent_tool:
+      config_path: sub_agents/localizer.yaml
+      skip_summarization: true
+  - agent_tool:
+      config_path: sub_agents/patcher.yaml
+      skip_summarization: true
+
+generate_content_config: !include configs/sampling.yaml

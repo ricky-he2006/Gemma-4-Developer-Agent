@@ -1,0 +1,12 @@
+{
+  "source_submission": "/home/rickyhe2006/Documents/Gemma-4-Developer-Agent/submissions/e4b_ttc_arm4_2_clean59",
+  "adapter": "e4b_clean59_v1",
+  "kaggle_note": "0.08 public score submission lineage (arm4 clean59)",
+  "protocol": "same as G001 challenger local 7/48: val32+ext16, 24/24/3min/30s",
+  "budgets": {
+    "max_time_minutes": 3.0,
+    "max_tool_calls": 24,
+    "max_turns": 24,
+    "timeout_seconds": 30
+  }
+}

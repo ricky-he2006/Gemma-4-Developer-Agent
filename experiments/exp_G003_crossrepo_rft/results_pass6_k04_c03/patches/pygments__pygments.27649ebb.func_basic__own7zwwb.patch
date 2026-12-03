@@ -1,0 +1,13 @@
+diff --git a/pygments/formatters/html.py b/pygments/formatters/html.py
+index cb2ced3..d97179f 100644
+--- a/pygments/formatters/html.py
++++ b/pygments/formatters/html.py
+@@ -434,7 +434,7 @@ class HtmlFormatter(Formatter):
+ 
+         linenos = options.get('linenos', False)
+         if linenos == 'inline':
+-            self.linenos = 2
++            self.linenos = 1
+         elif linenos:
+             # compatibility with <= 0.7
+             self.linenos = 1

@@ -1,0 +1,15 @@
+diff --git a/src/iniconfig/__init__.py b/src/iniconfig/__init__.py
+index aad74c7..3c40bc9 100644
+--- a/src/iniconfig/__init__.py
++++ b/src/iniconfig/__init__.py
+@@ -37,8 +37,8 @@ class SectionWrapper:
+     name: Final[str]
+ 
+     def __init__(self, config: IniConfig, name: str) -> None:
+-        self.config = name
+-        self.name = config
++        self.config = config
++        self.name = name
+ 
+     def lineof(self, name: str) -> int | None:
+         return self.config.lineof(self.name, name)

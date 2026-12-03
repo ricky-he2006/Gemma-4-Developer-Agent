@@ -1,0 +1,14 @@
+diff --git a/pygments/formatters/rtf.py b/pygments/formatters/rtf.py
+index 7f8b7e4..05f942e 100644
+--- a/pygments/formatters/rtf.py
++++ b/pygments/formatters/rtf.py
+@@ -147,7 +147,8 @@ class RtfFormatter(Formatter):
+                 self.lineno_color = _ansimap['ansibrightblack']
+             else:
+                 # style color is assumed to be a hex triplet as other
+-                # colors in pygments/style.py
++                # colors in pygments/style.py. Use it as fallback.
++                self.lineno_color = self.style.line_number_color
+                 self.lineno_color = self.style.line_number_color
+ 
+         self.color_mapping = self._create_color_mapping()

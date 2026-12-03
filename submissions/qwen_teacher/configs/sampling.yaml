@@ -1,0 +1,16 @@
+# Teacher sampling: thinking ON.
+#
+# The vLLM server runs with --reasoning-parser qwen3 and
+# --enable-auto-tool-choice. The ADK->vLLM bridge
+# (adk_submission/resolvers/generation.py: apply_thinking_config_to_model)
+# maps thinking_budget > 0 to enable_thinking=True and
+# thinking_token_budget=<budget>, so thinking is on and bounded.
+# include_thoughts keeps the thought parts in the session history so the
+# recorded trajectory carries the model's actual reasoning.
+
+temperature: 0.2
+top_p: 0.95
+max_output_tokens: 16384
+thinking_config:
+  thinking_budget: 4096
+  include_thoughts: true

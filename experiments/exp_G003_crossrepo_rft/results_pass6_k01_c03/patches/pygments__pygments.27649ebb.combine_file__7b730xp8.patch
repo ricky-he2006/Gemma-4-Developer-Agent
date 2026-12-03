@@ -1,0 +1,11 @@
+diff --git a/pygments/lexers/email.py b/pygments/lexers/email.py
+index d1847d8..01f71fc 100644
+--- a/pygments/lexers/email.py
++++ b/pygments/lexers/email.py
+@@ -129,5 +129,5 @@ class EmailLexer(DelegatingLexer):
+     version_added = '2.5'
+ 
+     def __init__(self, **options):
+-        super().__init__(MIMELexer, EmailHeaderLexer, Comment, **options)
++        super().__init__((MIMELexer, EmailHeaderLexer, Comment), **options)
+         self.some_option = options.get('extra_option', 10)

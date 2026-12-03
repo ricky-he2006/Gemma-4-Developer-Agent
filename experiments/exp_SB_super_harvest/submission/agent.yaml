@@ -1,0 +1,8 @@
+# Isolated Super harvest — baseline-only, arm4_3 prompts untouched.
+name: sb_super_harvest
+agent_class: SequentialAgent
+description: >
+  Fail-fast Super teacher harvest: Stage-1 baseline solver only (no Stage-2
+  escalation). Turn budget capped externally at 24.
+sub_agents:
+  - config_path: sub_agents/baseline_solver.yaml

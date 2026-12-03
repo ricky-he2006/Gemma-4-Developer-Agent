@@ -1,0 +1,17 @@
+# Ultra neotron-3-ultra-550b-a55b failed trajectories: 15 completed fails (user said 13; disk has 15). ATIF has no finish_reason field.
+# mode: finish_reason=length? NO | raw <TOOLCALL>? NO | dominant=agent_session_timeout_5min (14/15); requests_7505=test_fail exit=1 last tool_calls empty
+fastapi_15589	exit=-1	turns=58	finish_reason=absent_in_atif	content_len=337	tool_calls=structured	http/err=agent_session_timeout_5min
+fastapi_15023	exit=-1	turns=57	finish_reason=absent_in_atif	content_len=629	tool_calls=structured	http/err=agent_session_timeout_5min
+requests_7427	exit=1	turns=39	finish_reason=absent_in_atif	content_len=176	tool_calls=structured	http/err=agent_session_timeout_5min
+rich_4070	exit=-1	turns=26	finish_reason=absent_in_atif	content_len=170	tool_calls=structured	http/err=agent_session_timeout_5min
+fastapi_15661	exit=-1	turns=55	finish_reason=absent_in_atif	content_len=44	tool_calls=structured	http/err=agent_session_timeout_5min
+fastapi_15030	exit=2	turns=57	finish_reason=absent_in_atif	content_len=68	tool_calls=structured	http/err=agent_session_timeout_5min
+fastapi_14964	exit=1	turns=62	finish_reason=absent_in_atif	content_len=396	tool_calls=structured	http/err=agent_session_timeout_5min
+requests_7433	exit=1	turns=46	finish_reason=absent_in_atif	content_len=156	tool_calls=structured	http/err=agent_session_timeout_5min
+rich_4075	exit=-1	turns=49	finish_reason=absent_in_atif	content_len=129	tool_calls=structured	http/err=agent_session_timeout_5min
+fastapi_15280	exit=2	turns=48	finish_reason=absent_in_atif	content_len=0	tool_calls=structured	http/err=agent_session_timeout_5min
+fastapi_14978	exit=-1	turns=26	finish_reason=absent_in_atif	content_len=71	tool_calls=structured	http/err=agent_session_timeout_5min
+requests_7505	exit=1	turns=49	finish_reason=absent_in_atif	content_len=22	tool_calls=empty	http/err=none
+requests_7315	exit=-1	turns=36	finish_reason=absent_in_atif	content_len=1615	tool_calls=structured	http/err=agent_session_timeout_5min
+rich_4076	exit=-1	turns=56	finish_reason=absent_in_atif	content_len=93	tool_calls=structured	http/err=agent_session_timeout_5min
+fastapi_14258	exit=-1	turns=43	finish_reason=absent_in_atif	content_len=194	tool_calls=structured	http/err=timed out,timeout,agent_session_timeout_5min

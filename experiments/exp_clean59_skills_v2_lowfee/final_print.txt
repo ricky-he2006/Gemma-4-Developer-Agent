@@ -1,0 +1,68 @@
+{
+  "bank": {
+    "file": "submission_e4b_challenger.zip",
+    "candidate": "exp_clean59_skills_repolens_patchcheck",
+    "sha256": "ba0ba4c6b1349937f1eb29cad9baa10c7a738acc5a82f093494aeaec98223ff4",
+    "bytes": 11399,
+    "val32": "4/32",
+    "ext16": "4/16",
+    "combined": "8/48",
+    "file_edit_error": 22,
+    "mean_sec_task": 179.72628278533617,
+    "proj_120_hours": 5.990876092844539,
+    "proj_flag": "SAFE",
+    "ADK_VALIDATION": "OK",
+    "lora": false,
+    "kaggle_upload": false,
+    "banked_utc": "2026-12-01T13:34:28.108334+00:00"
+  },
+  "v2_summary": {
+    "label": "exp_clean59_skills_v2_lowfee",
+    "val32": 2,
+    "ext16": 3,
+    "total": 5,
+    "solved_val32": [
+      "fastapi_14463",
+      "fastapi_14077"
+    ],
+    "solved_ext16": [
+      "pallets__click.fde47b4b.pr_2555",
+      "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+      "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+    ],
+    "file_edit_error": 23,
+    "mean_sec_task": 187.74754337966442,
+    "proj_flag": "SAFE",
+    "proj_120_hours": 6.258251445988814,
+    "ADK_VALIDATION": "OK",
+    "step4_fee": 22,
+    "activation": {
+      "activation_passed": true,
+      "max_abs_delta_logit": null,
+      "note": "base"
+    },
+    "combined_metrics": {
+      "panel": "combined48",
+      "n": 48,
+      "resolved": 5,
+      "resolved_ids_val32": [
+        "fastapi_14463",
+        "fastapi_14077"
+      ],
+      "resolved_ids_ext16": [
+        "pallets__click.fde47b4b.pr_2555",
+        "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+        "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+      ],
+      "right_file_pct": 59.375,
+      "nonempty_pct": 89.58333333333333,
+      "file_edit_error": 23,
+      "timeout_or_bad_exit": 15,
+      "avg_tools": 15.4375,
+      "mean_sec_task": 187.74754337966442,
+      "proj_120_hours": 6.258251445988814,
+      "proj_flag": "SAFE"
+    }
+  },
+  "promoted": false
+}

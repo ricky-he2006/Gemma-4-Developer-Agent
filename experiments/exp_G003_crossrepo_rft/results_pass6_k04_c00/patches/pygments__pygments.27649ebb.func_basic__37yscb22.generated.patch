@@ -1,0 +1,13 @@
+diff --git a/pygments/formatters/html.py b/pygments/formatters/html.py
+index 3330c1d..3ed33ba 100644
+--- a/pygments/formatters/html.py
++++ b/pygments/formatters/html.py
+@@ -23,7 +23,7 @@ try:
+ except ImportError:
+     ctags = None
+ 
+-__all__ = ['HtmlFormatter']
++__all__ = ['HtmlFormatter', 'escape_html']
+ 
+ 
+ _escape_html_table = {

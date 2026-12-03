@@ -1,0 +1,179 @@
+diff --git a/pygments/lexers/jvm.py b/pygments/lexers/jvm.py
+index 894bd9c..b25af87 100644
+--- a/pygments/lexers/jvm.py
++++ b/pygments/lexers/jvm.py
+@@ -41,7 +41,7 @@ class JavaLexer(RegexLexer):
+         'root': [
+             (r'(^\s*)((?:(?:public|private|protected|static|strictfp)(?:\s+))*)(record)\b',
+              bygroups(Whitespace, using(this), Keyword.Declaration), 'class'),
+-            (r'[^\S\n]+', Whitespace),
++            (r'[ \t]+', Whitespace),
+             (r'(//.*?)(\n)', bygroups(Comment.Single, Whitespace)),
+             (r'/\*.*?\*/', Comment.Multiline),
+             # keywords: go before method names to avoid lexing "throw new XYZ"
+@@ -89,7 +89,7 @@ class JavaLexer(RegexLexer):
+             (r'0|[1-9][0-9_]*[lL]?', Number.Integer),
+             (r'[~^*!%&\[\]<>|+=/?-]', Operator),
+             (r'[{}();:.,]', Punctuation),
+-            (r'\n', Whitespace)
++            
+         ],
+         'class': [
+             (r'\s+', Text),
+@@ -427,7 +427,7 @@ class ScalaLexer(RegexLexer):
+             (rf'({anyId})(\.)', bygroups(Name.Namespace, Punctuation)),
+             (r'\.', Punctuation),
+             (anyId, Name),
+-            (r'[^\S\n]+', Whitespace),
++            (r'[ \t]+', Whitespace),
+         ],
+         'interpolated-string-common': [
+             (r'[^"$\\]+', String),
+@@ -461,7 +461,7 @@ class GosuLexer(RegexLexer):
+              r'([a-zA-Z_]\w*)'                       # method name
+              r'(\s*)(\()',                           # signature start
+              bygroups(using(this), Name.Function, Whitespace, Operator)),
+-            (r'[^\S\n]+', Whitespace),
++            (r'[ \t]+', Whitespace),
+             (r'//.*?\n', Comment.Single),
+             (r'/\*.*?\*/', Comment.Multiline),
+             (r'@[a-zA-Z_][\w.]*', Name.Decorator),
+@@ -490,7 +490,7 @@ class GosuLexer(RegexLexer):
+             (r'and|or|not|[\\~^*!%&\[\](){}<>|+=:;,./?-]', Operator),
+             (r'[0-9][0-9]*\.[0-9]+([eE][0-9]+)?[fd]?', Number.Float),
+             (r'[0-9]+', Number.Integer),
+-            (r'\n', Whitespace)
++            
+         ],
+         'templateText': [
+             (r'(\\<)|(\\\$)', String),
+@@ -558,7 +558,7 @@ class GroovyLexer(RegexLexer):
+             default('base'),
+         ],
+         'base': [
+-            (r'[^\S\n]+', Whitespace),
++            (r'[ \t]+', Whitespace),
+             (r'(//.*?)(\n)', bygroups(Comment.Single, Whitespace)),
+             (r'/\*.*?\*/', Comment.Multiline),
+             # keywords: go before method names to avoid lexing "throw new XYZ"
+@@ -600,7 +600,7 @@ class GroovyLexer(RegexLexer):
+             (r'[0-9][0-9]*\.[0-9]+([eE][0-9]+)?[fd]?', Number.Float),
+             (r'0x[0-9a-fA-F]+', Number.Hex),
+             (r'[0-9]+L?', Number.Integer),
+-            (r'\n', Whitespace)
++            
+         ],
+         'class': [
+             (r'[a-zA-Z_]\w*', Name.Class, '#pop')
+@@ -670,7 +670,7 @@ class IokeLexer(RegexLexer):
+         ],
+ 
+         'root': [
+-            (r'\n', Whitespace),
++            ,
+             (r'\s+', Whitespace),
+ 
+             # Comments
+@@ -974,7 +974,7 @@ class TeaLangLexer(RegexLexer):
+              r'([a-zA-Z_]\w*)'                       # method name
+              r'(\s*)(\()',                           # signature start
+              bygroups(using(this), Name.Function, Whitespace, Operator)),
+-            (r'[^\S\n]+', Whitespace),
++            (r'[ \t]+', Whitespace),
+             (r'(//.*?)(\n)', bygroups(Comment.Single, Whitespace)),
+             (r'/\*.*?\*/', Comment.Multiline),
+             (r'@[a-zA-Z_][\w\.]*', Name.Decorator),
+@@ -993,7 +993,7 @@ class TeaLangLexer(RegexLexer):
+             (r'[0-9][0-9]*\.[0-9]+([eE][0-9]+)?[fd]?', Number.Float),
+             (r'0x[0-9a-fA-F]+', Number.Hex),
+             (r'[0-9]+L?', Number.Integer),
+-            (r'\n', Whitespace)
++            
+         ],
+         'template': [
+             (r'[a-zA-Z_]\w*', Name.Class, '#pop')
+@@ -1028,7 +1028,7 @@ class CeylonLexer(RegexLexer):
+              r'([a-zA-Z_]\w*)'                      # method name
+              r'(\s*)(\()',                          # signature start
+              bygroups(using(this), Name.Function, Whitespace, Operator)),
+-            (r'[^\S\n]+', Whitespace),
++            (r'[ \t]+', Whitespace),
+             (r'(//.*?)(\n)', bygroups(Comment.Single, Whitespace)),
+             (r'/\*', Comment.Multiline, 'comment'),
+             (r'(shared|abstract|formal|default|actual|variable|deprecated|small|'
+@@ -1065,7 +1065,7 @@ class CeylonLexer(RegexLexer):
+             (r'\$[01]+', Number.Bin),
+             (r'\d{1,3}(_\d{3})+[kMGTP]?', Number.Integer),
+             (r'[0-9]+[kMGTP]?', Number.Integer),
+-            (r'\n', Whitespace)
++            
+         ],
+         'class': [
+             (r'[A-Za-z_]\w*', Name.Class, '#pop')
+@@ -1116,10 +1116,10 @@ class KotlinLexer(RegexLexer):
+     tokens = {
+         'root': [
+             # Whitespaces
+-            (r'[^\S\n]+', Whitespace),
++            (r'[ \t]+', Whitespace),
+             (r'\s+', Whitespace),
+             (r'\\$', String.Escape),  # line continuation
+-            (r'\n', Whitespace),
++            ,
+             # Comments
+             (r'(//.*?)(\n)', bygroups(Comment.Single, Whitespace)),
+             (r'^(#!/.+?)(\n)', bygroups(Comment.Single, Whitespace)),  # shebang for kotlin scripts
+@@ -1259,7 +1259,7 @@ class XtendLexer(RegexLexer):
+              r'([a-zA-Z_$][\w$]*)'                  # method name
+              r'(\s*)(\()',                          # signature start
+              bygroups(using(this), Name.Function, Whitespace, Operator)),
+-            (r'[^\S\n]+', Whitespace),
++            (r'[ \t]+', Whitespace),
+             (r'(//.*?)(\n)', bygroups(Comment.Single, Whitespace)),
+             (r'/\*.*?\*/', Comment.Multiline),
+             (r'@[a-zA-Z_][\w.]*', Name.Decorator),
+@@ -1287,7 +1287,7 @@ class XtendLexer(RegexLexer):
+             (r'[0-9][0-9]*\.[0-9]+([eE][0-9]+)?[fd]?', Number.Float),
+             (r'0x[0-9a-fA-F]+', Number.Hex),
+             (r'[0-9]+L?', Number.Integer),
+-            (r'\n', Whitespace)
++            
+         ],
+         'class': [
+             (r'[a-zA-Z_]\w*', Name.Class, '#pop')
+@@ -1333,7 +1333,7 @@ class PigLexer(RegexLexer):
+             (r'[0-9]*\.[0-9]+(e[0-9]+)?[fd]?', Number.Float),
+             (r'0x[0-9a-f]+', Number.Hex),
+             (r'[0-9]+L?', Number.Integer),
+-            (r'\n', Whitespace),
++            ,
+             (r'([a-z_]\w*)(\s*)(\()',
+              bygroups(Name.Function, Whitespace, Punctuation)),
+             (r'[()#:]', Text),
+@@ -1383,7 +1383,7 @@ class GoloLexer(RegexLexer):
+ 
+     tokens = {
+         'root': [
+-            (r'[^\S\n]+', Whitespace),
++            (r'[ \t]+', Whitespace),
+ 
+             (r'#.*$', Comment),
+ 
+@@ -1764,7 +1764,7 @@ class SarlLexer(RegexLexer):
+              r'([a-zA-Z_$][\w$]*)'                      # method name
+              r'(\s*)(\()',                             # signature start
+              bygroups(using(this), Name.Function, Whitespace, Operator)),
+-            (r'[^\S\n]+', Whitespace),
++            (r'[ \t]+', Whitespace),
+             (r'(//.*?)(\n)', bygroups(Comment.Single, Whitespace)),
+             (r'/\*.*?\*/', Comment.Multiline),
+             (r'@[a-zA-Z_][\w.]*', Name.Decorator),
+@@ -1791,7 +1791,7 @@ class SarlLexer(RegexLexer):
+             (r'[0-9][0-9]*\.[0-9]+([eE][0-9]+)?[fd]?', Number.Float),
+             (r'0x[0-9a-fA-F]+', Number.Hex),
+             (r'[0-9]+L?', Number.Integer),
+-            (r'\n', Whitespace)
++            
+         ],
+         'class': [
+             (r'[a-zA-Z_]\w*', Name.Class, '#pop')

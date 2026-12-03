@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/ruby.py b/pygments/lexers/ruby.py
+index 1c698a8..b659bf6 100644
+--- a/pygments/lexers/ruby.py
++++ b/pygments/lexers/ruby.py
+@@ -74,7 +74,7 @@ class RubyLexer(ExtendedRegexLexer):
+                         lines.append(match)
+                 else: 
+                     for amatch in lines:
+-                        yield amatch.start(), Error, amatch.group()
++                        yield amatch.start(), String.Heredoc, amatch.group()
+             ctx.end = len(ctx.text) - 1 
+             heredocstack.clear()
+ 

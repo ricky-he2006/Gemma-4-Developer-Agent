@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/perl.py b/pygments/lexers/perl.py
+index 20c049d..fb80cd7 100644
+--- a/pygments/lexers/perl.py
++++ b/pygments/lexers/perl.py
+@@ -178,7 +178,7 @@ class PerlLexer(RegexLexer):
+             (r'\\', String.Other),
+             (r'\{', String.Other, 'cb-string'),
+             (r'\}', String.Other, '#pop'),
+-            (r'[^{}\\]+', String.Other)
++            (r'\\.|[^\\\}]', String.Other),
+         ],
+         'rb-string': [
+             (r'\\[()\\]', String.Other),

@@ -1,0 +1,130 @@
+[
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 22.11
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__qjbbq1no",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 22.51
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__d07lvn63",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 25.05
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__3cy6f464",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 25.05
+  },
+  {
+    "task_id": "pallets__click.fde47b4b.pr_2555",
+    "repo": "pallets/click",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 5.85
+  },
+  {
+    "task_id": "jawah__charset_normalizer.1fdd6463.pr_378",
+    "repo": "jawah/charset_normalizer",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 6.48
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__av4fggvx",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 21.67
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__i3d5fuml",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 22.34
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__bvcaqo4u",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 21.86
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__5xyqjwea",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 24.92
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 22.62
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__7z1dwaqp",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 22.57
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__gmjqtq8y",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 21.77
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.combine_file__hsvifuvs",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 25.0
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__uv24jeqg",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 21.73
+  },
+  {
+    "task_id": "pygments__pygments.27649ebb.func_basic__l0w8mf0u",
+    "repo": "pygments/pygments",
+    "buggy_snapshot_resolved": false,
+    "exit": 1,
+    "error": null,
+    "seconds": 24.41
+  }
+]

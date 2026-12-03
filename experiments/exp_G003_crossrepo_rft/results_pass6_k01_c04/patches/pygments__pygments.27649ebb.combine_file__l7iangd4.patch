@@ -1,0 +1,13 @@
+diff --git a/pygments/filters/__init__.py b/pygments/filters/__init__.py
+index 83ccc14..ad8b405 100644
+--- a/pygments/filters/__init__.py
++++ b/pygments/filters/__init__.py
+@@ -91,7 +91,7 @@ class CodeTagFilter(Filter):
+                ttype in Comment.Preproc:
+                 yield from _replace_special(ttype, value, regex, Comment.Special)
+             else:
+-                yield value, ttype
++                yield ttype, value
+ 
+ 
+ class SymbolFilter(Filter):

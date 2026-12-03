@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/data.py b/pygments/lexers/data.py
+index 5c67404..491e41d 100644
+--- a/pygments/lexers/data.py
++++ b/pygments/lexers/data.py
+@@ -109,7 +109,7 @@ class YamlLexer(ExtendedRegexLexer):
+                     increment = int(increment)
+                     context.block_scalar_indent = current_indent - increment
+                 yield match.end(), token_class, text
+-            context.pos = match.start()
++            context.pos = match.end()
+         return callback
+ 
+     def parse_block_scalar_empty_line(indent_token_class, content_token_class):

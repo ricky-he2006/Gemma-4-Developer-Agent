@@ -1,0 +1,30 @@
+{
+  "candidate": "exp_clean59_kaggle08_local48",
+  "val32": "0/32",
+  "ext16": "4/16",
+  "combined": "4/48",
+  "g001_baseline": "7/48",
+  "budget28_note": "compare after budget28 finishes",
+  "right_file": "68.8%",
+  "nonempty": "93.8%",
+  "avg_tools": "13.9",
+  "solved_val32": [],
+  "solved_ext16": [
+    "pygments__pygments.27649ebb.func_basic__y2fy7fb3",
+    "pallets__click.fde47b4b.pr_2555",
+    "pygments__pygments.27649ebb.func_basic__hhmo7irk",
+    "pygments__pygments.27649ebb.func_basic__uv24jeqg"
+  ],
+  "activation": {
+    "rows": [
+      {
+        "adapter": "e4b_clean59_v1",
+        "max_abs_delta": 0.375,
+        "passed": true
+      }
+    ],
+    "max_abs_delta_logit": 0.375,
+    "activation_passed": true
+  },
+  "ADK_VALIDATION": "OK"
+}

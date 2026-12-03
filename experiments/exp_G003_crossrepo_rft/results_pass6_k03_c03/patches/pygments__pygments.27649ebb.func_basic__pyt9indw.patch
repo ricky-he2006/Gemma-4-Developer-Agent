@@ -1,0 +1,15 @@
+diff --git a/pygments/lexers/matlab.py b/pygments/lexers/matlab.py
+index 52f7891..e26d6cb 100644
+--- a/pygments/lexers/matlab.py
++++ b/pygments/lexers/matlab.py
+@@ -3296,7 +3296,9 @@ class ScilabLexer(RegexLexer):
+ 
+     # the following is needed to distinguish Scilab and GAP .tst files
+     def analyse_text(text):
+-        score = 0.0
++        if re.search(r'function\b.*end\b', text, re.DOTALL):
++            return 1.0
++        return 0.0
+ 
+         if re.search(r"\s//", text):
+             score += 0.1

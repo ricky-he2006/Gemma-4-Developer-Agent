@@ -1,0 +1,13 @@
+diff --git a/pygments/lexers/business.py b/pygments/lexers/business.py
+index f93e2ae..0ec2ce0 100644
+--- a/pygments/lexers/business.py
++++ b/pygments/lexers/business.py
+@@ -513,7 +513,7 @@ class OpenEdgeLexer(RegexLexer):
+         if 'ELSE DO:' in text:
+             result -= 0.05
+ 
+-        return result + 1
++        return result
+ 
+ 
+ class GoodDataCLLexer(RegexLexer):

@@ -1,0 +1,34 @@
+# v10 — preserve the base SWE policy, then add a little.
+# Attention projections only. One epoch. The sanity report at
+# data/v10/sanity.json must match this file before training starts.
+
+rank: 8
+alpha: 8
+dropout: 0.05
+target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+
+lr: 1.0e-5
+epochs: 1
+save_steps: 1          # 5 examples: keep every step and pick by the 4-task eval
+save_total_limit: 5
+batch: 1
+grad_accum: 1          # one example per logged step, so the loss is that example
+warmup_ratio: 0.10
+scheduler: cosine
+weight_decay: 0.0
+max_grad_norm: 0.5
+grad_abort: 40.0       # first real step was 16 and got clipped to 0.5; 77+ still aborts
+step_loss_factor: 1.5  # same example, eval loss after the step vs before
+seed: 1337
+bf16: true
+grad_checkpointing: true
+attn: sdpa
+qat: true
+max_len: 6144          # 4096 drops the longer real traces; 8192 OOM'd
+train_sampling: sequential
+require_sanity: true
+sanity_report: data/v10/sanity.json
